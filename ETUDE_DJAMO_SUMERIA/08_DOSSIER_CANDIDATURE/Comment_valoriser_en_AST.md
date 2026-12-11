@@ -56,13 +56,13 @@ Adaptez la dernière phrase à **votre** projet (finance, conseil, entrepreneurs
 
 Quand les livrables seront prêts, déposer ici des versions « candidature » :
 
-- [ ] `Synthese_executive.pdf` (priorité n°1 pour joindre / relire avant oral)
-- [ ] `Rapport_etude.pdf`
-- [ ] `Presentation.pdf` ou lien slides
-- [ ] `Methodologie_et_sources.pdf` (extrait méthodo + registre)
-- [ ] `Contributions_binome.pdf` (rôles + journal résumé)
+- [x] `Synthese_executive.md` → exporter en PDF (priorité n°1)
+- [x] Rapport brouillon v1 (`06_RAPPORT_FINAL/`) → fusionner / exporter PDF
+- [x] Script slides (`07_PRESENTATION/Slides_contenu.md`) → PowerPoint / Canva / PDF
+- [x] `Methodologie_et_sources_extrait.md` → PDF
+- [x] `Annexe_contributions_binome.md` → PDF
 
-Tant que le rapport n'existe pas : le **cadrage + registre SRC + BMC** montrent déjà une démarche — utiles en entretien, moins comme pièce jointe seule.
+**Reste :** export PDF / PPT professionnel + relecture binôme des brouillons.
 
 ---
 

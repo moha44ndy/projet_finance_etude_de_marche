@@ -21,11 +21,14 @@ ENVIRONNEMENT → INNOVATION TECHNOLOGIQUE → MODÈLE ÉCONOMIQUE → CRÉATION
 
 Détail du « pourquoi » de chaque recherche : [`00_CADRAGE_PROJET/Cadre_analytique.md`](00_CADRAGE_PROJET/Cadre_analytique.md)
 
-## Orientation retenue (à valider à deux)
+## Orientation figée (B + A + C)
 
-- **Ambition centrale :** comment la technologie crée de la valeur (analyse stratégique & financière)
-- **Méthode :** recherche structurée (hypothèses, sources, limites, conclusions)
-- **Profondeur :** approfondi dans la limite des données publiques
+- **Ambition (B) :** comment la technologie crée de la valeur
+- **Objet (A) :** comparaison Djamo × Sumeria
+- **Méthode (C) :** hypothèses, données, vérification, conclusions
+- **Profondeur :** approfondie / données publiques vérifiables
+- **Hypothèse :** voir `Orientation_validee.md` (à tester, pas à présumer)
+- **Validation binôme :** Mohamed ✅ · Samuel ✅ (2026-12-11)
 
 → [`00_CADRAGE_PROJET/Orientation_validee.md`](00_CADRAGE_PROJET/Orientation_validee.md)
 
@@ -61,9 +64,9 @@ ETUDE_DJAMO_SUMERIA/
 └── 08_DOSSIER_CANDIDATURE/  # Preuves pour AST
 ```
 
-## Démarrage
+## Démarrage / phase actuelle
 
-1. Lire `Cadre_analytique.md` + `Finalite_academique.md`
-2. Valider `Orientation_validee.md` et renseigner les noms dans `Repartition_roles.md`
-3. Continuer la collecte (`Sources_prioritaires.md`)
+1. Plan de rédaction validé : `06_RAPPORT_FINAL/Plan_rapport.md`
+2. **Maintenant :** traiter la matrice des gaps — `04_REGISTRE_DES_SOURCES/Matrice_gaps_documentaires.md`
+3. Puis revue croisée P1 × P2, puis rédaction ch. 1–6
 4. Sessions Cursor : `PROMPT_ASSISTANT_RECHERCHE.md`

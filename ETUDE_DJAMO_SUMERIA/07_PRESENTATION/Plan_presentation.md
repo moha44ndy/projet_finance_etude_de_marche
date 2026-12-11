@@ -11,5 +11,6 @@ Durée cible : à définir avec l'équipe (ex. 10–15 min + questions).
 7. Enseignements et réponse à la problématique (2 min)
 8. Limites et ouverture (1 min)
 
-Slides : à produire en semaine 8 (PowerPoint ou Canva).  
+**Script prêt :** [`Slides_contenu.md`](Slides_contenu.md) (12 slides) · [`Notes_orateur.md`](Notes_orateur.md).  
+Export PowerPoint / Canva encore à faire.  
 Éviter les slides saturées ; chaque slide = **une** idée.

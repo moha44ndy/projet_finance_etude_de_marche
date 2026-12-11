@@ -1,0 +1,460 @@
+N°397 
+Mars 2026 
+
+L’ACTUALITÉ DE LA TRANSFORMATION NUMÉRIQUE DES SERVICES FINANCIERS
+
+Pour la huitième année consécutive, mind 
+Fintech a sondé 28 banques en ligne, 
+challengers et néobanques actives en 
+France sur le volume de leur base clients, en 
+France et à l’international, ainsi que sur la 
+structuration de leurs offres. Cette analyse 
+s’appuie sur les données déclaratives des 
+établissements et sur une veille sectorielle 
+au long cours. Dans un marché centré sur la 
+conquête de la relation bancaire principale 
+avec le client - thème du prochain mind 
+Fintech Day, le 9 juin - elle permet de 
+dresser une cartographie des forces en 
+présence, des positionnements stratégiques 
+et des ajustements concurrentiels. 
+Cette édition intègre également un focus 
+sur deux types de partenaires incontournables : les plateformes de Banking-as-a-Service (BaaS) qui 
+équipent les néobanques et les réseaux de cartes (schemes). 
+Combien de clients comptaient les banques en ligne et challengers fin 2025 ? (p. 2) 
+Quelles offres de banque au quotidien proposaient les banques en ligne et néobanques 
+fin 2025 ? (p. 10) 
+Bertrand Cizeau : “54 % des clients domicilient leur salaire chez Hello Bank!” (p. 16) 
+Quels partenaires de BaaS choisissent les néobanques ? (p. 18) 
+Visa devient le partenaire privilégié des banques en ligne et challengers en France (p. 19) 
+Numéro spécial 
+Banque numérique : qui domine le marché 
+français ? 
+
+N°397 02
+
+Mars 2026
+
+Fin 2025, en France, BoursoBank et Revolut poursuivent leur échappée, tandis que les autres banques en ligne, challengers et néobanques demeurent dans le peloton. De nouveaux entrants issus de segments voisins, à l’image de Klarna et Trade Republic, se diversifient sur la banque au quotidien, menaçant d’accroître la concurrence.
+
+M
+
+ind Fintech a interrogé les banques en ligne et néobanques actives en France, pour la huitième année consécutive, sur le nombre de leurs clients en France et à l’étranger, au 31 décembre 2025 (voir méthodologie en fin d’article). Après ING, Orange Bank ou encore Ma French Bank, notre classement a continué d’enregistrer des départs. Cette année, il s’agit de Kard et OnlyOne, toutes deux placées en liquidation judiciaire. Dans le même temps, nous avons ajouté quatre acteurs à notre panel : Trade Republic, qui a déployé son compte courant en France début 2025 ; Wise, qui propose des comptes multi devises et des cartes ; Klarna, le spécialiste suédois du paiement fractionné, qui distribue une carte de paiement en Europe depuis décembre 2025 et entend désormais orienter sa croissance vers les services bancaires ; enfin, nous avons intégré Be-bunk, néobanque basée sur Xpollens lancée en 2022 pour les particuliers en Nouvelle
+
+#### Combien de clients comptaient les banques en ligne et challengers fin 2025 ?
+
+Après ING, OrangeBank ou encore Ma French Bank, notre classement a continué d’enregistrer des départs.
+
+N°397 03
+
+Mars 2026
+
+n n n
+
+Calédonie, Polynésie française et à Wallis-et Futuna. Tous les acteurs sollicités ne nous ont cependant pas répondu (voir encadré page 4).
+
+BoursoBank domine toujours le classement du nombre de clients
+
+Parmi les acteurs qui ont répondu à mind Fintech, BoursoBank reste celui qui compte le plus de clients en France, puisqu’il a atteint 8,8 millions fin 2025, soit 1,6 million de plus que fin 2024 (+22 %). La banque en ligne a recruté 1,9 million de clients sur l’année et affiche un taux d’attrition inférieur à 4 %. Parmi ses clients, 70 000 sont des indépendants ayant souscrit à l’offre Bourso Business, lancée en octobre 2024 en remplacement de Bourso Pro. BoursoBank affiche une moyenne de 9 000 euros d’actifs administrés par client, malgré la croissance de sa base, ainsi qu’une intensité transactionnelle de 16,9 opérations par carte par client et par mois (contre 16,2 fin 2024).
+
+C’est toutefois Revolut qui a connu la plus forte augmentation, avec une hausse de 3 millions de sa base clients au cours de l’année dernière (+75 %). Le challenger revendique ainsi 7 millions de clients dans l’Hexagone et assure désormais vouloir devenir “la première banque en ligne du marché français d’ici 2027, avec plus de 10 millions de clients”. Si les dirigeants d’Hello bank! ne communiqueront sur le nombre exact de clients qu’une fois le palier des 1,5 million franchi – celui du million l’a été en septembre 2024, la marque de BNP Paribas demeure la seconde banque en ligne française en nombre de clients (derrière BoursoBank, mais devant Fortuneo et ses 1,2 million de clients en France). “Nous sommes en ligne avec nos objectifs et ciblons toujours les 2 millions de clients en 2030”, assure Bertrand Cizeau, directeur général, à mind Fintech. Surtout, la banque en ligne concentre ses efforts sur l’engagement de la base clients existante. “54 % des clients domicilient leur salaire chez n n n
+
+Revolut assure vouloir devenir “la première banque en ligne du marché français d’ici 2027, avec plus de 10 millions de clients”
+
+N°397 04
+
+Mars 2026
+
+Making-of Des chiffres difficiles à obtenir Tous les acteurs que nous avons interrogés n’ont pas accepté de partager leurs chiffres avec nous. C’est notamment le cas de Monabanq. Le groupe Crédit Mutuel n’a plus communiqué sur le nombre de clients depuis décembre 2023 (la banque en ligne comptait alors 180 000 clients actifs réalisant plusieurs opérations par mois), arguant que son modèle exclusivement payant ne permet pas de comparaison avec les autres banques en ligne, dont les offres de base sont gratuites. En 2025, Monabanq dévoile uniquement avoir enregistré une hausse de 48 % des ouvertures de comptes courants, ainsi qu’une croissance de 9 % de ses dépôts, à 1,3 milliard d’euros. Le groupe Crédit Mutuel a indiqué en février 2026 vouloir capitaliser sur la force des marques Crédit Mutuel et CIC pour développer la banque directe et ajouté que les choix concernant la stratégie future de Monabanq seront pris en ce début d’année. Nickel communique uniquement sur le nombre de comptes ouverts depuis sa création – 4,5 millions de comptes en France à fin 2025. Mais, fin novembre 2025, lors d’une conférence de presse dédiée à la solution de paiement 1point6, Pierre Fersztand, global head of cash management, payments, trade solutions & factoring du groupe BNP Paribas, a indiqué que Nickel comptait deux millions d’utilisateurs réguliers (sans toutefois préciser les critères de régularité ni le périmètre géographique), soit 44 % du nombre revendiqué par la société. AXA Banque, qui n’a pas répondu à nos questions, comptabilisait fin 2024 440 000 clients, contre 450 000 l’année précédente, comme indiqué dans les résultats annuels d’AXA. Mais certains ne détiennent qu’une assurance vie, par exemple, mais pas de compte bancaire ni de carte. AXA Banque précise par ailleurs que contrairement aux autres banques un ligne, les prospects doivent désormais impérativement être intermédiés par un agent AXA pour ouvrir un compte AXA Banque. La FDJ ne communique pas non plus sur le développement de son offre de néobanque Nirio, lancée en avril 2024 et basée sur la plateforme de BaaS du groupe BPCE, Xpollens. Dans ses résultats annuels, la FDJ dévoile uniquement le chiffre d’affaires du pôle paiement et services, qui regroupe les services d’encaissement, de paiement et de gestion commerciale via Nirio, Aleda ou L’Addition (62 millions d’euros en 2025, contre 64 millions l’année précédente). Du côté des acteurs étrangers, Wise dénombrait fin 2025 15,6 millions de clients actifs dans le monde, dont 14,87 millions de clients particuliers, mais sans préciser la part détenant un compte Wise ou utilisant une carte de débit – l’activité historique consistant en un service d’envoi d’argent à l’étranger et de conversion de devises. Wise dévoile cependant qu’au quatrième trimestre 2025, les clients particuliers n’utilisant que la carte pour réaliser des paiements transfrontaliers (mais pas les autres services Wise) représentaient environ 20 % des clients actifs. Fin 2025, les clients détenaient un total de plus de 21,5 milliards de livres sterling sur les “Wise Account”. Klarna revendique 118 millions d’utilisateurs dans le monde et a dévoilé le 19 mars 2026 avoir franchi les 7 millions d’utilisateurs en France - mais là encore, sans donner la part pour son activité historique de BNPL et la part de détenteurs d’une carte Klarna. La société indiquait par ailleurs en février 2026 compter plus de 55 millions d’utilisateurs actifs mensuels dans le monde, dont 3 millions en France. Même limite pour l’application de trading berlinoise Trade Republic, qui réunit plus de 10 millions d’utilisateurs dans 18 pays européens fin 2025 (et un million en France en janvier 2025), mais sans préciser la part utilisant la carte ou le compte (déployés en France en 2024). Le Britannique Curve comptait 6 millions de clients en mars 2025, principalement dans son marché domestique, sans toutefois détailler la répartition par pays. La société a été rachetée en novembre 2025 par Lloyds Banking Group, afin d’intégrer son wallet dans les applications de la banque. De son côté, Monese est passée dans le giron de Pockit fin 2024. En juillet 2025, l’ensemble rassemblait 3 millions de clients.
+
+N°397 05
+
+Mars 2026
+
+n n n
+
+nous fin 2025, contre 50 % un an auparavant. Nous souhaitons atteindre 70 % dans les deux ans.” Il revendique par ailleurs “environ 10 000 euros d’encours d’épargne par client” et une rentabilité opérationnelle atteinte en 2025. “Cela signifie que nous rentabilisons tous nos coûts directs, mais pas encore les coûts indirects de refacturation par la structure BNP Paribas (IT, marketing…)”, explique Rémy Poulet, CMO de la banque en ligne. L’atteinte d’un résultat courant avant impôt (RCAI) positif est fixée pour 2030. Sumeria (ex-Lydia) revendique 2,1 millions de cartes activées fin 2025, contre 1,7 million l’année précédente. La société a publié pour la première fois ses résultats financiers – un produit net bancaire (PNB) de 22,6 millions d’euros en 2024, en hausse de 28 %, pour une perte nette de 19,3 millions d’euros (-1 %). Parmi les autres croissances notables, citons celles de BforBank (+50 %, de 300 000 à 450 000 clients, après avoir déjà gagné 100 000 clients en 2024), fruit d’investissements massifs et du lancement d’une nouvelle offre en 2023.
+
+Un marché en croissance et de plus en plus concentré
+
+Le marché de la banque numérique a connu une forte croissance en France. En 2018, les 14 acteurs qui avaient partagé leurs chiffres n n n
+
+Hello bank! indique avoir atteint la rentabilité opérationnelle en 2025
+
+N°397 06
+
+Mars 2026
+
+Zoom
+
+Une année compliquée pour les néobanques vertes Dernières arrivées sur le segment de la banque au quotidien, les néobanques vertes affichent des croissances de nombres de clients mesurées. Green-Got a acquis 20 000 clients hexagonaux de plus en 2025, portant sa base à 65 000 (+44 % – en Belgique, la néobanque revendique toujours 10 000 clients), tandis qu’Helios est passée de 45 000 à 60 000 utilisateurs (+33 %). Quant à OnlyOne, la société a été placée en liquidation judiciaire en février 2025 – ses actifs, technologiques notamment, ont été repris par La Nef et ne comprenaient pas les 700 derniers clients particuliers de la fintech. La Nef souhaite améliorer son offre BtoC grâce à ce rachat. “Dans un premier temps, il s’agira d’améliorer l’univers particulier existant, à commencer par notre interface web et la souscription en ligne. Puis viendra la mission principale de la filiale : le développement de comptes cartes pour les particuliers”, hiérarchisait le président du directoire Ivan Chaleil auprès de mind Fintech en novembre 2025. Dès leurs débuts, les néobanques à impact ont toutes opté pour des modèles payants, faisant une croix sur le levier d’acquisition d’une offre gratuite, contrairement aux néobanques généralistes. Par ailleurs, puisqu’elles n’ont pas levé autant de fonds que leurs prédécesseurs, leurs efforts marketing demeurent limités. “En 2025, Green-Got a volontairement ralenti l’acquisition de clients pour se concentrer sur le lancement de l’offre premium et des produits d’épargne”, indique la société à mind Fintech. En parallèle, la néobanque a aussi travaillé sur l’obtention d’un agrément d’établissement de paiement, dont l’Autorité de contrôle prudentiel et de résolution (ACPR) a levé les conditions suspensives en janvier 2026. Des chantiers techniques doivent encore être menés dans les prochains mois, dans la continuité de l’agrément, tels que la finalisation du core banking system par Green Got, ainsi que le développement de son propre processeur de paiement par carte. Une fois ces travaux finis, la néobanque pourra entamer la migration de ses clients depuis sa plateforme de Banking-as-a-Service Edenred Payments Solutions (EPS) vers son propre agrément. “Nous démarrerons les premières ouvertures de comptes sur notre agrément au début de l’été 2026. La migration des comptes existants débutera, quant à elle, à la fin de l’été”, détaille le cofondateur et directeur général Andréa Ganovelli à mind Fintech. L’acquisition reprendra pleinement fin 2026, assure l’entreprise. Du côté d’Helios, un autre projet a bousculé la feuille de route 2025 : son acquisition par la société cotée et établissement de crédit spécialisé Younited. Les priorités ont par conséquent évolué. “Nous souhaitons étendre l’agrément de Younited afin de pouvoir proposer des services de “vrai” compte courant [par opposition aux comptes de paiement, Ndlr], d’épargne et de crédit au sein du groupe, à la manière d’Hello bank! qui s’appuie sur l’agrément de BNP Paribas”, illustre la cofondatrice et présidente Maeva Courtois . Dans un premier temps, la néobanque a lancé du crédit à la consommation en tant que mandataire (MOBSP) de Younited auprès d’une partie de ses clients au premier trimestre 2025. Objectif à terme : capitaliser sur les 1,2 million de clients de Younited en France, Italie, Espagne et Portugal (Younited a fermé le marché allemand en 2024).
+
+N°397 07
+
+Mars 2026
+
+n n n
+
+Parmi les acteurs présents en France, le Britannique Revolut et le Néerlandais bunq sont ceux qui comptent le plus grand nombre de clients à l’international
+
+avec nous cumulaient 6 millions de clients, contre 24,4 millions, fin 2025, pour les 13 dont nous connaissons les chiffres. Dans le même temps, il s’est fortement concentré. Il y a 8 ans, les trois plus grands acteurs par le nombre de clients (BoursoBank, alors nommée Boursorama Banque, ING et AXA Banque) comptaient pour 56 % du total, une proportion qui est montée à 77 % fin 2025.
+
+Revolut creuse encore l’écart à l’international
+
+Parmi les acteurs présents en France, le Britannique Revolut et le Néerlandais bunq sont ceux qui comptent le plus grand nombre de clients à l’international, avec respectivement 70 millions, soit une hausse de 17,5 millions en un an (+33 %), et 20 millions en septembre 2025, son dernier chiffre connu. bunq, très discret sur sa stratégie et ses résultats par pays, a indiqué le 9 septembre 2025 avoir franchi les 20 millions d’utilisateurs en Europe (contre 17 millions en avril 2025). Le challenger néerlandais qui se positionne sur les expatriés et “digital nomads” indiquait par ailleurs dans son rapport annuel 2024 détenir près de 8 milliards d’euros de dépôts. Après un premier échec en
+
+2023, la société a déposé en janvier 2026 un nouveau dossier de candidature pour une licence bancaire aux États-Unis, deux mois après y avoir obtenu une licence de courtier-négociant. N26 a recruté 1 million de nouveaux clients à l’international en 2025 (+10 %), pour atteindre 11 millions. Mais tous, contrairement aux 3 millions de clients français, n’ont pas été actifs ces trois derniers mois. “Dans certains pays plus récents, la définition d’un client n’est pas aussi restrictive”, note Jérémie Rosselli. L’Allemagne est toujours le plus gros marché du challenger – mais il n’y précise pas le nombre de clients. Suivent la France (3 millions), l’Espagne (1 million) et l’Italie. En parallèle, la société communique depuis 2022 sur un nombre de clients “à revenus pertinents” – sans en préciser davantage la définition. Ils étaient 3,7 millions fin 2022, 4,2 millions fin 2023, 4,8 millions fin 2024, et environ 5 millions fin 2025 – soit environ la moitié de la base totale de clients. Le challenger allemand, dont les restrictions de croissance imposées en 2021 par la BaFin avaient finalement été levées en juin 2024, a rapidement été de nouveau dans le viseur du régulateur. En décembre 2025, la BaFin a indiqué avoir ordonné un nouvel ensemble de mesures restrictives n n n
+
+N°397 08
+
+Mars 2026
+
+n n n
+
+Nickel revendique 4,9 millions de comptes ouverts en Europe depuis da création
+
+à son encontre en raison de carences dans la gestion des risques et des réclamations, ainsi que dans l’organisation de l’activité de prêt – la société n’est ainsi plus autorisée à exercer de nouvelles activités de prêt hypothécaire aux Pays-Bas. La Banque d’Italie a elle aussi épinglé les lacunes de N26 en matière de lutte anti-blanchiment, lui imposant des restrictions de croissances entre 2022 et début 2026, mais celles-ci ont été levées en mars. C’est dans ce contexte que la direction a été remaniée, les cofondateurs annonçant mi-2025 quitter leurs fonctions exécutives. En décembre 2025, N26 a annoncé avoir trouvé son nouveau CEO : Mike Dragan, ex-UBS, prendra la tête de la société en avril 2026. N26 a annoncé en décembre dernier anticiper un exercice rentable en 2025, ce que confirme à mind Fintech son general manager France et Benelux Jérémie Rosselli. Le challenger vient par ailleurs de publier ses résultats 2024, qui font ressortir un PNB de 256,1 millions d’euros, en hausse de 3 %, et une perte annuelle de 42 millions d’euros.
+
+Nickel renforce sa présence en Belgique
+
+Du côté des acteurs français, Nickel, lancé en Espagne en 2020, au Portugal et en Belgique en
+
+2022 et en Allemagne en 2023, ne communique que sur le nombre de comptes ouverts en Europe depuis la création, soit 4,9 millions – à noter que 95 % de son PNB était enregistré en France en 2024, dernier exercice dont les comptes ont été publiés. En novembre 2025, la néobanque a dévoilé un partenariat avec bpost lui permettant de doubler son réseau de distribution en Belgique. Hello bank! affiche 3,9 millions de clients fin 2025, contre 3,7 millions un an plus tôt. “L’Allemagne et la France sont les principaux pays, avec 1,85 million de clients outre-Rhin, mais nous sommes aussi présents en Belgique et Italie, détaille Bertrand Cizeau. Chaque pays a sa stratégie propre, selon son positionnement. En Allemagne, Hello bank! découle d’une activité de brokerage en ligne [via le rachat du courtier en ligne Cortal Consors, Ndlr] et BNP Paribas ne dispose pas de réseau en parallèle, c’est donc sa principale activité BtoC dans le pays. En Belgique, la vision est celle d’une banque en ligne pour les jeunes.” Arkéa Direct Bank comptait de son côté 1,63 million de clients en France (Fortuneo) et en Belgique (Keytrade) fin 2025, contre 1,4 million l’année précédente. À l’occasion de l’annonce des résultats du Crédit Mutuel Arkéa, le groupe évoquait “une hausse de plus de 70 % sur les quatre dernières années pour l’ensemble et de +106 % n n n
+
+N°397 09
+
+Mars 2026
+
+n n n
+
+pour Fortuneo”. La banque en ligne a indiqué vouloir atteindre les 2,8 millions de détenteurs de carte d’ici 2030 dans les deux pays. Pour cela, la société est prête à abandonner provisoirement la rentabilité. En 2025, Green-Got stagne à l’étranger. Lancée en mai 2022 dans l’Hexagone, puis cinq mois plus tard en Belgique, la néobanque verte revendique 75 000 clients au total fin 2025, dont 65 000 en France, contre 55 000 et 45 000 respectivement fin 2024, soit 10 000 clients en Belgique à la fin de ces deux années. Ces deux marchés confondus, Green-Got compte “92 millions d’euros de dépôts cartes, 82 millions d’euros d’encours sur les assurances vie et PER et bientôt 3 milliards d’euros de transactions traitées”, indiquait Andréa Ganovelli en janvier 2026. n
+
+Aude Fredouelle, Aymeric Marolleau, Caroline Soutarson et Antoine Duroyon
+
+Méthodologie Début 2026, nous avons interrogé 28 néobanques, challengers et banques en ligne actives en France afin, notamment, de connaître le nombre de clients à leurs offres de compte de paiement avec bancaire, physique ou virtuelle, au 31 décembre 2025. Pour rappel, nous utilisons le terme de néobanque pour qualifier des acteurs qui ne disposent pas d’une licence bancaire, et ceux de challenger et de banque en ligne pour désigner des nouveaux entrants et acteurs historiques pleinement régulés. Quelques différences sont à noter par rapport au dossier de l’année dernière : Kard et OnlyOne sont sortis de notre panel car toutes deux ont été placées en liquidation judiciaire. Dans le même temps, nous y avons ajouté quatre acteurs : Trade Republic, Wise, Be-bunk et Klarna, le spécialiste suédois du paiement fractionné, qui propose une carte de paiement depuis décembre (bien qu’aucun n’ait souhaité nous répondre). Concernant Nickel, sa maison mère BNP Paribas ne communique que sur le nombre de comptes créés depuis la création de la néobanque. Concernant Fortuneo, les chiffres de certaines années sont des estimations réalisées à partir des chiffres officiels dont nous disposons pour elle, grâce à un ratio comparant le nombre de ses clients en France et en Europe. Bien que nous leur ayons explicitement demandé le nombre de leurs clients à des offres de compte de paiement ou compte à vue avec carte bancaire, d’autres banques nous ont peut-être communiqué des chiffres incluant des clients n’ayant chez elles que des livrets d’épargne, de l’assurance vie ou du crédit à la consommation. Cela limite la comparabilité des chiffres. Pour toute remarque ou question, contactez-nous : redaction@mindfintech.fr ou datalab@mind.eu.com Retrouvez toutes les données dans notre espace Data
+
+N°397 10
+
+Mars 2026
+
+Dans le cadre de notre panorama annuel des banques en ligne et néobanques qui comptent le plus de clients en France, nous avons comparé les offres de 26 acteurs disponibles fin 2025. Certaines banques en ligne s’essaient au tout gratuit pour imiter les nouveaux entrants, tandis que ces derniers commencent à réintroduire des frais.
+
+P
+
+our mieux comprendre la stratégie des banques en ligne, challengers et néobanques, nous avons relevé les détails de 73 offres (hors celles destinées aux adolescents) proposées par 26 acteurs présents en France : modèle de tarification, montant des cotisations, conditions d’accès, carte… (voir méthodologie page 15). Pour segmenter leurs clients selon leurs besoins et leur pouvoir d’achat, 22 acteurs proposent plus d’une offre avec carte. Revolut affiche toujours la segmentation la plus fine, avec cinq abonnements allant de la gratuité pour son offre standard, où l’envoi d’une carte physique est optionnel, à 55 euros pour l’offre Ultra, qui inclut des accès à quinze services tiers. Nous avons recensé quatre offres chez huit acteurs, dont Monabanq, Curve et AXA Banque, mais une seule chez Compte CO2, Bling, Trade Republic et Wise.
+
+Certains ont renforcé leur segmentation, à l’instar d’Helios, qui a lancé le compte Liberté en avril 2025 (4 euros par mois). De même, Klarna a introduit les offres Premium, facturée 17,99 euros par mois, et Max, à 49,99 euros par mois, qui s’ajoutent à ses offres Core (4,99 euros par mois) et Plus (9,99 euros par mois). Le spécialiste du paiement fractionné espère avec ces offres accélérer sa diversification vers la banque au quotidien. À l’inverse, Noelse a cessé de commercialiser Noelse Eco (2 euros de cotisation mensuelle) en décembre 2024.
+
+Quels modèles de tarification ?
+
+Les offres payantes (avec une facturation mensuelle ou annuelle) dominent toujours, puisqu’elles représentent deux tiers des offres étudiées. 20,5 % sont gratuites sous
+
+#### Quelles offres de banque au quotidien proposaient les banques en ligne et néobanques fin 2025 ?
+
+Revolut affiche toujours la segmentation la plus fine, avec cinq abonnements allant de la gratuité à 55 euros par mois
+
+N°397 11
+
+Mars 2026
+
+n n n
+
+conditions (d’utilisation, de revenus…) (+3 points) et 12,3 % d’entre elles sont gratuites (-3,5 points).
+
+Durcissement des conditions chez AXA Banque et Fortuneo
+
+Le modèle payant est très majoritaire chez les néobanques et challengers, qui ont segmenté leurs offres au fil des années. Les banques en ligne, en revanche, préfèrent souvent le modèle gratuit sous conditions d’achats, d’utilisation de la carte ou de virements. AXA Banque a d’ailleurs durci les conditions de gratuité de ses cartes le 1 er octobre 2025, comme le souligne le site spécialisé Moneyvox, en augmentant les volumes de paiement nécessaires pour en bénéficier. En revanche, la Visa Infinite, auparavant facturée 300 euros par an, est désormais gratuite à condition de réaliser 10 000 euros de paiements par trimestre. De même, dans ses conditions mises à jour le 9 février 2026, Fortuneo durcit les conditions d’octroi de sa carte Gold et demande désormais un minimum de 2 200 euros de revenus nets mensuels à justifier à la souscription, contre 1 800 euros auparavant. Chez les banques en ligne, seule Monabanq se démarque de ses consoeurs en ne proposant aucune offre gratuite, la moins chère étant facturée 3 euros par mois – une différence qui pousse sa maison-mère, le Crédit Mutuel, à ne pas communiquer le nombre de clients, assure régulièrement sa direction.
+
+Des offres gratuites sous conditions sont aussi proposées par quatre néobanques : Sumeria Basique (une opération de paiement mensuelle ou 2 euros facturés par mois), Deblock Native (posséder un NFT Deblock), Compte Nirio (trois opérations de paiement mensuelles ou 1,99 euros facturés par mois) et Vivid Standard (au moins un paiement carte dans le mois ou le solde cumulé déposé sur Vivid dépasse 1 000 euros au dernier jour du mois, sinon 3,90 euros facturés par mois). Sumeria a par ailleurs introduit début 2026 des frais d’inactivité mensuels pour ses clients détenteurs d’un compte, mais n’ayant pas souscrit l’une de ses offres de carte. Une décision critiquée par les utilisateurs, dont Sumeria a assuré qu’elle toucherait moins de 0,5 % de ses clients sur l’année.
+
+Quelles offres gratuites ?
+
+En revanche, les néobanques et challengers ont l’apanage des offres de base entièrement gratuites, sans aucune condition d’utilisation (parfois, l’envoi de la carte est toutefois facturée). Huit acteurs en proposent. Les offres Bunq Free, où la carte physique n’est pas disponible, et Nirio Compte Plus ne prévoient pas de frais d’inscription ou d’envoi d’une carte, même en option.
+
+Sumeria a introduit début 2026 des frais d’inactivité mensuels
+
+N°397 12
+
+Mars 2026
+
+n n n
+
+Quels tarifs en 2025 ?
+
+49 offres sont entièrement payantes. Lorsque les banques ne proposent qu’un tarif annuel, nous l’avons mensualisé. Leur tarif moyen est de 10,30 euros, avec de grandes disparités : 55 euros pour Ultra, de Revolut, déjà citée, contre 19,99 euros par an pour la carte classique de Fintch, soit 1,67 euro par mois. La moitié des offres coûte entre 4 et 13 euros (écart interquartile). Outre Ultra, de Revolut, deux autres tarifs se distinguent. Il s’agit de ceux de Klarna Max (44,99 euros au moment du relevé, mais rehaussé depuis à 49,99 euros), qui inclut également des abonnements à des services tiers, et Be-Bunk Premium (25 euros). Le tarif médian de l’ensemble des offres a augmenté d’un euro en 2025, après être longtemps resté à 6,90 euros. Cette hausse est particulièrement imputable à la catégorie des néobanques, qui a vu le retrait des offres relativement peu onéreuses de Kard et OnlyOne (qui ont arrêté leurs activités en 2025) et l’ajout d’autres plutôt élevées chez les nouveaux entrants de notre panel Klarna et Be-bunk. Chez ceux déjà présents, Green-Got a créé une offre premium à 12,90 euros et augmenté les tarifs de son compte courant historique n n n
+
+Le tarif médian de l’ensemble des offres a augmenté d’un euro en 2025
+
+N°397 13
+
+Mars 2026
+
+N°397 14
+
+Mars 2026
+
+n n n
+
+(Essentiel) de 6 euros à 6,90 euros, ainsi que de son compte commun de 4 euros à 4,45 euros par mois et par co-titulaire. Du côté des banques en ligne, l’offre Uniq+ de Monabanq a été relevée de 9 à 12 euros et BforZen, de BforBank, de 4 à 5 euros.
+
+Les nouveaux entrants étoffent leurs offres
+
+Au-delà des offres de banque au quotidien, et après avoir surtout misé sur l’introduction d’abonnements de plus en plus premium, l’enjeu pour les nouveaux entrants est désormais n n n
+
+La téléphonie mobile, nouveau terrain de jeu des challengers En 2025, les challengers adeptes des stratégies de super app se sont positionnés sur un nouveau créneau : la téléphonie mobile. Revolut a ainsi déployé son offre eSIM au Royaume-Uni puis sur l’ensemble de ses marchés en 2025, de même que N26 en Allemagne – le déploiement est prévu pour d’autres pays dans les mois à venir. Klarna a également lancé un forfait mobile aux États-Unis. L’offre devait voir le jour en 2025 au Royaume-Uni et en Allemagne mais n’y a finalement pas encore été déployée. Les challengers proposent un modèle MVNO (mobile virtual network operator ou opérateur de réseau mobile virtuel) et s’appuient sur des entreprises de Telecom-as a-Service (1Global pour N26 et Revolut, Gigs pour Klarna) pour proposer des eSIM activables directement dans leur application. Les tarifs des forfaits sont alignés sur les MVNO du marché, moins chers que les opérateurs historiques. Surtout, les challengers espèrent ainsi miser sur le cross-sell et renforcer leurs liens avec leurs clients. D’autres services complètent progressivement les super apps. Revolut a ainsi annoncé en 2025 une incursion dans les transports en commun en Pologne. Le challenger britannique permet désormais à ses 4,5 millions de clients polonais d’acheter des tickets dans plus de 50 villes du pays, grâce à un partenariat avec SkyCash.
+
+N°397 15
+
+Mars 2026
+
+n n n
+
+de s’attaquer au crédit, à l’épargne et à l’investissement afin d’augmenter les points de contact et les revenus par clients. Après avoir lancé un compte rémunéré et le trading d’actions et d’ETF en 2024, N26 a ainsi déployé un PEA en septembre 2025, comme Trade Republic quelques mois plus tôt. “Nous passons progressivement du compte secondaire au compte principal, et nous devons donc diversifier notre offre, notamment dans l’investissement, pour continuer à se développer, commente Jérémie Rosselli, country manager France et Benelux. Nous devons notamment localiser davantage nos produits, comme avec le PEA en France. Cela nous permet de fidéliser nos clients puisque la temporalité est plus longue sur ce type de produit.” Revolut doit, de son côté, lancer le crédit immobilier en 2026, en commençant par l’Irlande et la France – l’un des prérequis pour devenir “une vraie banque”, avait assuré en mai 2023 Antoine Le Nel, désormais global chief growth and marketing officer. Le produit avait initialement été annoncé pour 2025. Le challenger britannique a déjà lancé en mai 2025 un premier produit de rachat de crédit immobilier en Lituanie. Chez les banques en ligne, Fortuneo ou BoursoBank disposent déjà d’une gamme de produits très étendue. BforBank, qui a changé de core banking system et totalement refondu ses offres en 2023, redéploie progressivement des produits équivalents (épargne, crédit à la consommation) mais n’a pas encore relancé ses produits d’investissement boursier ni le crédit immobilier.
+
+Quelles offres pour ados ?
+
+Sept acteurs de notre panel proposent douze offres pour adolescents (non prises en compte dans nos précédents calculs). Les spécialistes Pixpay et Moneywalkie proposent respectivement trois et quatre offres. Hello Bank! et Revolut les réservent aux enfants de leurs clients. Moneywalkie a créé une nouvelle offre en 2025. Baptisée Family+, il s’agit de sa plus onéreuse, puisqu’elle est facturée 9,99 euros par mois. Elle permet l’accès d’un deuxième parent et la localisation de l’enfant. N26 a annoncé en janvier 2026 le lancement en Allemagne et en Autriche d’une offre pour les enfants de ses clients, âgés de 7 à 17 ans, “première étape d’une offre famille”. Elle a vocation à être déployée sur d’autres marchés, dont la France. En mars 2026, BoursoBank a par ailleurs dévoilé une refonte de son offre, désormais accessible dès l’âge de 10 ans (contre 12 ans auparavant), avec une offre d’épargne renforcée. Elle va remplacer progressivement la formule Freedom, qui disposait d’une application propre. Les enfants utiliseront désormais l’application principale BoursoBank et la carte Freedom sera remplacée par la carte Welcome, qu’ils pourront conserver à 18 ans. n
+
+Aude Fredouelle, Aymeric Marolleau, Caroline Soutarson et Antoine Duroyon
+
+Méthodologie En décembre 2025, nous avons consulté 85 offres de compte de paiement ou compte à vue avec carte bancaire, physiques ou virtuelle – et leurs conditions tarifaires – de 28 banques en ligne, challengers et néobanques présents en France. Nous les avons ensuite sollicités afin de confirmer nos données. Consultez le détail de toutes les offres dans notre rubrique Data. Voici les critères selon lesquels nous avons classé les modèles d’offres : Payant : cotisation mensuelle et/ou annuelle. Gratuit sous conditions : selon les offres, conditions d’achat, d’utilisation, de virement ou de revenus. Gratuit : Sans cotisation mensuelle et/ou annuelle, sans conditions d’achat, d’utilisation, de virement ou de revenus. Parfois des frais d’inscription ou d’envoi de la carte. Pour rappel, nous utilisons le terme de néobanque pour qualifier des acteurs qui ne disposent pas d’une licence bancaire, et ceux de challenger et de banque en ligne pour désigner des nouveaux entrants et acteurs historiques pleinement régulés. Pour toute remarque ou question, contactez-nous : datalab@mind.eu.com
+
+Sept acteurs de notre panel proposent douze offres pour adolescents”
+
+N°397 16
+
+Mars 2026
+
+F I N T E C H BANQUES NUMÉRIQUES L’ENTRETIEN
+
+Hello Bank! affiche 3,9 millions de clients en Europe fin 2025, contre 3,7 millions un an plus tôt. Comment cela se répartit par pays ?
+
+Bertrand Cizeau. L’Allemagne et la France sont les principaux pays, avec 1,85 million de clients outre-Rhin, mais nous sommes aussi présents en Belgique et Italie. Chaque pays a sa stratégie propre, selon son positionnement. En Allemagne, Hello Bank! découle d’un positionnement de banque en ligne avec un fort ADN historique autour de l’investissement et du brokerage retail [via le rachat du courtier en ligne Cortal Consors, Ndlr] et BNP Paribas ne dispose pas de réseau en parallèle. C’est donc sa principale activité BtoC dans le pays (avec le crédit à la consommation). En Belgique, la vision est celle d’une banque en ligne pour les jeunes. La France déploie une stratégie ambitieuse de conquête et d’équipement multi-clientèle et multi-produit.
+
+En France, vous indiquez compter un million de clients depuis septembre 2024. Quelle a été la croissance en 2025 ?
+
+B. C. Nous avons rempli nos objectifs de croissance de notre parc client. Nous sommes en route vers le jalon de 1,5 million de clients qui doit nous conduire vers notre objectif confirmé de franchissement du cap des 2 millions de clients à horizon 2030.
+
+BoursoBank décélère sur les dépenses marketing pour atteindre ses objectifs de rentabilité. Qu’en est-il de votre côté ?
+
+B.C. Pour l’instant, nous maintenons notre stratégie de primes et nos coûts marketing. Nous poursuivons notre trajectoire de conquête équilibrée entre volumes et valeur. L’objectif est de “principaliser” les clients, de les équiper et de les fidéliser dans la durée. 54 % de nos clients domicilient leur salaire chez Hello Bank!, contre 50 % il y a un an, et l’objectif est de porter la proportion à 70 % d’ici deux ans.
+
+Comment travaillez-vous sur l’équipement ?
+
+Les encours d’épargne par client atteignent environ 10 000 euros. En matière d’épargne, nous travaillons les offres d’assurance vie. L’investissement en Bourse, mais aussi les crédits – avec des parcours 100 % en ligne et fluides – et les produits d’assurance dommage figurent également au cœur de notre proposition de valeur. En parallèle, nous misons beaucoup sur les interactions, notamment lors des souscriptions, avec la Hello Team, qui compte environ 220 collaborateurs et traite 240 000 interactions par mois. Pour devenir une banque principale, c’est essentiel, et c’est pour cela que nos collaborateurs sont basés en France, certifiés AMF, avec des parcours de formation solide, pour répondre rapidement aux questions des clients. Ce n’est parfois que pour les sécuriser, ou pour un détail sur un parcours, mais c’est ce qui fait de nous une vraie banque en ligne et non une plateforme.
+
+#### Bertrand Cizeau
+
+## “54 % des clients domicilient leur salaire
+
+chez Hello Bank!” 
+La banque en ligne de BNP Paribas vise deux millions de 
+clients d’ici 2030 et la rentabilité à la même échéance. Pour 
+y parvenir, elle souhaite que d’ici deux ans, 70 % des clients 
+utilisent Hello Bank! comme banque principale. Bertrand 
+Cizeau, directeur général, et Rémy Poulet, chief marketing 
+officer, font le point sur le développement commercial et 
+produit. 
+
+Bertrand Cizeau
+
+Depuis octobre 2022 : 
+Directeur général de Hello 
+Bank! 
+02/2012 - 08/2022 : 
+Directeur adjoint marque, 
+communication et qualité 
+puis directeur de la 
+communication groupe 
+puis directeur de la 
+communication et directeur 
+adjoint de l’engagement 
+d’entreprise – BNP Paribas 
+10/2009 - 10/2011 : 
+Directeur marque, 
+communication et publicité 
+– BNP Paribas Personal 
+Finance 
+10/2002 - 10/2008 : 
+Directeur de la 
+communication – Cetelem 
+10/1998 - 10/2001 : 
+Directeur général – Gamma 
+10/1994 - 10/1998 : 
+Responsable de la 
+communication financière 
+– Paribas 
+
+N°397 17
+
+Mars 2026
+
+L’ENTRETIEN
+
+Quels leviers d’acquisition privilégiez-vous ?
+
+Rémy Poulet. Notre stratégie de conquête évolue en permanence. Elle repose à la fois sur les canaux classiques de la banque en ligne – affichage, TV, parrainage… – et les leviers digitaux, qui prennent de plus en plus de place. Nous renforçons par exemple notre stratégie d’influence. Nous utilisons des modèles économétriques pour analyser en temps réel la contribution de chaque levier sur notre acquisition et pour ajuster le dispositif. Nous pilotons le ROI de chaque euro investi pour optimiser l’allocation de nos investissements sur les différents leviers, en prenant en compte la typologie et la qualité des profils que chacun nous apporte.
+
+Êtes-vous rentable ?
+
+B.C. Nous avons passé le cap de la rentabilité opérationnelle en 2025, ce qui signifie que nous couvrons tous nos coûts directs, mais pas encore les coûts indirects de refacturation par le groupe BNP Paribas (pour l’IT, le marketing…). D’ici 2030, nous visons la rentabilité complète avec un résultat net avant impôts positif. Pour y parvenir, nous misons sur une stratégie qui allie croissance et valeur. Notre PNB par client est le deuxième plus élevé des banques en ligne [derrière Fortuneo mais devant BoursoBank, Monabanq et BforBank, Ndlr].
+
+Quels produits avez-vous lancé en 2025 ?
+
+R.P. Dans l’application, nous avons déployé le paiement instantané entre particuliers avec Wero, qui se développe très fortement, ainsi que Hello Start +, un service de mobilité bancaire directement intégré au parcours d’entrée en relation. Pour l’achat ou la location de véhicules, nous avons aussi déployé la plateforme mobility4You, portée par plusieurs métiers du groupe BNP Paribas et qui permet à nos clients d’avoir accès à un large catalogue de véhicules. Sur le segment de crédit immobilier, il est désormais possible de le suspendre en toute autonomie et d’autres nouveautés seront introduites prochainement. B.C. Pour le crédit à la consommation, nous avons déployé un nouveau parcours en ligne pour les clients qui sont chez Hello Bank! depuis plus de six mois : ils peuvent faire une demande en trois clics et reçoivent une réponse en moins de 10 minutes, avec le virement des fonds dans la foulée.
+
+Quels sont les résultats du chatbot HelloïZ ?
+
+R.P. Le chatbot boosté à l’IA générative HelloïZ a été généralisé le 19 janvier [l’annonce officielle du déploiement a été réalisée le 11 mars, Ndlr]. Le taux de rebond auprès du service client a été réduit par trois à la suite d’un contact avec le chatbot, qui a été testé en 2025 auprès de 250 000 clients et a déjà traité 300 000 interactions.
+
+Quel bilan tirez-vous du programme de cashback lancé en 2023 avec Paylead, Hello Extra ?
+
+R.P. La force du programme, c’est d’être proactif et non réactif. l’objectif n’est pas que le client se rende compte par hasard qu’il a reçu du cashback, mais que nous animions au quotidien le programme avec de nombreuses offres. Actuellement, plus d’une centaine sont disponibles et plus de 200 000 clients se sont enrôlés dans le programme depuis son lancement, avec 1,8 million d’euros reversés à nos clients au total. Surtout, nous observons que les clients qui étaient auparavant faiblement actifs sur l’application (moins d’une transaction par mois), et qui commencent à utiliser le programme, augmentent notablement leur utilisation, avec une hausse moyenne de 17 % du nombre de transactions cartes. n
+
+Propos recueillis par Aude Fredouelle
+
+n n n
+
+BANQUES NUMÉRIQUES
+
+Rémy Poulet
+
+Depuis 2025 : chief 
+marketing & business 
+development officer d’hello 
+bank! 
+2017 - 2025 : strategic 
+venture investments & new 
+business models expert 
+puis strategix venture 
+investments, partnerships 
+& new business models 
+manager puis head of 
+strategy and venture for 
+digital banks & small 
+business customers chez 
+BNP Paribas 
+2022 - 2025 : cofondateur 
+de Neo Founders 
+2014 - 2017 : senior 
+consultant chez Kurt Salmon 
+2013 : consultant chez 
+Accenture 
+
+N°397 18
+
+Mars 2026
+
+F I N T E C H BANQUES NUMÉRIQUES ACTUALITÉ
+
+D
+
+ans le cadre de son panorama annuel sur le nombre de clients et les offres des banques en ligne, challengers et néobanques (lire pages 2 et 10), mind Fintech s’est penché sur les partenaires de Banking-as-a-Service et/ou de core banking des acteurs qui ont choisi de faire appel à eux. Il s’agit majoritairement des néobanques, qui ont fait le choix de ne pas demander leur propre agrément, mais aussi d’acteurs agréés recourant à des partenaires pour leur core banking system, quand ils acceptent de partager leur nom – comme BforBank avec Temenos. Le pionnier Treezor (groupe Société Générale) et Xpollens (groupe BPCE), sont les plus représentés, puisqu’ils équipent chacun quatre acteurs. C’était cinq l’année passée pour Treezor, avant la liquidation judiciaire d’OnlyOne. Celle de Kard a fait perdre un acteur à Okali (groupe Crédit Agricole). Treezor, détenu par le groupe Société Générale, est en passe d’être racheté par l’application de trading Shares. Reste à savoir si le positionnement de la plateforme en sera impacté. Money Walkie et Helios travaillent toujours avec deux prestataires : Treezor et Xpollens pour le premier, Okali et Skaleet pour le second. Green Got, de son côté, reste agent de l’établissement de monnaie électronique Edenred Payment Solutions le temps de finaliser le développement de son propre core banking, d’ici l’été 2026. n
+
+Aude Fredouelle, Aymeric Marolleau, Caroline Soutarson et Antoine Duroyon
+
+Quels partenaires de BaaS choisissent les néobanques ? Treezor et Xpollens demeurent les plateformes de Banking-as-a-Service les mieux représentées parmi les néobanques françaises.
+
+Treezor et Xpollens sont les plus représentés
+
+N°397 19
+
+Mars 2026
+
+F I N T E C H BANQUES NUMÉRIQUES ACTUALITÉ
+
+D
+
+ans le cadre de son panorama annuel sur le nombre de clients et les offres des banques en ligne, challengers et néobanques (lire pages 2 et 10), mind Fintech étudie les schemes cartes choisis par ces acteurs. Visa est parvenu à dépasser Mastercard en 2025, puisque l’Américain travaille avec 61 % des acteurs présents en France, soit 9 points de pourcentage de plus qu’en 2024, contre 46 % pour Mastercard (-10 points). Le total est supérieur à 100 % car Revolut et Moneywalkie s’appuient à la fois sur Visa et Mastercard. Si Visa travaille avec la majorité des banques en ligne françaises, Mastercard s’était dernièrement particulièrement imposé auprès des néobanques et des challengers. Ainsi, en février 2018, le directeur fintech Europe de Visa, Vish Sowani, expliquait à mind Fintech la stratégie mise en place par la société pour “rattraper son retard auprès des fintech européennes”. Le pari est réussi dans l’Hexagone, où
+
+Visa a comblé son retard en 2025 auprès des nouveaux acteurs. Notamment parce que Mastercard travaillait avec Kard et OnlyOne, qui ont fermé l’année dernière, tandis que Visa équipe les quatre acteurs qui ont rejoint notre panel : la néobanque néocalédonienne Be-bunq, mais surtout trois acteurs internationaux se diversifiant sur la banque au quotidien – Wise (qui collabore avec les deux schemes états-uniens mais seulement avec Visa dans l’Hexagone), Trade Republic et Klarna. Trois banques en ligne travaillent aussi avec le GIE CB (AXA Banque, Fortuneo et Monabanq). Mais malgré la volonté affichée par le GIE CB de convaincre le segment des challengers et néobanques, ainsi que BoursoBank, de le rejoindre, aucun de ces acteurs n’affiche le scheme français. n
+
+Aude Fredouelle, Aymeric Marolleau, Antoine Duroyon et Caroline Soutarson
+
+Visa devient le partenaire privilégié des banques en ligne et challengers en France Visa est parvenu à dépasser Mastercard en 2025, devenant le partenaire privilégié des banques en ligne, challengers et néobanques. En parallèle, malgré la volonté affichée par le GIE CB de convaincre les nouveaux entrants de rejoindre le scheme français, aucun de ces acteurs ne l’a encore fait.
+
+Malgré la volonté affichée par le GIE CB de convaincre le segment des challengers et néobanques, ainsi que BoursoBank, de le rejoindre, aucun de ces acteurs n’affiche le scheme français
+
+Mars 2026
+
+N°397 20
+
+ABONNEMENT
+
+### mind Fintech, l’information stratégique de l’industrie financière, à travers ses enjeux économiques, technologiques, politiques et réglementaires
+
+L’INFORMATION AU COEUR DE VOS STRATÉGIES
+
+Active Watch RESEARCH TRAINING
+
+Veille - Analyse - Network
+
+information sur-mesure Eligible au budget formation Certification Qualiopi
+
+| Une couverture | marché à travers: | Briefez un | analyste sur vos | Des masterclass | |
+| --- | --- | --- | --- | --- | --- |
+| | | besoins | et attentes | Des formations | courtes inter ou |
+| Une base de | donnée en ligne | | | intra | entreprise |
+| Un briefing quotidien | | Recevez | les informations dans | Des séminaires | |
+| Une newsletter | hebdomadaire | le livrable | de votre choix | Des programmes | annuels sur |
+| Des rencontres | exclusives en off | (benchmark, | panorama, | mesure | |
+| | | screening, | analyse marché, livre | Coaching | personnalisé |
+
+blanc)
+
+Sur devis Abonnement annuel
+
+Sur devis
+
+CONTACTEZ-NOUS Gauthier Aebischer gaebischer@groupe-mind.com
+
+Prendre rdv
+
+F I N T E C H
+
+RÉDACTION 
+redaction@mindfintech.fr 
+DATA & LAB: 
+RÉDACTEUR EN CHF 
+Aymeric Marolleau 
+DÉVELOPPEMENT 
+COMMERCIAL 
+Stafford Silien 
+ssilien@groupe-mind.com 
+mind Fintech est un service 
+de presse en ligne édité 
+par la société Frontline 
+MEDIA (membre du Spiil) 
+n° CPPAP : 0625 Y 95146 
+Siège social : 8 boulevard 
+de Sébastopol 
+75004 Paris. 
+SAS au capital de 2 315 € 
+RÉDACTRICE EN CHEF 
+ADJOINTE 
+Aude Fredouelle 
+afredouelle@mindfintech.fr 
+CHEFFE DE RUBRIQUE 
+Caroline Soutarson 
+csoutarson@mindfintech.fr 
+SECRÉTAIRE DE 
+RÉDACTION 
+Sophie Deplus 
+DIRECTEUR 
+DE LA PUBLICATION 
+Pierre-Yves Platini 
+pyplatini@groupe-mind. 
+com 
+DIRECTRICE DES 
+RÉDACTIONS 
+Sandrine Cochard 
+scochard@groupe-mind. 
+com 
+RÉDACTEUR EN CHEF 
+Antoine Duroyon 
+aduroyon@mindfintech.fr 
+
+mind Fintech- 8 boulevard de Sébastopol 75004 Paris Tel: +33 (0)1 57 40 60 09 – email: redaction@mindfintech.fr - www.mind.eu.com/fintech - Copyright 2026 FrontLine Media - Toute reproduction interdite mind.eu.com/fintech
+
+##### F I N T E C H
+

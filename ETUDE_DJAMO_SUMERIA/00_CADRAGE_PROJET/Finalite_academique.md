@@ -1,62 +1,69 @@
-# Finalité académique et stratégique du projet
+# Finalité académique et admissions en école de commerce
 
-## Qui réalise l'étude
+Cette étude indépendante collective est réalisée par deux étudiants de Bachelor Informatique à l'**ECE Paris** :
 
-Étude **indépendante collective** réalisée par **Mohamed Ndiaye** et **Samuel Ouattara**, étudiants en Bachelor Informatique à l'**ECE Paris**.
+- **Mohamed Ndiaye** (P1 — Finance, business, stratégie)
+- **Samuel Ouattara** (P2 — Technologie, réglementation, environnement)
 
-## Double finalité
+Elle poursuit une **double finalité**.
 
-### 1. Finalité analytique
+---
 
-Produire une étude comparative rigoureuse sur Djamo (Côte d'Ivoire) et Sumeria (France), en analysant les relations entre :
+## 1. Finalité analytique
 
-- innovation technologique ;
-- modèles économiques ;
-- performance financière ;
-- réglementation ;
-- création de valeur.
+Comprendre comment l'innovation technologique influence les modèles économiques, la performance financière et la création de valeur des fintechs, à travers une comparaison entre **Djamo** en Côte d'Ivoire et **Sumeria** en France.
 
-### 2. Finalité académique et candidature (AST)
+Fil conducteur (orientation B) :  
+**Environnement → Innovation technologique → Modèle économique → Création de valeur**
 
-Constituer une réalisation académique et extrascolaire valorisable dans le cadre de **candidatures en admissions sur titre (AST)** aux programmes Grande École (niveau Master) des écoles suivantes :
+---
 
-- HEC Paris
-- ESSEC Business School
-- ESCP Business School
-- EDHEC Business School
-- emlyon business school
+## 2. Finalité académique et professionnelle (AST)
+
+Constituer une réalisation concrète et documentée pouvant être valorisée dans les candidatures en **admissions sur titre (AST)** aux programmes Grande École des écoles de commerce ciblées :
+
+| École |
+|-------|
+| HEC Paris |
+| ESSEC Business School |
+| ESCP Business School |
+| EDHEC Business School |
+| emlyon business school |
 
 L'intégration d'une école du Top 5 français après le Bachelor est un **objectif majeur** du projet, pas une conséquence secondaire.
 
-## Ce que le dossier doit permettre de documenter
+Le projet devra permettre de démontrer :
 
-| Compétence / preuve | Où la montrer |
-|---------------------|---------------|
-| Rigueur de la démarche de recherche | Méthodologie + registre des sources |
-| Qualité des analyses financières et stratégiques | Rapport + Tableaux A/B + BMC |
-| Compréhension des enjeux économiques de la FinTech | Chapitres modèle / valeur / comparaison |
-| Autonomie et prise d'initiative | Journal de contributions + livrables |
-| Travail collaboratif à deux | Répartition des rôles + relectures croisées |
-| Contribution individuelle de chaque membre | `Journal_contributions.md` |
-| Compétences acquises et résultats concrets | Synthèse exécutive + dossier candidature |
+- la capacité à mener une étude indépendante ;
+- la compréhension des modèles économiques et des enjeux financiers ;
+- l'aptitude à analyser des stratégies d'entreprise ;
+- la capacité à relier les technologies aux enjeux business ;
+- la rigueur méthodologique et la vérification des sources ;
+- le travail collaboratif et les **contributions individuelles**.
 
-## Exports professionnels attendus (dossier candidature)
+---
 
-- Rapport PDF
-- Synthèse exécutive
-- Présentation orale
-- Bibliographie / registre des sources
-- Méthodologie
-- Répartition des contributions
+## 3. Livrables
 
-## Formulations à utiliser / à éviter
+| Livrable | Usage |
+|----------|--------|
+| Rapport détaillé | Pièce d’analyse principale |
+| Synthèse exécutive | CV / essays / pièce jointe courte |
+| Présentation | Oral / entretien |
+| Bibliographie / registre SRC | Preuve de rigueur |
+| Méthodologie + contributions | Preuve binôme + apport personnel |
 
-| Utiliser | Ne pas utiliser |
-|----------|-----------------|
-| Étude indépendante collective | Projet du ECE Finance Club |
-| Projet extrascolaire / initiative personnelle | Recherche universitaire officielle |
-| Réalisation valorisable en candidature AST | Publication scientifique |
+Guide pratique : `08_DOSSIER_CANDIDATURE/Comment_valoriser_en_AST.md`
 
-## Conseil de posture
+---
 
-Ne pas construire l'étude uniquement « pour plaire aux jurys ». Produire un travail intellectuellement sérieux, puis savoir expliquer ce qu'il révèle des compétences et du projet professionnel. C'est cette cohérence qui renforce les candidatures.
+## 4. Posture et formulations
+
+| Faire | Ne pas faire |
+|-------|----------------|
+| Travail intellectuellement sérieux d’abord | Rapport « publicitaire » pour les jurys |
+| Expliquer ce que l’étude révèle des compétences | Surestimer ou inventer des résultats |
+| Dire : étude indépendante collective extrascolaire | Dire : projet ECE Finance Club |
+| | Dire : recherche universitaire officielle / publication scientifique |
+
+**Conseil :** ne pas construire l'étude uniquement pour plaire aux jurys. Produire un travail sérieux, puis savoir expliquer ce qu'il révèle du projet professionnel.

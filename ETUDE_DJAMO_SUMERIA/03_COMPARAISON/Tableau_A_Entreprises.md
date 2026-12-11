@@ -11,7 +11,7 @@
 | Partenaires | **BGFI Bank × Djamo CI** (BCEAO) ; **Ecobank** (CGU CI / stores) ; **Ecobank SN × Djamo** (BCEAO) ; Visa ; MM | TINK ; Bitpanda ; Google Cloud | SRC-016 ; SRC-017 ; SRC-011 |
 | Autorisations | EP **EP.CI.005/2025** (agrément 04/09/2025) ; SFD **A-1-1/25-1** ; EP Sénégal **EP.SN.010/2025** | EME ACPR ; CIB **17598** ; REGAFI **62677** | SRC-018 ; SRC-004 ; SRC-005 |
 | Sources de revenus | Abonnement Premium ; % MM ; frais hors UEMOA ; (SFD à part) | Abonnements Sumeria+/cartes ; frais inactivité ; autres frais annexe | SRC-002 ; SRC-014 |
-| Principaux concurrents | Mobile money, banques, autres EP/fintechs UMOA | Néobanques / banques digitales FR | À documenter |
+| Principaux concurrents | **Wave**, Orange Money, MTN, Moov ; Push ; banques ; autres EP | **BoursoBank**, **Revolut**, N26, Nickel ; banques en ligne | SRC-027 ; SRC-028 ; SRC-029 ; `Concurrents.md` |
 
 ## Différence structurelle clé
 

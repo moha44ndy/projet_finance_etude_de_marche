@@ -75,6 +75,14 @@ Relier chaque contrainte à un effet sur le modèle (coûts, partenaires, produi
 
 Voir `Repartition_roles.md` : Personne 1 (finance/business/stratégie) × Personne 2 (techno/réglementation/environnement) + travail commun sur la comparaison.
 
-## 8. Profondeur
+## 8. Profondeur et hypothèse
 
-**Approfondi dans la limite des données publiques** (`Orientation_validee.md`).
+**Approfondi dans la limite des données publiques vérifiables** (`Orientation_validee.md`).
+
+**Hypothèse générale à tester** (non présumée vraie) :
+
+> L'innovation technologique contribue à la création de valeur des fintechs en améliorant l'expérience client, l'efficacité opérationnelle et le développement commercial, mais son impact dépend du modèle économique et de l'environnement réglementaire.
+
+## 9. Contributions individuelles
+
+Le dossier final documente responsabilités, recherches individuelles, analyses conjointes et compétences de chaque membre (`Journal_contributions.md`).

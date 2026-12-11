@@ -1,19 +1,65 @@
-# Plan du rapport final
+# Plan du rapport final — RÉFÉRENCE DE RÉDACTION
 
-Cible indicative : **25–35 pages hors annexes**, uniquement si les données le justifient.
+**Validation binôme :** Mohamed Ndiaye (P1) ✅ · Samuel Ouattara (P2) ✅  
+**Date :** 2026-12-11  
 
-| Partie | Contenu | Statut rédaction |
-|--------|---------|------------------|
-| Synthèse exécutive | 1–2 pages : résultats et réponse à la problématique | À faire |
-| Introduction | Contexte, intérêt, problématique, objectifs | À faire |
-| 1. Présentation | Historique, positionnement, environnement | À faire |
-| 2. Modèles économiques | Valeur, revenus, coûts, partenaires + BMC | À faire |
-| 3. Innovation technologique | Services numériques, infra documentée, sécurité, UX | À faire |
-| 4. Création de valeur | Client / entreprise / marché | À faire |
-| 5. Analyse financière | Revenus, croissance, financement, limites | À faire |
-| 6. Cadres réglementaires | CI/UMOA et France/UE | À faire |
-| 7. Comparaison stratégique | Similitudes, différences, succès, limites | À faire |
-| Conclusion | Réponse à la problématique, enseignements, perspectives | À faire |
-| Annexes | Sources, tableaux, méthodo, glossaire, entretiens | À faire |
+## Orientation figée
 
-**Ne pas commencer la rédaction longue** avant la fin de la phase de vérification (semaine 4).
+| Élément | Décision |
+|---------|----------|
+| Ambition **B** | Analyser comment l’innovation technologique crée de la valeur |
+| Objet **A** | Comparer Djamo et Sumeria |
+| Méthode **C** | Tester une hypothèse à partir de données vérifiables |
+| Fil conducteur | Environnement → Technologie → Modèle économique → Création de valeur |
+
+**Hypothèse :** voir `00_CADRAGE_PROJET/Orientation_validee.md` (à confirmer / nuancer / infirmer partiellement en conclusion — **sans gagnant artificiel**).
+
+---
+
+## Décisions figées de pilotage
+
+1. **P1 (Mohamed)** pilote les chapitres **2, 4 et 5**.
+2. **P2 (Samuel)** pilote les chapitres **3 et 6**.
+3. **Commun :** chapitres **1 et 7**, introduction, conclusion, synthèse, slides AST.
+4. La comparaison porte sur **les deux entreprises dans chaque domaine** — pas deux études juxtaposées.
+5. Cible **25–35 pages** = indicative ; **qualité des preuves > volume**.
+6. Ch. 6 : « CI/UMOA (EP) » et « France/UE (EME) » = **repères de travail**, pas des statuts présumés. Vérifier agréments exacts, activités **directes** vs **partenaires**, textes **en vigueur** vs **propositions**.
+
+---
+
+## Structure
+
+| Partie | Contenu | Lead | Chaîne | Statut |
+|--------|---------|------|--------|--------|
+| Synthèse exécutive | Résultats + problématique + statut hypothèse | Commun | Synthèse | Brouillon v1 |
+| Introduction | Contexte, problématique, objectifs, méthodo | Commun | Cadrage | Brouillon v1 |
+| 1. Présentation & environnement | Historique, positionnement, marchés | Commun (P1+P2) | Environnement | Brouillon v1 |
+| 2. Modèles économiques | BMC, revenus, coûts, partenaires | **P1** | Modèle | Brouillon v1 |
+| 3. Innovation technologique | Services numériques, sécurité, infra doc., UX | **P2** | Technologie | Brouillon v1 |
+| 4. Création de valeur | Client / entreprise / marché | **P1** | Valeur | Brouillon v1 |
+| 5. Analyse financière | Revenus, croissance, financement, limites | **P1** | Résultats | Brouillon v1 |
+| 6. Cadres réglementaires | Repères EP/EME + vérifs entité par entité | **P2** | Régulation → modèle | Brouillon v1 |
+| 7. Comparaison stratégique | Transversal, environnement vs choix | Commun | Test hypothèse | Brouillon v1 |
+| Conclusion | 7 questions + statut hypothèse | Commun | Réponse | Brouillon v1 |
+| Annexes | SRC, tableaux, méthodo, contributions | Commun | Preuves AST | Amorcé |
+
+---
+
+## Séquençage recommandé
+
+| Étape | Résultat concret attendu | Fichier / outil |
+|------:|--------------------------|-----------------|
+| **1. Gaps documentaires** | Registre des points à vérifier, sources officielles, statut des textes | [`04_REGISTRE_DES_SOURCES/Matrice_gaps_documentaires.md`](../04_REGISTRE_DES_SOURCES/Matrice_gaps_documentaires.md) |
+| **2. Revue croisée P1 × P2** | Contrôle chiffres, entités, périmètres, interprétations | Checklist dans la matrice + journal |
+| **3. Rédaction chapitres 1–6** | Six chapitres documentés et relus | `06_RAPPORT_FINAL/` |
+| **4. Comparaison et conclusion** | Analyse transversale, 7 questions, statut hypothèse | Ch. 7 + conclusion |
+| **5. Slides et dossier AST** | Présentation, synthèse, biblio, preuves contributions | `07_PRESENTATION/` + `08_DOSSIER_CANDIDATURE/` |
+
+**Règle :** traiter les lacunes **P0** de la matrice avant de rédiger les paragraphes concernés.
+
+---
+
+## Prochaine action immédiate
+
+→ **Étapes 1–5 (fond) :** rapport v1 + script slides + annexes AST prêts.  
+→ **Reste :** export PDF/PPT, relecture binôme, re-vérifier DSP3/PSR après le **15/12/2026**.

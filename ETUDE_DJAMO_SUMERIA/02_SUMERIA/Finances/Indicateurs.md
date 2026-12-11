@@ -9,6 +9,8 @@
 | Résultat net | **perte 19,3 M€** (dite stable) | 2024 | EUR | Lydia Solutions | Presse | SRC-019 | À recouper |
 | Capital social | 1 794 792 € | Consulté 2026 | EUR | Lydia Solutions | Mentions légales | SRC-005 | Vérifié |
 | Utilisateurs Sumeria / bancaires | ~2 M au rebranding (mai 2024) ; ~1,9 M services bancaires (début 2025, CEO) | 2024–2025 | — | Périmètre Sumeria / Lydia Comptes | Presse / interview | SRC-020 ; SRC-021 | À recouper |
+| Cartes activées | **2,1 M** fin 2025 (vs 1,7 M N-1) | 2025 | — | Sumeria | Presse spécialisée | SRC-029 | À recouper |
+| Financements cumulés | **~227–235 M€** (7 tours 2013–2021) | 2013–2021 | EUR | Lydia Solutions | Presse / CP | SRC-022 → 026 | À recouper totaux |
 | Cible clients | 5 M d'ici 2027 (déclaré) | Horizon 2027 | — | Sumeria | Presse | SRC-020 | Déclaratif |
 | CA comptable distinct du PNB | À confirmer sur comptes annuels | — | — | — | — | — | Les Echos évoquent aussi « 20 M de revenus » — **ne pas fusionner** avec 22,6 M€ PNB sans source primaire |
 

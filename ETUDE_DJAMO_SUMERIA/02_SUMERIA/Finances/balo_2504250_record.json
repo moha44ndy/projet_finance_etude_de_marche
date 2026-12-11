@@ -1,0 +1,23 @@
+﻿{
+    "id_annonce":  "202509102504250109",
+    "dateparution":  "2025-09-10",
+    "societes_noms":  [
+                          "Lydia Solutions"
+                      ],
+    "siren":  [
+                  "534479589"
+              ],
+    "numero_affaire":  "2504250",
+    "parutiondate":  "20250910",
+    "parutionnumero":  "109",
+    "categorie_code":  "4",
+    "categorie_categorie_n1_code":  "4.1",
+    "facette_categorie_code":  "4-4.1",
+    "facette_categorie_libelle":  "PUBLICATIONS PERIODIQUES##Comptes annuels",
+    "fichiers_joints_fichier_pdf_text":  "202509102504250.pdf",
+    "fichiers_joints_fichier_pdf_size":  "13431",
+    "noms_societe":  "{\"NOM_SOCIETE\": {\"@rcs\": \"534 479 589\", \"#text\": \"Lydia Solutions\"}}",
+    "ftcontent":  "Les comptes annuels au 31 décembre 2024, approuvés par l’assemblée générale ordinaire des associés du 28 avril 2025, ont été publiés dans le journal « L\u0027Itinérant » du 4 septembre 2025.",
+    "dateparution_str":  "2025-09-10",
+    "num_bulletin":  "109"
+}

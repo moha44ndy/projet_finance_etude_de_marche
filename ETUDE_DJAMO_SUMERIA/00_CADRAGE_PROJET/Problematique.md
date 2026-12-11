@@ -48,11 +48,11 @@ Comparer les **offres fintech et entreprises exploitantes** (services réels, en
 
 ### Statut de validation équipe
 
-- [ ] Problématique validée
-- [ ] Orientation validée (`Orientation_validee.md`)
-- [ ] Plan du rapport validé
-- [ ] Répartition à deux validée + noms renseignés
+- [x] Problématique validée (alignée orientation B)
+- [x] Orientation validée par **Mohamed Ndiaye** et **Samuel Ouattara** — B + A + C + approfondi (`Orientation_validee.md`)
+- [x] Plan du rapport validé (`06_RAPPORT_FINAL/Plan_rapport.md`)
+- [x] Répartition à deux validée + noms renseignés
 
-**Date de validation :** 2026-12-11 (noms enregistrés ; orientation à cocher dans `Orientation_validee.md`)  
-**Personne 1 — Finance / business / stratégie :** Mohamed Ndiaye  
-**Personne 2 — Techno / réglementation / environnement :** Samuel Ouattara
+**Date validation cadrage (binôme) :** 2026-12-11  
+**Personne 1 — Finance / business / stratégie :** Mohamed Ndiaye ✅  
+**Personne 2 — Techno / réglementation / environnement :** Samuel Ouattara ✅

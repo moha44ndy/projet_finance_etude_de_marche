@@ -26,6 +26,13 @@ Client · Entreprise · Marché
 
 C'est cette chaîne que la problématique demande d'analyser.
 
+## Hypothèse générale (orientation validée)
+
+> L'innovation technologique contribue à la création de valeur des fintechs en améliorant l'expérience client, l'efficacité opérationnelle et les possibilités de développement commercial, **mais** son impact dépend du modèle économique et de l'environnement réglementaire dans lequel elles évoluent.
+
+À **tester** tout au long de l'étude — pas à tenir pour vraie a priori.  
+Voir `Orientation_validee.md`.
+
 ---
 
 ## Recherche 1 — Entreprises et environnement

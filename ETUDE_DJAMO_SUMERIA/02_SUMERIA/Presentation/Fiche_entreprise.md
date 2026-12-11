@@ -47,5 +47,5 @@
 - [x] Mentions légales (URL SRC-005)
 - [x] Convention de compte de paiement (URL SRC-006)
 - [ ] Grille tarifaire / brochure frais
-- [ ] Fiche REGAFI / ACPR (capture)
+- [x] Fiche REGAFI / ACPR (capture 11/12/2026) — SRC-054
 - [ ] Chronologie Lydia → Sumeria

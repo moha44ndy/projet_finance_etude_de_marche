@@ -1,6 +1,6 @@
 # Checklist de lancement
 
-**Progression cadrage : quasi complète — validation équipe restante**
+**Progression cadrage : COMPLÈTE (2026-12-11)**
 
 ## Espace & méthodo
 
@@ -8,19 +8,22 @@
 - [x] Initialiser l'espace Cursor
 - [x] Cadre analytique (pourquoi chaque recherche)
 - [x] Finalité AST Top 5 documentée
-- [x] Répartition corrigée pour **2 personnes**
-- [ ] Valider l'orientation (`Orientation_validee.md`) à deux
-- [x] Renseigner les noms Personne 1 / Personne 2 _(Mohamed Ndiaye / Samuel Ouattara — rôles proposés à confirmer)_
-- [x] Créer le registre des sources (SRC-001 → 013)
+- [x] Répartition pour **2 personnes** (Mohamed / Samuel)
+- [x] Orientation validée — B + A + C + approfondi (binôme ✅)
+- [x] Plan du rapport validé
+- [x] Registre des sources (SRC-001 → 041+)
 - [x] Instruction BCEAO n°001-01-2024 (PDF local)
-- [x] Statuts juridiques principaux identifiés (EP / SFD / EME)
-- [ ] Archiver PDF/captures CGU Djamo & mentions Sumeria
-- [ ] Approfondir modèles économiques (tarifs Sumeria manquants)
+- [x] Statuts juridiques principaux (EP / SFD / EME)
+- [x] Collecte P1 (BMC, finance, concurrence, positionnement)
+- [x] Collecte P2 (techno, EP vs EME, contraintes)
+- [ ] Archiver PDF/captures CGU locales (traces)
+- [ ] Revue croisée P1 × P2
+- [ ] Rédaction des chapitres
 
-## Prochaines actions immédiates
+## Prochaines actions
 
-1. Valider à deux : orientation B + profondeur « approfondi / données publiques »
-2. Compléter les noms dans `Repartition_roles.md`
-3. Personne 1 : BMC + revenus Djamo (déjà amorcé) puis tarifs/ levées Sumeria
-4. Personne 2 : lire Instruction BCEAO + cartographie réglementaire comparative
-5. Commun : tenir `Journal_contributions.md` dès la première semaine de collecte
+1. Traiter gaps **P0** dans `04_REGISTRE_DES_SOURCES/Matrice_gaps_documentaires.md`
+2. Revue croisée Mohamed × Samuel (chiffres, entités, textes en vigueur)
+3. Rédaction chapitres 1–6 selon `Plan_rapport.md`
+4. Ch. 7 + conclusion (statut de l’hypothèse)
+5. Slides + dossier AST

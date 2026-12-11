@@ -7,11 +7,11 @@
 
 | # | Preuve | Emplacement | Ce qu'elle démontre au jury | Statut |
 |---|--------|-------------|-----------------------------|--------|
-| 1 | Rapport PDF | `06_RAPPORT_FINAL/` | Analyse stratégique & financière, esprit critique | À faire |
-| 2 | Synthèse exécutive | `06_RAPPORT_FINAL/` | Capacité à synthétiser et prioriser | À faire |
-| 3 | Présentation orale | `07_PRESENTATION/` | Communication, défense d'une analyse | À faire |
-| 4 | Méthodologie + bibliographie / registre SRC | `00_CADRAGE_PROJET/` + `04_REGISTRE_DES_SOURCES/` | Rigueur de recherche | Amorcé |
-| 5 | Répartition + journal des contributions | `Repartition_roles.md` + `Journal_contributions.md` | Travail en binôme + apport individuel | Amorcé |
+| 1 | Rapport (md → PDF) | `06_RAPPORT_FINAL/` (ch.1–7 + intro/conclusion) | Analyse stratégique & financière, esprit critique | Brouillon v1 md |
+| 2 | Synthèse exécutive | `06_RAPPORT_FINAL/Synthese_executive.md` | Capacité à synthétiser et prioriser | Brouillon v1 md |
+| 3 | Présentation orale | `07_PRESENTATION/Slides_contenu.md` + `Notes_orateur.md` | Communication, défense d'une analyse | Script 12 slides |
+| 4 | Méthodologie + bibliographie / registre SRC | `Methodologie_et_sources_extrait.md` + registre | Rigueur de recherche | Extrait + registre |
+| 5 | Répartition + journal des contributions | `Annexe_contributions_binome.md` + journal | Travail en binôme + apport individuel | Annexe prête |
 
 ## Compétences à rendre visibles dans les essays / entretiens AST
 
