@@ -1,6 +1,6 @@
 # Plan du rapport final — RÉFÉRENCE DE RÉDACTION
 
-**Validation binôme :** Mohamed Ndiaye (P1) ✅ · Samuel Ouattara (P2) ✅  
+**Validation binôme :** Mohamed Ndiaye (finance / business / techno) ✅ · Samuel Ouattara (stratégie / réglementation / environnement) ✅  
 **Date :** 2026-12-11  
 
 ## Orientation figée
@@ -18,9 +18,9 @@
 
 ## Décisions figées de pilotage
 
-1. **P1 (Mohamed)** pilote les chapitres **2, 4 et 5**.
-2. **P2 (Samuel)** pilote les chapitres **3 et 6**.
-3. **Commun :** chapitres **1 et 7**, introduction, conclusion, synthèse, slides AST.
+1. **Mohamed** pilote les chapitres **2, 3, 4 et 5** (finance, business, technologie).
+2. **Samuel** pilote les chapitres **1 (environnement), 6 et 7** (réglementation, stratégie).
+3. **Commun :** introduction, conclusion, synthèse, slides AST (relecture croisée obligatoire).
 4. La comparaison porte sur **les deux entreprises dans chaque domaine** — pas deux études juxtaposées.
 5. Cible **25–35 pages** = indicative ; **qualité des preuves > volume**.
 6. Ch. 6 : « CI/UMOA (EP) » et « France/UE (EME) » = **repères de travail**, pas des statuts présumés. Vérifier agréments exacts, activités **directes** vs **partenaires**, textes **en vigueur** vs **propositions**.
@@ -31,16 +31,16 @@
 
 | Partie | Contenu | Lead | Chaîne | Statut |
 |--------|---------|------|--------|--------|
-| Synthèse exécutive | Résultats + problématique + statut hypothèse | Commun | Synthèse | Brouillon v1 |
-| Introduction | Contexte, problématique, objectifs, méthodo | Commun | Cadrage | Brouillon v1 |
-| 1. Présentation & environnement | Historique, positionnement, marchés | Commun (P1+P2) | Environnement | Brouillon v1 |
-| 2. Modèles économiques | BMC, revenus, coûts, partenaires | **P1** | Modèle | Brouillon v1 |
-| 3. Innovation technologique | Services numériques, sécurité, infra doc., UX | **P2** | Technologie | Brouillon v1 |
-| 4. Création de valeur | Client / entreprise / marché | **P1** | Valeur | Brouillon v1 |
-| 5. Analyse financière | Revenus, croissance, financement, limites | **P1** | Résultats | Brouillon v1 |
-| 6. Cadres réglementaires | Repères EP/EME + vérifs entité par entité | **P2** | Régulation → modèle | Brouillon v1 |
-| 7. Comparaison stratégique | Transversal, environnement vs choix | Commun | Test hypothèse | Brouillon v1 |
-| Conclusion | 7 questions + statut hypothèse | Commun | Réponse | Brouillon v1 |
+| Synthèse exécutive | Résultats + problématique + statut hypothèse | Commun | Synthèse | Brouillon v1.1 |
+| Introduction | Contexte, problématique, objectifs, méthodo | Commun | Cadrage | Brouillon v1.1 |
+| 1. Présentation & environnement | Historique, positionnement, marchés | **Samuel** | Environnement | Brouillon v1.1 |
+| 2. Modèles économiques | BMC, revenus, coûts, partenaires | **Mohamed** | Modèle | Brouillon v1.1 |
+| 3. Innovation technologique | Services numériques, sécurité, infra doc., UX | **Mohamed** | Technologie | Brouillon v1.1 |
+| 4. Création de valeur | Client / entreprise / marché | **Mohamed** | Valeur | Brouillon v1.1 |
+| 5. Analyse financière | Revenus, croissance, financement, limites | **Mohamed** | Résultats | Brouillon v1.1 |
+| 6. Cadres réglementaires | Repères EP/EME + vérifs entité par entité | **Samuel** | Régulation → modèle | Brouillon v1.1 |
+| 7. Comparaison stratégique | Transversal, environnement vs choix | **Samuel** (+ relecture Mohamed) | Test hypothèse | Brouillon v1.1 |
+| Conclusion | 7 questions + statut hypothèse | Commun | Réponse | Brouillon v1.1 |
 | Annexes | SRC, tableaux, méthodo, contributions | Commun | Preuves AST | Amorcé |
 
 ---
@@ -61,5 +61,6 @@
 
 ## Prochaine action immédiate
 
-→ **Étapes 1–5 (fond) :** rapport v1 + script slides + annexes AST prêts.  
-→ **Reste :** export PDF/PPT, relecture binôme, re-vérifier DSP3/PSR après le **15/12/2026**.
+→ **Référence de travail figée pour la suite :** brouillon **v1.1** (11/12/2026) — intro → ch.7 + conclusion + synthèse.  
+→ **Pas encore** un rapport final validé : vérifications sources primaires avant publication / oral.  
+→ **Reste :** réaligner slides sur verdict v1.1 ; export PDF/PPT ; DSP3/PSR après le **15/12/2026**.

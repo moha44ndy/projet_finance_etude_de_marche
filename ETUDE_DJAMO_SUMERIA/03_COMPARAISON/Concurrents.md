@@ -1,4 +1,4 @@
-# Analyse concurrentielle — Djamo × Sumeria (P1 Mohamed Ndiaye)
+# Analyse concurrentielle — Djamo × Sumeria (Samuel Ouattara — stratégie)
 
 **Objectif :** comprendre le positionnement, pas dresser un classement « meilleur / pire ».
 

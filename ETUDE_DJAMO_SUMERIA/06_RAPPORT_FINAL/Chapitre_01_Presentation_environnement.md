@@ -1,6 +1,6 @@
 # Chapitre 1 — Présentation et environnement
 
-**Lead :** Commun (P1 Mohamed Ndiaye · P2 Samuel Ouattara)  
+**Lead :** Samuel Ouattara (environnement) — relecture Mohamed  
 **Statut :** Brouillon v1.1 — 2026-12-11 (passe critique ch.1/6)  
 **Chaîne :** Environnement  
 

@@ -1,4 +1,6 @@
-# Tâches Mohamed Ndiaye (P1) — suivi
+# Tâches Mohamed Ndiaye — finance / business / technologie
+
+> **Répartition 2026-12-11 :** Mohamed = finance, business, techno (ch. **2, 3, 4, 5**). Voir `Repartition_roles.md`.
 
 ## Fait
 

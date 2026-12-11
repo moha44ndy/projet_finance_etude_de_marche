@@ -1,7 +1,7 @@
 # Revue croisée P1 × P2 — avant rédaction
 
 **Date :** 2026-12-11  
-**Participants :** Mohamed Ndiaye (P1) · Samuel Ouattara (P2)  
+**Participants :** Mohamed Ndiaye (finance / business / techno) · Samuel Ouattara (stratégie / réglementation / environnement)  
 **Statut :** **Validée pour démarrer la rédaction** (collecte P0 fermée)
 
 ## 1. Checklist d’affirmations critiques

@@ -1,6 +1,6 @@
 # Chapitre 4 — Création de valeur
 
-**Lead :** P1 Mohamed Ndiaye  
+**Lead :** Mohamed Ndiaye (business / valeur)  
 **Statut :** Brouillon v1.1 — 2026-12-11 (passe critique finance)  
 **Chaîne :** Valeur  
 

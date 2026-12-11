@@ -31,8 +31,14 @@ Finalité AST : HEC · ESSEC · ESCP · EDHEC · emlyon
 | 4. Comparaison & conclusion | **v1.1** — hypothèse *partiellement confirmée / nuancée* |
 | 5. Slides & dossier AST | Scripts à **réaligner** sur verdict v1.1 ; export PDF/PPT restant |
 
+## Référence figée (conversation)
+
+**Rapport brouillon v1.1** (11/12/2026) = base de travail pour la suite.  
+Cadrage B+A+C inchangé · hypothèse *partiellement confirmée / nuancée* · efficacité opérationnelle non démontrée.  
+≠ rapport final validé (vérifs sources primaires encore requises).
+
 ## Prochaine action
 
-→ Aligner `07_PRESENTATION/Slides_contenu.md` sur le verdict v1.1 (efficacité non démontrée)  
+→ Aligner `07_PRESENTATION/Slides_contenu.md` sur le verdict v1.1  
 → Export PDF/PPT  
 → Re-check DSP3/PSR après **15/12/2026**

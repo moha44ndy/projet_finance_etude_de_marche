@@ -1,6 +1,6 @@
 # Cartographie réglementaire — EP (Djamo) vs EME (Sumeria)
 
-**Lead :** Samuel Ouattara (P2)  
+**Lead :** Samuel Ouattara (réglementation)  
 **Dernière mise à jour :** 2026-12-11  
 **Objectif :** montrer comment le statut réglementaire structure produits, partenaires, coûts et stratégie — pas un cours de droit isolé.
 

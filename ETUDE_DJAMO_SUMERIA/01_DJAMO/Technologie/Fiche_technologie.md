@@ -1,4 +1,4 @@
-# Djamo — Innovation technologique (P2 Samuel Ouattara)
+# Djamo — Innovation technologique (Mohamed Ndiaye)
 
 **Dernière mise à jour :** 2026-12-11  
 **Règle :** Confirmé = documentation fiable · Déclaré = entreprise/store · Hypothèse = analyse explicite

@@ -1,4 +1,6 @@
-# Tâches Samuel Ouattara (P2) — suivi
+# Tâches Samuel Ouattara — stratégie / réglementation / environnement
+
+> **Répartition 2026-12-11 :** Samuel = stratégie, réglementation, environnement (ch. **1, 6, 7**). Voir `Repartition_roles.md`.
 
 ## Fait (2026-12-11 — session P2)
 

@@ -2,7 +2,7 @@
 
 **Source :** SRC-007 — PDF local `20261211_BCEAO_Instruction_001-01-2024_services_paiement_UMOA.pdf`  
 **Statut gap :** Fermé  
-**Lead :** P2 (Samuel)
+**Lead :** Samuel Ouattara (réglementation)
 
 ## Texte (Chapitre II — Opérations interdites)
 

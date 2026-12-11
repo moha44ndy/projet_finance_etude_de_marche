@@ -1,6 +1,6 @@
 # Conclusion
 
-**Lead :** Commun (P1 · P2)  
+**Lead :** Commun (Mohamed · Samuel)  
 **Statut :** Brouillon v1.1 — 2026-12-11 (passe critique)  
 
 ---

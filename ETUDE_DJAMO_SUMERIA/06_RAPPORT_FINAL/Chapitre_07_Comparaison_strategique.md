@@ -1,6 +1,6 @@
 # Chapitre 7 — Comparaison stratégique
 
-**Lead :** Commun (P1 Mohamed Ndiaye · P2 Samuel Ouattara)  
+**Lead :** Samuel Ouattara (stratégie) — relecture Mohamed  
 **Statut :** Brouillon v1.1 — 2026-12-11 (passe critique — test d’hypothèse)  
 **Chaîne :** Test d’hypothèse  
 

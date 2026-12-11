@@ -1,6 +1,6 @@
 # Chapitre 5 — Analyse financière
 
-**Lead :** P1 Mohamed Ndiaye  
+**Lead :** Mohamed Ndiaye (finance)  
 **Statut :** Brouillon v1.1 — 2026-12-11 (passe critique finance)  
 **Chaîne :** Résultats  
 

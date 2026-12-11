@@ -1,4 +1,4 @@
-# Sumeria — Innovation technologique (P2 Samuel Ouattara)
+# Sumeria — Innovation technologique (Mohamed Ndiaye)
 
 **Dernière mise à jour :** 2026-12-11
 

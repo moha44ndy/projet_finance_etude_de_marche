@@ -1,6 +1,6 @@
 # Introduction
 
-**Lead :** Commun (P1 Mohamed Ndiaye · P2 Samuel Ouattara)  
+**Lead :** Commun (Mohamed Ndiaye · Samuel Ouattara)  
 **Statut :** Brouillon v1.1 — 2026-12-11 (harmonisé après passe critique)  
 
 ---
@@ -9,7 +9,7 @@
 
 Les fintechs de compte mobile se multiplient, mais elles n’opèrent pas dans le vide : leurs offres, leurs revenus et leur technologie sont **cadrés** par le **marché**, le **cadre réglementaire** et les **choix** d’entreprise — sans qu’un seul de ces facteurs n’explique tout. Comparer une fintech ivoirienne structurée autour du Mobile Money et une fintech française issue de Lydia permet d’observer cette dépendance sans la postuler a priori.
 
-Cette étude est menée de façon **indépendante** par deux étudiants de Bachelor Informatique à l’ECE Paris — **Mohamed Ndiaye** (P1 — finance, business, stratégie) et **Samuel Ouattara** (P2 — technologie, réglementation, environnement). Elle n’est ni un projet ECE Finance Club, ni une recherche universitaire officielle.
+Cette étude est menée de façon **indépendante** par deux étudiants de Bachelor Informatique à l’ECE Paris — **Mohamed Ndiaye** (finance, business, technologie) et **Samuel Ouattara** (stratégie, réglementation, environnement). Elle n’est ni un projet ECE Finance Club, ni une recherche universitaire officielle.
 
 ---
 
@@ -57,13 +57,13 @@ Détail : `00_CADRAGE_PROJET/Methodologie.md`.
 
 | Ch. | Contenu | Lead |
 |-----|---------|------|
-| 1 | Présentation & environnement | Commun |
-| 2 | Modèles économiques | P1 |
-| 3 | Innovation technologique | P2 |
-| 4 | Création de valeur | P1 |
-| 5 | Analyse financière | P1 |
-| 6 | Cadres réglementaires | P2 |
-| 7 | Comparaison stratégique | Commun |
+| 1 | Présentation & environnement | Samuel |
+| 2 | Modèles économiques | Mohamed |
+| 3 | Innovation technologique | Mohamed |
+| 4 | Création de valeur | Mohamed |
+| 5 | Analyse financière | Mohamed |
+| 6 | Cadres réglementaires | Samuel |
+| 7 | Comparaison stratégique | Samuel |
 | — | Conclusion (7 questions + statut hypothèse) | Commun |
 
 ---

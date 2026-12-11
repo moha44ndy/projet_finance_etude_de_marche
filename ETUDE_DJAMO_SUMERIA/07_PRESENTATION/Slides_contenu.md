@@ -13,7 +13,7 @@ Exporter ensuite en PowerPoint / Canva à partir de ce script.
 Comment l’innovation technologique crée de la valeur  
 dans deux environnements réglementaires  
 
-Mohamed Ndiaye · Samuel Ouattara — ECE Paris (Bachelor Informatique)  
+Mohamed Ndiaye (finance / business / techno) · Samuel Ouattara (stratégie / réglementation / environnement) — ECE Paris  
 Étude indépendante collective — 2026
 
 ---
@@ -135,5 +135,6 @@ Questions ?
 | Slides | Orateur |
 |--------|---------|
 | 1–4, 10–12 | Alternance / commun |
-| 5, 7–8 | Mohamed (P1) |
-| 6, 9 | Samuel (P2) |
+| 5, 7–8 | Mohamed (finance / business) |
+| 6, 9 | Samuel (réglementation) + Mohamed (techno si besoin) |
+| 3, 10 | Samuel (stratégie / environnement) |

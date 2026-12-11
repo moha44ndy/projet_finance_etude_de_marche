@@ -1,6 +1,6 @@
 # G-M04 — Version tarifaire Sumeria figée pour le rapport
 
-**Lead :** P1 (Mohamed)  
+**Lead :** Mohamed Ndiaye (finance / business)  
 **Décision :** **24 avril 2026**  
 **Statut gap :** Fermé
 

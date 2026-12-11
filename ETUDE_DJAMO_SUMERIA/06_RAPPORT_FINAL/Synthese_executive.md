@@ -1,7 +1,7 @@
 # Synthèse exécutive
 
 **Étude :** Djamo (Côte d’Ivoire / UMOA) × Sumeria (France — Lydia Solutions)  
-**Auteurs :** Mohamed Ndiaye (P1) · Samuel Ouattara (P2)  
+**Auteurs :** Mohamed Ndiaye (finance / business / techno) · Samuel Ouattara (stratégie / réglementation / environnement)  
 **Date :** 2026-12-11 · Brouillon **v1.1** (après passe critique)
 
 ---

@@ -1,6 +1,6 @@
 # Chapitre 6 — Cadres réglementaires
 
-**Lead :** P2 Samuel Ouattara  
+**Lead :** Samuel Ouattara (réglementation)  
 **Statut :** Brouillon v1.1 — 2026-12-11 (passe critique ch.1/6)  
 **Chaîne :** Régulation → modèle  
 

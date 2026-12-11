@@ -1,4 +1,4 @@
-# Djamo — Indicateurs financiers (P1 Mohamed Ndiaye)
+# Djamo — Indicateurs financiers (Mohamed Ndiaye)
 
 **Dernière mise à jour :** 2026-12-11
 

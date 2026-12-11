@@ -5,8 +5,8 @@
 
 | Membre | Rôle | Validation orientation |
 |--------|------|------------------------|
-| **Mohamed Ndiaye** | P1 — Finance / business / stratégie | [x] **Validé** (2026-12-11) |
-| **Samuel Ouattara** | P2 — Techno / réglementation / environnement | [x] **Validé** (2026-12-11) |
+| **Mohamed Ndiaye** | Finance / business / technologie | [x] **Validé** (2026-12-11) |
+| **Samuel Ouattara** | Stratégie / réglementation / environnement | [x] **Validé** (2026-12-11) |
 
 > **Cadrage binôme clos.** Cahier des charges Cursor figé : B + A + C + profondeur approfondie + hypothèse de recherche.
 
@@ -55,7 +55,7 @@ Le rapport et le dossier candidature doivent identifier clairement :
 
 ## 4. Finalité académique et admissions en école de commerce
 
-Cette étude indépendante collective est réalisée par deux étudiants de Bachelor Informatique à l'**ECE Paris** : **Mohamed Ndiaye** et **Samuel Ouattara**.
+Cette étude indépendante collective est réalisée par deux étudiants de Bachelor Informatique à l'**ECE Paris** : **Mohamed Ndiaye** (finance, business, technologie) et **Samuel Ouattara** (stratégie, réglementation, environnement).
 
 Elle poursuit une **double finalité** :
 

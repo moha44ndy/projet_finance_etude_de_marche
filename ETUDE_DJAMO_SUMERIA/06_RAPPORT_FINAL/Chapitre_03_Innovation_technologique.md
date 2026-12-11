@@ -1,6 +1,6 @@
 # Chapitre 3 — Innovation technologique
 
-**Lead :** P2 Samuel Ouattara  
+**Lead :** Mohamed Ndiaye (technologie)  
 **Statut :** Brouillon v1.1 — 2026-12-11 (passe critique techno)  
 **Chaîne :** Technologie  
 
