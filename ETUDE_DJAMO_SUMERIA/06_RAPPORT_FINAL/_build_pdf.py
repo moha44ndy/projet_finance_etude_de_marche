@@ -525,8 +525,8 @@ cover = """
     </div>
   </div>
   <div class="cover-foot">
-    <span>Document indépendant · hors ECE Finance Club</span>
-    <span>Usage analytique et académique</span>
+    <span>Étude indépendante collective</span>
+    <span>Usage analytique</span>
   </div>
 </div>
 """

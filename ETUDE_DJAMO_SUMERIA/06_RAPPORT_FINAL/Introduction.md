@@ -46,7 +46,7 @@ La comparaison ne vise pas à désigner un « gagnant ». Elle teste si, et comm
 
 
 
-Étude indépendante collective de **Mohamed Ndiaye** (finance, business, technologie) et **Samuel Ouattara** (stratégie, réglementation, environnement), étudiants en Bachelor Informatique (Administrateur d'infrastructure réseau et système) à ECE Paris. Cette étude est distincte des activités du ECE Finance Club et ne constitue pas une recherche universitaire officielle.
+Étude indépendante collective de **Mohamed Ndiaye** (finance, business, technologie) et **Samuel Ouattara** (stratégie, réglementation, environnement), étudiants en Bachelor Informatique (Administrateur d'infrastructure réseau et système) à ECE Paris.
 
 
 
