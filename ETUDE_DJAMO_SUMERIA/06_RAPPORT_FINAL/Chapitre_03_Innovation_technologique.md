@@ -1,55 +1,76 @@
-# Chapitre 3 — Innovation technologique
+# Chapitre 3 - Innovation technologique
 
-**Responsable :** Samuel Ouattara  
+**Responsable :** Mohamed Ndiaye  
 
-Parler d’« innovation » chez Djamo et Sumeria, ce n’est pas dresser un inventaire de features. C’est demander ce que la technologie **rend possible** dans chaque marché, et ce qu’elle **ne prouve pas** encore. Le chapitre distingue donc trois niveaux : capacité documentée, valeur proposée, impact mesuré.
+## 3.1 Ce que « innovation » désigne ici
 
-## 3.1 Grille de lecture
+![Trois niveaux d’analyse technologique](figures/04_niveaux_preuve.png)
 
-Pour chaque brique, trois questions :
+L’étude ne confond pas :
 
-1. Est-elle **confirmée** (document officiel), **déclarée** (entreprise / stores) ou seulement hypothétique ?  
-2. Quelle **fonction** remplit-elle dans le modèle — acquisition, usage quotidien, monétisation, conformité ?  
-3. Dispose-t-on d’un indicateur d’**impact** (rétention, coûts, revenus unitaires) ?
+| Notion | Signification |
+|--------|----------------|
+| **Numérisation** | Passage d’un service financier sur interface mobile |
+| **Fonctionnalité documentée** | Capacité décrite dans une source identifiable |
+| **Usage effectif démontré** | Preuve d’adoption / volumes d’usage de la fonction |
+| **Innovation à impact** | Effet mesuré sur coûts, fraude, productivité, rétention |
 
-Dans presque tous les cas, la réponse à la troisième question est non. L’« innovation » désigne ici l’ensemble des dispositifs numériques qui rendent l’offre opérable — pas une rupture technique démontrée, ni un avantage concurrentiel chiffré.
+Sans données d’usage ou d’impact, une fonctionnalité reste au stade **documenté** (confirmé ou déclaré) - pas au stade **démontré comme amélioration effective**.
 
-## 3.2 Djamo — la tech comme articulation compte / carte / Mobile Money
+## 3.2 Djamo - fonctionnalités documentées
 
-Sur un marché où le Mobile Money domine, la différenciation de Djamo ne tient pas à une carte Visa « inédite ». Elle tient à l’articulation, dans un même parcours app, d’un **compte de paiement**, d’une **interface carte** et de **ponts tarifés** vers les rails MM (SRC-038 ; SRC-002 ; SRC-039).
+| Fonctionnalité | Statut de preuve | Rôle dans le modèle | Source |
+|----------------|------------------|---------------------|--------|
+| App iOS/Android | Déclaré / stores + offre | Canal unique de distribution | SRC-038 |
+| Cartes Visa virtuelles et physiques | CGU / offre | Interface compte-carte | SRC-002 ; SRC-039 |
+| Notifications | Déclaré | Self-care / alerte | SRC-038 ; SRC-039 |
+| Blocage / gestion de carte, plafonds | Déclaré | Contrôle utilisateur | SRC-038 ; SRC-039 |
+| Authentification / biométrie / 3D Secure | Déclaré | Sécurité affichée | SRC-038 ; SRC-039 |
+| PCI DSS | Déclaré entreprise | Confiance | SRC-038 |
+| Ponts Mobile Money tarifés | Contractuel (CGU) | Monétisation interop | SRC-002 |
+| API Djamo Business | Doc publique (Bearer, HTTPS) | Capacité B2B | SRC-041 |
 
-Cette architecture a une lecture économique claire. L’app est le canal unique de distribution. Les ponts MM monétisent l’interopérabilité (commissions Free/Premium). Wave peut ainsi être à la fois **canal d’alimentation** et **rival** (SRC-028) : la technologie n’élimine pas l’écosystème concurrent, elle s’y branche et en tire des revenus d’usage.
+**Usage effectif** (taux d’activation carte, part des flux via API, etc.) : **non publié**.  
+**Stack cloud / algorithmes de fraude détaillés :** non communiqués - aucune invention.
 
-Les contrôles déclarés — blocage, plafonds, notifications, biométrie, 3D Secure, PCI DSS (SRC-038 ; SRC-039) — soutiennent une proposition de confiance et de self-care. Ils ne démontrent ni une baisse du coût de support, ni un taux de fraude inférieur à celui des pairs. L’API Business (Bearer, HTTPS — SRC-041) confirme une capacité B2B ; son poids dans les revenus reste non public.
+Lecture économique : la différenciation ne tient pas à une carte « inédite », mais à l’articulation **compte + carte + ponts MM** dans un même parcours. Wave peut être canal et rival (SRC-028). L’émission de ME reste chez le partenaire (chapitre 6).
 
-Ce qui manque est aussi informatif : stack cloud, architecture interne et algorithmes de fraude détaillés ne sont pas communiqués. L’émission de monnaie électronique, elle, n’est pas internalisée : elle reste chez le partenaire bancaire/EME (chapitre 6). La frontière techno/réglementaire est donc nette : Djamo digitalise la distribution et l’expérience ; il n’émet pas la ME.
+## 3.3 Sumeria / Lydia Solutions - fonctionnalités documentées
 
-## 3.3 Sumeria — la tech comme expérience de compte EME
+| Fonctionnalité | Statut de preuve | Rôle dans le modèle | Source |
+|----------------|------------------|---------------------|--------|
+| App Sumeria | Offre / support | Canal compte quotidien | SRC-048 |
+| IBAN français (BIC LYDI) | Officiel / offre | Proposition compte | SRC-048 ; SRC-054 |
+| Cartes Basique / Standard / Noire | Annexe tarifaire | Upsell | SRC-014 |
+| Gestion autonome (plafonds, virtuelles, IBAN one-way) | Support | Self-care / confiance | SRC-035 |
+| Agrégation / initiation (open banking) | Mentions + support | Vue consolidée | SRC-011 ; SRC-051 |
+| API DSP2 | Publiée / déclarée | Interop bancaire | SRC-058 |
+| Cantonnement, SCA | Cadre + déclaré | Conformité / confiance | SRC-035 |
+| Promon, Intrinsec | Déclaré | Sécurité affichée | SRC-035 |
 
-Chez Sumeria / Lydia Solutions, le problème de marché n’est plus l’accès primaire aux paiements. La base est déjà digitalisée ; la concurrence (BoursoBank, Revolut, N26) est saturée. La technologie sert surtout une proposition de **compte quotidien** : app, IBAN français (BIC LYDI), rattachement à l’agrément EME CIB 17598 (SRC-005 ; SRC-048 ; SRC-054).
+### Rôle de Tink
 
-L’IBAN propre est autant une conséquence du **statut EME** qu’un choix produit. Sans ce statut, la même interface ne porterait pas la même promesse. Autrement dit, une part de ce qui apparaît comme « innovation produit » est en réalité une **capacité réglementaire rendue visible** dans l’UX.
+Tink intervient comme **agent PSP** pour certaines fonctions d’agrégation / initiation (SRC-011). Les agréments EME et les droits listés sur Regafi appartiennent à **Lydia Solutions** (SRC-054). Ne pas attribuer à Tink les autorisations de Lydia, ni écrire que tout l’open banking est externalisé.
 
-L’open banking illustre le même principe. Mentions légales et support documentent Tink (agent PSP) pour l’agrégation et l’initiation, ainsi que des API DSP2 (SRC-011 ; SRC-051 ; SRC-058). Ces briques soutiennent une vue consolidée et une interopérabilité bancaire française. Elles n’indiquent ni volumes AIS/PIS, ni contribution au PNB. Cantonnement, SCA, partenaires déclarés (Promon, Intrinsec), cartes virtuelles et IBAN one-way (SRC-035) nourrissent surtout la proposition de confiance — sans mesure publique de rétention. L’hébergement déclaré chez Google Cloud (Belgique) s’inscrit dans le cadre RGPD (SRC-011).
+## 3.4 Sécurité : déclaration ≠ certification indépendante vérifiée ici
 
-## 3.4 Ce que la comparaison montre
+| Élément | Ce que l’étude peut dire | Ce qu’elle ne dit pas |
+|---------|--------------------------|------------------------|
+| PCI DSS, 3DS, biométrie (Djamo) ; Promon / Intrinsec / PCI DSS (Sumeria, SRC-035) | Déclarés entreprise | Certification ou audit indépendant consulté par les auteurs |
+| Promon, Intrinsec, DORA (Sumeria) | Cités par le support | Conformité DORA auditée |
+| Cantonnement L.526-32 | Cadre légal EME + déclaré | Preuve opérationnelle fichier par fichier |
+
+Aucune affirmation de réduction de fraude, de coûts ou de productivité n’est formulée sans indicateur public.
+
+## 3.5 Comparaison
 
 | Dimension | Djamo | Sumeria / Lydia Solutions |
 |-----------|-------|---------------------------|
 | Priorité observable | Accès + interop MM + carte | Compte EME + conformité + open banking |
 | Dépendance externe | Banques/EME + rails MM | Cloud + Tink (+ Bitpanda) |
 | Capacité B2B documentée | API Business | API DSP2 |
-| Ce que la tech « fait » | Brancher et monétiser l’écosystème MM | Rendre l’expérience de compte crédible et upsellable |
-| Limite | Stack interne NC ; beaucoup de déclaratif | Beaucoup de déclaratif sécurité |
+| Usage effectif des features | Non démontré publiquement | Non démontré publiquement |
 
-Les deux organisations mobilisent des briques comparables (app, carte, contrôles). Ce qui change, c’est **ce que le marché et le statut permettent de monétiser et d’internaliser**. Chez Djamo, la tech sert l’accès et l’interopérabilité ; chez Sumeria, l’expérience de compte et l’upsell. Dans les deux cas, la technologie est une condition de l’offre — pas une preuve d’efficacité économique.
+## 3.6 Lien à la problématique
 
-## 3.5 Test partiel de l’hypothèse
-
-| Niveau | Verdict |
-|--------|---------|
-| Capacité | Documentée, à des degrés variables |
-| Valeur proposée | Différenciée selon l’environnement |
-| Impact mesuré | Non établi |
-
-La clause « efficacité opérationnelle » ne trouve aucun indicateur public de coût unitaire, de productivité ou de CAC/LTV. Elle est écartée du verdict positif. En revanche, le lien techno → expérience (au niveau de l’offre) et techno → développement commercial (via les mécanismes qu’elle rend opérables) reste plausible — sous réserve du modèle et de la régulation (chapitres 4, 5 et 7).
+Au niveau des **capacités**, la technologie transforme la façon dont l’offre est distribuée et contrôlée. Au niveau de l’**impact mesuré**, les sources publiques ne permettent pas de conclure. La clause « efficacité opérationnelle » de l’hypothèse reste donc non démontrée.

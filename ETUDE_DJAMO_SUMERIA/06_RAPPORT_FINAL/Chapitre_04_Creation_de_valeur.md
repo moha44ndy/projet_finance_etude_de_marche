@@ -1,45 +1,66 @@
-# Chapitre 4 — Création de valeur
+# Chapitre 4 - Création de valeur
 
 **Responsable :** Mohamed Ndiaye  
 
-La création de valeur se lit ici à trois niveaux — client, entreprise, marché — à partir des propositions et des mécanismes documentés. Sans enquêtes utilisateurs ni comptes analytiques publics, on ne mesure pas un impact économique : on reconstruit **comment** chaque organisation prétend créer de la valeur, et **ce que les sources permettent d’en retenir**.
+## 4.1 Définition retenue dans l’étude
 
-## 4.1 Client — deux propositions pour deux marchés
+Par **création de valeur**, l’étude désigne les mécanismes par lesquels Djamo et Sumeria (Lydia Solutions) peuvent générer un bénéfice perçu ou économique pour :
 
-**Djamo** documente surtout une proposition d’**accès**. Offre Free, interface carte Visa et ponts Mobile Money (SRC-008 ; SRC-002) s’adressent à un environnement où cash et MM dominent. La grille CGU donne une transparence tarifaire datée ; la confiance est renvoyée aux banques partenaires et au KYC. Cette lecture colle à la narrative d’inclusion (presse / investisseurs, SRC-010). Elle ne dit pas quelle part des clients était réellement hors banque, ni combien de temps ils restent actifs.
+1. **le client** - accessibilité, simplicité, expérience ;  
+2. **l’organisation** - automatisation / efficacité / coûts (lorsque documenté) et capture commerciale ;  
+3. **le marché** - pression concurrentielle, digitalisation des paiements.
 
-**Sumeria** documente une proposition d’**expérience de compte quotidien**. IBAN français, cartes Basique / Standard / Noire, contrôles in-app, connexion de banques externes et prime commerciale conditionnée (SRC-014 ; SRC-048 ; SRC-051 ; SRC-047) s’adressent à une base déjà bancarisée. L’agrément EME et le cantonnement structurent la confiance réglementaire (SRC-005 ; SRC-035). Sur ce marché, la valeur client n’est plus l’accès primaire : c’est la praticité, le contrôle et, éventuellement, la monétisation du solde via une prime commerciale — distincte d’un livret réglementé.
+Trois dimensions analytiques :
 
-Le contraste est donc empirique au niveau de l’**offre** : même famille d’outils (app, carte), deux jobs-to-be-done. Ce n’est pas encore une preuve d’adoption « compte principal ».
+| Dimension | Contenu | Preuve attendue (idéale) | Disponible ici ? |
+|-----------|---------|--------------------------|------------------|
+| **Valeur client** | Accès, UX, contrôle | Satisfaction, NPS, enquêtes | Non (sources publiques) |
+| **Valeur opérationnelle** | Automatisation, coûts, fraude | Coûts unitaires, productivité | Non |
+| **Valeur économique / commerciale** | Revenus, fidélisation, développement | CA/PNB ventilé, rétention, CAC | Partiel (mécanismes ; PNB presse Lydia) |
 
-## 4.2 Entreprise — capturer de la valeur sans connaître les montants
+**Règle :** une fonctionnalité disponible ≠ un résultat économique démontré. Un stock d’utilisateurs ≠ fidélisation ni baisse de CAC.
 
-Les mécanismes montrent le **chemin** de capture, pas le **montant**.
+## 4.2 Valeur pour le client
 
-Chez Djamo CI, l’abonnement Premium (2 000 FCFA) et les commissions sur flux MM constituent le cœur documenté ; SFD et AA ouvrent d’autres postes, dont le poids reste non public (chapitre 2 ; SRC-031). Chez Sumeria, la capture passe par les abonnements cartes (Standard 4,99 € ; Noire 10,99 €), Sumeria+ (4,99 € ; 2 € pour 18–25 ans), les couplages (7,99 € / 13,99 €) et d’éventuels frais d’inactivité (SRC-014).
+**Djamo - accessibilité.** Offre Free, interface carte Visa et ponts Mobile Money (SRC-008 ; SRC-002) documentent une proposition d’accès dans un environnement cash / MM. Cohérent avec une narrative d’inclusion (SRC-010, presse / investisseurs). **Non mesuré :** part réelle de clients précédemment non bancarisés ; satisfaction ; durée d’usage.
 
-On peut donc tracer une chaîne simple :
+**Sumeria - expérience de compte.** IBAN, cartes, contrôles in-app, open banking et prime commerciale conditionnée (SRC-014 ; SRC-048 ; SRC-051 ; SRC-047) documentent une proposition de praticité et de contrôle sur marché déjà bancarisé. **Non mesuré :** amélioration effective de l’UX vs banques / néobanques ; adoption « compte principal ».
+
+## 4.3 Valeur opérationnelle
+
+L’app, les contrôles self-care et l’API / open banking **rendent possibles** une automatisation de certains parcours (onboarding déclaré, gestion carte, agrégation). Les délais d’ouverture Sumeria (SRC-050) viennent de sources distinctes et ne décrivent pas forcément la même étape : ouverture annoncée, saisie KYC, validation du dossier. Un article Djamo de 2021 (SRC-040) ne prouve pas le parcours KYC actuel.  
+Aucune donnée publique ne permet d’affirmer que l’automatisation a **réduit les coûts**, amélioré la productivité ou diminué la fraude. Cette dimension reste donc au stade des **mécanismes possibles**, non des effets démontrés.
+
+## 4.4 Valeur économique et commerciale
+
+### Mécanismes que la technologie rend opérables
 
 ```
 Capacité techno → usage possible → mécanisme tarifaire → capture potentielle
 ```
 
-Ce que la chaîne n’établit pas : le taux de conversion Free → payant au-delà des déclaratifs, la contribution unitaire, ni le coût d’acquisition. Partenariats ME, processing, conformité et acquisition sont des postes de coûts logiques ; leurs montants manquent. Les pertes Lydia 2024–2025 (presse) ne sont pas ventilées par marque : on ne peut pas en déduire le « coût » de la création de valeur Sumeria.
+| Entreprise | Mécanismes documentés | Ce qui manque |
+|------------|----------------------|---------------|
+| Djamo CI | Abo Premium ; commissions MM | Poids / marge / CAC / LTV |
+| Djamo Finances / Invest | Intérêts, commissions, apport | Poids consolidé |
+| Sumeria | Abo cartes / packs ; prime commerciale | Mix dans le PNB Lydia ; rétention |
 
-## 4.3 Marché — effets plausibles, effets non démontrés
+Les pertes Lydia 2024–2025 (presse) ne sont pas ventilées par marque : on ne peut pas en déduire le coût de la création de valeur Sumeria.
 
-**Djamo** peut contribuer à la digitalisation des paiements et à l’accès carte dans l’écosystème MM. Sa relation à Wave est double : complémentarité (ponts monétisés) et concurrence (carte Visa Wave) — SRC-028. C’est une lecture stratégique cohérente avec les grilles et le positionnement ; ce n’est pas une mesure de part de marché gagnée.
+### Fidélisation et acquisition
 
-**Sumeria** exerce une pression concurrentielle sur le segment compte digital face à BoursoBank, Revolut ou N26 (ordres de grandeur clients : SRC-029). Aucune source publique ne démontre un déplacement durable des banques traditionnelles.
+Le nombre d’utilisateurs ou de cartes **ne permet pas** de déduire une hausse de fidélisation ni une baisse du coût d’acquisition. Ces indicateurs d’échelle restent des **signaux**, pas des preuves de valeur économique unitaire.
 
-Autrement dit : la valeur de marché reste au stade du **positionnement documenté**, pas de l’impact sectoriel chiffré.
+## 4.5 Valeur pour le marché
 
-## 4.4 Ce que cela change pour l’hypothèse
+**Djamo :** contribution potentielle à la digitalisation des paiements et à l’accès carte dans l’écosystème MM ; relation Wave à double face (SRC-028).  
+**Sumeria :** pression concurrentielle sur le segment compte digital (SRC-029).  
+Aucun déplacement durable de parts de marché n’est démontré ici.
 
-Si l’on demandait « la tech crée-t-elle de la valeur ? », la réponse courte serait trompeuse. Plus précisément :
+## 4.6 Lien aux modèles et à la régulation
 
-- elle **soutient** des propositions de valeur distinctes, adaptées à chaque environnement ;  
-- elle **rend opérables** des mécanismes de capture (abonnement, commissions, packs, prime) ;  
-- elle **n’est pas démontrée** comme cause d’une création de valeur économique mesurée.
+Les propositions de valeur suivent les bornes du chapitre 6 et les mécanismes du chapitre 2 : Djamo monétise l’accès et l’interopérabilité sous statut EP/distributeur ; Sumeria monétise l’expérience de compte sous statut EME. La technologie opère **dans** ces cadres ; elle ne les remplace pas.
 
-La contribution dépend donc du modèle, du marché et du cadre réglementaire. Le chapitre 5 montre que les données financières ne comblent pas ce trou d’impact ; le chapitre 7 formalise le test clause par clause.
+## 4.7 Synthèse pour l’hypothèse
+
+L’innovation technologique **peut contribuer** à la création de valeur via des mécanismes documentés (accès, expérience, capture commerciale). Les données publiques **ne permettent pas** de mesurer directement cet impact sur les coûts, la productivité, la fidélisation ou la rentabilité - formulation alignée sur le verdict final.

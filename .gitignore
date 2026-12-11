@@ -1,0 +1,16 @@
+# Python
+**/__pycache__/
+*.py[cod]
+
+# Artefacts régénérables du rapport
+ETUDE_DJAMO_SUMERIA/06_RAPPORT_FINAL/Rapport_Djamo_Sumeria_v2.2.html
+ETUDE_DJAMO_SUMERIA/06_RAPPORT_FINAL/registre_sources.csv
+ETUDE_DJAMO_SUMERIA/06_RAPPORT_FINAL/_preview/
+
+# OS / éditeur
+.DS_Store
+Thumbs.db
+*.tmp
+*~
+.vscode/
+.idea/

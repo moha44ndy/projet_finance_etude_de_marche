@@ -1,6 +1,6 @@
-# Projet finance — étude Djamo × Sumeria
+# Projet finance - étude Djamo × Sumeria
 
-Étude indépendante collective — **Mohamed Ndiaye** & **Samuel Ouattara** (ECE Paris — Bachelor Informatique).
+Étude indépendante collective - **Mohamed Ndiaye** & **Samuel Ouattara** (ECE Paris - Bachelor Informatique, Administrateur d'infrastructure réseau et système).
 
 **Double finalité :** analyse FinTech comparative + valorisation candidatures AST (HEC, ESSEC, ESCP, EDHEC, emlyon).
 
@@ -8,9 +8,11 @@
 
 → [`ETUDE_DJAMO_SUMERIA/`](ETUDE_DJAMO_SUMERIA/README.md)
 
-Documents clés à lire en premier :
+**Livrable :** [`ETUDE_DJAMO_SUMERIA/06_RAPPORT_FINAL/Rapport_Djamo_Sumeria_v2.2.pdf`](ETUDE_DJAMO_SUMERIA/06_RAPPORT_FINAL/Rapport_Djamo_Sumeria_v2.2.pdf)
 
-1. [`Cadre_analytique.md`](ETUDE_DJAMO_SUMERIA/00_CADRAGE_PROJET/Cadre_analytique.md) — pourquoi chaque recherche
-2. [`Finalite_academique.md`](ETUDE_DJAMO_SUMERIA/00_CADRAGE_PROJET/Finalite_academique.md) — AST Top 5
-3. [`Orientation_validee.md`](ETUDE_DJAMO_SUMERIA/00_CADRAGE_PROJET/Orientation_validee.md) — ambition & profondeur
-4. [`Repartition_roles.md`](ETUDE_DJAMO_SUMERIA/00_CADRAGE_PROJET/Repartition_roles.md) — binôme
+Documents de cadrage :
+
+1. [`Cadre_analytique.md`](ETUDE_DJAMO_SUMERIA/00_CADRAGE_PROJET/Cadre_analytique.md)
+2. [`Finalite_academique.md`](ETUDE_DJAMO_SUMERIA/00_CADRAGE_PROJET/Finalite_academique.md)
+3. [`Orientation_validee.md`](ETUDE_DJAMO_SUMERIA/00_CADRAGE_PROJET/Orientation_validee.md)
+4. [`Repartition_roles.md`](ETUDE_DJAMO_SUMERIA/00_CADRAGE_PROJET/Repartition_roles.md)

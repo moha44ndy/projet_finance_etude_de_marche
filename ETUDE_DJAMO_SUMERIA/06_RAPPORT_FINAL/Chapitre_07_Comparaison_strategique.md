@@ -1,61 +1,69 @@
-# Chapitre 7 — Comparaison stratégique
+# Chapitre 7 - Comparaison et analyse stratégique
 
-**Responsables :** Mohamed Ndiaye · Samuel Ouattara  
+**Responsables :** Samuel Ouattara (stratégie) · Mohamed Ndiaye (relecture finance / techno / business)  
 
-## 7.1 Objet
+## 7.1 Objet et lien à la problématique
 
-Pourquoi les trajectoires divergent-elles, alors que les interfaces se ressemblent ? La réponse passe par quatre facteurs séparés : environnement de marché ; contraintes et possibilités réglementaires ; choix d’entreprise ; capacités technologiques. Sans gagnant artificiel. Sans transformer le plausible en causal.
+La problématique demande comment l’innovation technologique **transforme** modèles et création de valeur dans des environnements différents. Ce chapitre compare Djamo et Sumeria **sur les mêmes critères**, relie les résultats des chapitres 1 à 6, et prépare le verdict sur l’hypothèse - sans conclusions générales non soutenues.
 
-## 7.2 Similitudes
+## 7.2 Comparaison directe (mêmes critères)
 
-Les deux organisations distribuent des services financiers via une application, monétisent une base via un accès basique puis des options, et s’appuient sur des cartes. Elles confrontent aussi une asymétrie d’information financière — Djamo sans CA, Lydia avec PNB presse — et des KPIs d’usage souvent déclaratifs.
+![Lecture comparative Djamo × Sumeria](figures/07_comparaison.png)
 
-## 7.3 Différences — grille d’interprétation
+| Critère | Djamo | Sumeria / Lydia Solutions |
+|---------|-------|---------------------------|
+| **Besoins adressés** | Accès compte/carte ; ponts MM ; crédit/épargne via SFD | Compte quotidien ; P2P Lydia ; upsell carte/options |
+| **Proposition de valeur** | Accessibilité / interopérabilité | Expérience de compte / contrôle |
+| **Modèle de revenus** | Abo + commissions MM (+ SFD/AA, poids NC) | Abo cartes/packs + prime commerciale |
+| **Architecture techno** | App + carte + ponts MM + API Business | App + IBAN + open banking (Tink) + API DSP2 |
+| **Usage des features** | Documenté ; adoption non mesurée | Documenté ; adoption non mesurée |
+| **Statut réglementaire** | EP (+ SFD + AA) ; distributeur ME | EME ; émetteur ME |
+| **Finance publique** | CA NC ; signaux déclaratifs | PNB/perte presse ; levées fourchette |
+| **Choix stratégiques observables** | Multi-entités ; Free/Premium ; partenariats ME | Freemium cartes ; Sumeria+ ; agent Tink ; Bitpanda |
 
-| Facteur | Djamo | Sumeria / Lydia Solutions | Lecture |
-|---------|-------|---------------------------|---------|
-| Marché | Inclusion + MM dominant | Digital saturé | Environnement |
-| Statut cœur | EP (+ SFD + AA) | EME | Réglementation |
-| Émission ME | Partenaire | Directe | Réglementation |
-| Crédit / épargne rémunérée | Hors EP → SFD | Hors cœur EME | Contrainte + choix |
-| Interop | Ponts MM tarifés | Tink + IBAN | Environnement + choix |
-| Monétisation | Abo FCFA + % MM | Abo € + packs + prime commerciale | Choix / marché |
-| Finance publique | Signaux déclaratifs | PNB/perte 2024–2025 presse | Disponibilité data |
+## 7.3 Ressemblances et différences
 
-L’article 8 interdit crédit et intérêts à l’EP ; il n’impose pas à lui seul toute l’architecture (SFD + AA + partenariats). Le statut EME autorise l’émission ME et un IBAN propre ; Sumeria+, Bitpanda ou Tink restent des décisions.
+**Ressemblances :** app-first ; freemium au sens large ; cartes ; asymétrie d’information financière ; KPIs d’usage souvent déclaratifs.
 
-## 7.4 Chaîne analytique
+**Différences :** marchés (inclusion MM vs digital saturé) ; architectures (fragmentée vs EME unique) ; mécanismes de monétisation ; internalisation ou non de l’émission ME. Ces écarts n’imposent pas une équivalence artificielle des deux marchés.
+
+## 7.4 Régulation : influence, pas explication unique
+
+L’article 8 **borne** l’EP (pas de crédit / intérêts sur compte de paiement). Le SFD est la voie **retenue**, non démontrée comme unique. Le statut EME **autorise** IBAN / émission ME ; Sumeria+, Tink ou Bitpanda restent des **décisions**. Marché et choix d’entreprise complètent le cadre réglementaire.
+
+## 7.5 Choix observables vs intentions
+
+| Observable (sources) | Non retenu comme fait |
+|----------------------|------------------------|
+| Grilles tarifaires datées | « Volonté » non documentée |
+| Agréments et registres | Roadmap non publiée prise pour acquise |
+| Partenariats listés / écart BGFI-Ecobank | Intention stratégique inventée pour combler l’écart |
+
+## 7.6 Chaîne analytique (synthèse)
 
 ```
-Marché + régulation  →  bornes
+Environnement économique & réglementaire
         ↓
-Choix stratégiques + capacités techno
+Innovation technologique (capacités)
         ↓
-Mécanismes de revenus & partenaires
+Modèle économique (mécanismes)
         ↓
-Proposition de valeur (documentée)  ≠  impact mesuré
+Création de valeur (propositions / capture potentielle)
+        ↓
+Impact économique mesuré  →  non établi (ch. 4–5)
 ```
 
-Chez Djamo, la chaîne aboutit surtout à une proposition d’accès et d’interopérabilité. Chez Sumeria, à une proposition d’expérience de compte et d’upsell sur marché saturé. La technologie est nécessaire des deux côtés ; elle n’est pas suffisante ; son efficacité opérationnelle n’est pas mesurée.
+## 7.7 Test de l’hypothèse (préparation de la conclusion)
 
-## 7.5 Concurrence — implication stratégique
-
-Djamo dépend partiellement de l’écosystème qu’il monétise : le rival Wave alimente aussi ses flux (SRC-028).  
-Sumeria concurrence des acteurs à licence bancaire ou à masse (BoursoBank, Revolut — SRC-029) avec un statut EME : la différenciation porte sur l’UX, le freemium et l’héritage Lydia, non sur une garantie FGDR bancaire démontrée ici.
-
-## 7.6 Test de l’hypothèse
-
-| Clause | Verdict |
-|--------|---------|
-| Tech → expérience client | Soutenue au niveau de l’offre (pas d’enquête usagers) |
-| Tech → efficacité opérationnelle | Non démontrée |
+| Clause | Verdict intermédiaire |
+|--------|----------------------|
+| Tech → expérience client | Soutenue au niveau de l’**offre** |
+| Tech → efficacité opérationnelle | **Non démontrée** |
 | Tech → développement commercial | Partiellement soutenue (mécanismes ; poids NC) |
-| Impact dépend du modèle | Soutenue |
-| Impact dépend de la régulation | Soutenue, non exclusive |
-| Tech seule = valeur | Non soutenue |
+| Dépendance au modèle | Soutenue |
+| Dépendance à la régulation | Soutenue, **non exclusive** |
+| Tech seule = valeur économique mesurée | Non soutenue |
 
-**Statut :** hypothèse partiellement confirmée, clause par clause. La clause « mais modèle × régulation » est la plus robuste.
+## 7.8 Ce que la comparaison refuse
 
-## 7.7 Ce que la comparaison refuse
-
-Classer un gagnant ; dueller CA Djamo et PNB Lydia ; inférer échec ou succès du modèle depuis les seules pertes ; présenter des features comme innovations à effet économique démontré ; faire de la régulation l’explication unique.
+Classer un gagnant ; dueller CA et PNB ; inférer le succès depuis les seules pertes ou levées ; présenter des features comme innovations à effet économique démontré ; faire de la régulation l’explication unique.

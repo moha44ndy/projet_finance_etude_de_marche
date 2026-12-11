@@ -1,33 +1,57 @@
-# Chapitre 5 — Analyse financière
+# Chapitre 5 - Analyse financière
 
 **Responsable :** Mohamed Ndiaye  
 
-L’asymétrie d’information n’est pas un détail : elle structure ce que l’on peut conclure. Djamo ne publie pas de compte de résultat ; Lydia Solutions publie des comptes dont les montants ne sont accessibles ici que via la presse. Le chapitre construit donc une lecture financière **sous contrainte**, sans inventer d’agrégats.
+## 5.1 Indicateurs : ne pas comparer ce qui n’est pas commensurable
 
-## 5.1 Ce que l’on compare — et ce que l’on ne compare pas
+![Asymétrie d’information financière Djamo / Lydia](figures/06_asymetrie_finance.png)
 
-| Notion | Djamo | Lydia Solutions / Sumeria |
-|--------|-------|---------------------------|
-| CA / PNB | CA **non communiqué** | PNB **presse** 2024–2025 |
-| Résultat | Inconnu | Perte nette **presse** |
-| Mix de revenus | Mécanismes CGU ; poids NC | Mix Lydia / Sumeria **NC** |
-| Volumes / users | Déclaratifs | Cartes / users déclaratifs |
-| Levées | ~30 M$ (SRC-010) | ~227–235 M€ (presse) |
-| « Rentabilité » 2026 | — | Claim dirigeant ≠ résultat 2025 |
+| Indicateur | Définition utile ici | Djamo | Lydia Solutions |
+|------------|----------------------|-------|-----------------|
+| **Chiffre d’affaires (CA)** | Produits d’exploitation (hors banque) | **Non communiqué** | Parfois cité en presse comme « revenus » - **≠** PNB |
+| **Produit net bancaire (PNB)** | Agrégat typique établissements financiers | NC | **Presse** 2024–2025 |
+| **Résultat net** | Bénéfice / perte | NC | **Presse** (pertes) |
+| **Flux de trésorerie** | Cash généré / consommé | NC | Claim dirigeant 2026 (presse) |
+| **Financement levé** | Capital / dette levée | ~30 M$ (presse/entreprise) | Fourchette **227–235 M€** (sources divergentes ; 227 M€ = agrégateur à recouper, SRC-023) |
+| **Trésorerie disponible** | Cash au bilan | NC | NC en fascicule primaire |
 
-« Revenus » presse ≠ PNB (SRC-034). Levées ≠ résultat d’exploitation. Volumes ≠ marge.
+**Règle :** pas de duel CA Djamo / PNB Lydia ; pas d’assimilation levées = revenus ; pas d’assimilation cash-flow positif = rentabilité nette.
 
-**Accès aux comptes Lydia.** Infolegale (`avisfinanciers.infolegale.fr`) a été re-testé le 11/12/2026 : timeouts. Les PDF BALO (SRC-055 ; SRC-065) attestent la publication des comptes 2024 et 2025, sans aucun montant. Les chiffres repris ci-dessous sont donc de la **presse** s’appuyant sur ces publications — limite assumée, détaillée en annexe B.
+### Accès aux comptes Lydia 2024–2025
 
-## 5.2 Djamo — lire un modèle sans compte de résultat
+- PDF BALO (SRC-055 ; SRC-065) : **avis de publication** sans montants.  
+- Infolegale (`avisfinanciers.infolegale.fr`) : tentatives du **11/12/2026 soir** → inaccessible (timeouts) - **trace interne SRC-066**, non source publique.  
+- Pappers / Societe.com à la même date : pas de fascicule chiffré obtenu dans le cadre de l’étude.  
+- Avis BALO : attestent une **publication**, pas l’accès aux montants détaillés (SRC-055 ; SRC-065).  
+- Montants repris : **presse** (SRC-019 ; SRC-064), non vérification directe des comptes.  
+Formulation interdite : « audité / lu dans les comptes ». Détail : annexe B.
 
-Ce qui est solide : la **grille de monétisation** (Premium 2 000 FCFA ; commissions ponts MM — SRC-002) et l’architecture multi-entités (EP / SFD / AA). Ce qui est fragile : les ordres de grandeur d’activité. La presse cite un ×5 des revenus sans base, environ 25 % d’utilisateurs Premium, et des volumes / users (SRC-030 ; SRC-031). GetLatka (~30,8 M$ estimés) est écarté (SRC-032).
+### « Revenus » presse ≠ PNB
 
-**Lecture sous contrainte.** On peut affirmer que le modèle freemium + interopérabilité est **comptable en théorie** : chaque flux MM et chaque abonnement a un prix. On ne peut pas affirmer qu’il est rentable, ni estimer un CAC, un LTV ou une contribution SFD/AA. Les levées (~30 M$) indiquent une capacité à financer la croissance ; elles ne valident ni la marge, ni l’unité économique.
+Les Echos évoquent notamment « 20 M€ de revenus » (SRC-034) alors que d’autres articles **rapportent par la presse** un PNB de 22,6 M€ en 2024 (SRC-019) - chiffres non lus dans des comptes annuels détaillés. Ces formulations journalistiques **ne sont pas automatiquement comparables**. L’étude retient le **PNB** lorsqu’il est explicitement cité, et refuse de fusionner les deux séries.
 
-Autrement dit : Djamo offre une **preuve de mécanisme**, pas une **preuve de performance**.
+## 5.2 Djamo - ce que les données publiques permettent (et interdisent)
 
-## 5.3 Lydia Solutions — trajectoire 2024 → 2025 → claim 2026
+![Djamo - signaux publics (pas une courbe de CA)](figures/11_djamo_signaux.png)
+
+Les données publiques consultées **ne permettent pas** d’établir précisément le chiffre d’affaires, les coûts ni la rentabilité de Djamo. Une vérification complémentaire du 11/12/2026 soir (**trace interne SRC-067**) n’a pas identifié de CA officiel ; GetLatka et un agrégat LinkedIn divergent restent **non retenus**. Cela documente l’état des recherches à cette date, sans prétendre avoir épuisé toutes les pistes possibles. **Aucune courbe de CA** n’est donc présentée pour Djamo.
+
+| Signal | Valeur | Date / périmètre | Nature | Source |
+|--------|--------|------------------|--------|--------|
+| Utilisateurs | ~1–1,5 M | Déclarations 2024–2025 | Déclaratif | SRC-003 ; SRC-030 |
+| Volumes cumulés | > 4,5 Md$ | Cumul déclaré | Déclaratif | SRC-030 |
+| Part Premium | ~25 % | Presse | Déclaratif | SRC-031 |
+| « Revenus ×5 » | Sans base | Presse | Déclaratif fragile | SRC-031 |
+| Levées | ~30 M$ | Cumul tours | Presse / entreprise | SRC-010 |
+| GetLatka | ~30,8 M$ « revenus » 2024 | Estimation tierce | **Écartée** | SRC-032 |
+
+**Lecture :** la grille CGU prouve des **mécanismes** de monétisation (abo, commissions) - pas une performance. Les levées prouvent une capacité à financer - pas une rentabilité.
+
+## 5.3 Lydia Solutions - 2024, 2025 et claim 2026
+
+![PNB et perte nette Lydia Solutions (presse)](figures/08_lydia_pnb_perte.png)
+
+![Trajectoire PNB / perte - claim cash-flow 2026 distinct](figures/09_lydia_trajectoire.png)
 
 | Indicateur | 2024 | 2025 | Nature |
 |------------|------|------|--------|
@@ -35,27 +59,36 @@ Autrement dit : Djamo offre une **preuve de mécanisme**, pas une **preuve de pe
 | Perte nette | 19,3 M€ | 13 M€ | Presse |
 | Publication légale | BALO 10/09/2025 | BALO 01/07/2026 | Avis SRC-055 ; SRC-065 |
 
-Trois temps se superposent et doivent rester séparés.
+**Trois temps à séparer :**
 
-1. **2024–2025 (presse).** Le PNB croît ; la perte se réduit. La trajectoire est compatible avec une montée en charge de la monétisation (abonnements, packs, prime commerciale), sans que l’on puisse isoler Sumeria dans le PNB.  
-2. **Fin 2025 (signal produit).** Environ 2,1 M de cartes activées (SRC-029) : indicateur d’échelle, pas de marge.  
-3. **2026 (déclaration dirigeant).** Cash « structurel » depuis juillet 2026 et revenus déclarés à ~3,5 M€/mois (SRC-064). Ce claim contemporain **n’efface pas** le résultat net 2025 encore déficitaire selon la presse.
+1. **Résultat 2025 (presse)** - encore déficitaire, mais perte en baisse et PNB en hausse.  
+2. **Échelle produit** - ~2,1 M de cartes activées fin 2025 (SRC-029, déclaratif / enquête) : signal d’échelle, pas de marge.  
+3. **Claim 2026** - dirigeant : cash « structurel » depuis juillet 2026 ; ~3,5 M€/mois de revenus déclarés (SRC-064). **Flux de trésorerie déclaré ≠ résultat net 2025.**
 
-Ce que l’on peut dire sans forcer : Lydia Solutions montre une **amélioration d’agrégats** sous sources secondaires, dans un modèle freemium déjà documenté. Ce que l’on ne peut pas dire : que Sumeria « explique » seule le redressement, ni que la technologie en est la cause mesurée.
+Mix Lydia P2P / marque Sumeria dans le PNB : **non publié**. Toute attribution causale exclusive à Sumeria serait abusive.
 
-## 5.4 Lecture croisée sous asymétrie
+### Cumul de financement : 227 vs 235 M€
 
-Comparer Djamo et Lydia euro contre euro n’a pas de sens. En revanche, trois contrastes sont utiles pour le jury finance.
+![Tours de financement Lydia listés (agrégateur secondaire)](figures/10_lydia_levees.png)
 
-| Angle | Djamo | Lydia / Sumeria | Implication |
-|-------|-------|-----------------|-------------|
-| Transparence | Opaque sur CA/marge | Semi-transparente (PNB presse) | Pas de duel de performance |
-| Nature des preuves | Mécanismes CGU + KPIs déclaratifs | Agrégats presse + mécanismes tarifaires | Qualité de preuve différente |
-| Financement | Levées modestes relatives | Levées élevées + pertes encore visibles en 2025 | Stades / marchés distincts |
-| Risque de lecture | Sur-interpréter users / ×5 | Sur-attribuer le PNB à Sumeria | Les deux biais sont refusés ici |
+| Source | Total | Nature |
+|--------|-------|--------|
+| Annuaire-startups (agrégat tours) | **> 227 M€** (somme de tours listés) | Secondaire SRC-023 - **À recouper** ; pas un total officiel consolidé |
+| Interview dirigeant / presse | **~235 M€** | Déclaratif SRC-022 |
 
-La question financière pertinente n’est donc pas « qui gagne ? », mais : **dans quelle mesure les données publiques permettent-elles de tester le lien techno → valeur ?** Réponse : elles permettent de situer des modèles et, côté Lydia, une trajectoire d’agrégats ; elles ne permettent pas de tester l’efficacité opérationnelle de la technologie.
+L’étude retient une **fourchette 227–235 M€** et refuse un total unique « officiel ». Levées ≠ revenus d’exploitation.
 
-## 5.5 Lien avec l’hypothèse
+## 5.4 Utilisateurs et volumes - définitions non homogènes
 
-L’hypothèse suppose notamment une contribution à l’efficacité opérationnelle. Aucune série publique de coûts unitaires, de productivité ou de CAC/LTV ne la soutient. Les données financières disponibles renforcent plutôt la clause « dépendance au modèle » : deux freemium distincts, deux régimes d’information, deux manières de lire la performance — sans démonstration techno-déterministe.
+| Objet | Définition approximative | Comparable ? |
+|-------|--------------------------|--------------|
+| Users Djamo | Comptes / utilisateurs app (déclaratif) | Non directement avec Sumeria |
+| Cartes Sumeria activées | Cartes activées (enquête / déclaratif) | ≠ users Lydia P2P |
+| Users Lydia (historique) | Base P2P | ≠ Sumeria compte |
+| Wave 60 % / 21 M | Déclaration dirigeant Wave | ≠ statistique ARTCI |
+
+Comparer ces stocks sans aligner les définitions fausse la lecture. L’étude les traite comme **ordres de grandeur séparés**.
+
+## 5.5 Lien avec la problématique et l’hypothèse
+
+Les données financières publiques ne permettent pas de mesurer l’impact de la technologie sur les coûts, la productivité ou la rentabilité. Elles permettent de situer des modèles sous asymétrie d’information et, côté Lydia, une trajectoire d’agrégats presse. Cela alimente une réponse **prudente** à la problématique : transformation / contribution au niveau des mécanismes, non au niveau d’un impact économique mesuré.
