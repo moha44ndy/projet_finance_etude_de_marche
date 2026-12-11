@@ -54,5 +54,5 @@ Comparer les **offres fintech et entreprises exploitantes** (services réels, en
 - [x] Répartition à deux validée + noms renseignés
 
 **Date validation cadrage (binôme) :** 2026-12-11  
-**Mohamed Ndiaye — Finance / business / technologie :** ✅  
-**Samuel Ouattara — Stratégie / réglementation / environnement :** ✅
+**Mohamed Ndiaye — Finance / business / stratégie :** ✅  
+**Samuel Ouattara — Technologie / réglementation / environnement :** ✅

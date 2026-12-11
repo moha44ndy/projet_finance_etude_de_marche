@@ -1,66 +1,72 @@
 # Chapitre 3 — Innovation technologique
 
-**Lead :** Mohamed Ndiaye (technologie)  
-**Statut :** Brouillon v1.1 — 2026-12-11 (passe critique techno)  
-**Chaîne :** Technologie  
+**Responsable :** Samuel Ouattara  
 
-> Distinction systématique : **confirmé** (doc officielle) / **déclaré** (entreprise, stores) / **hypothèse d’analyse**.  
-> Une brique produit ou une API **documentée** prouve une capacité. Elle ne prouve pas, à elle seule, une baisse de coûts, une hausse de productivité ou un gain de revenus.
+Ce chapitre décrit des **capacités** documentées et la **valeur qu’elles proposent**. Il ne conclut pas à des gains mesurés de productivité, de revenus ou de rétention.
 
----
+## 3.1 Cadre d’analyse
 
-## 3.1 Djamo — briques d’accès et d’interopérabilité
+Trois questions guident la lecture :
 
-### Capacités documentées
+1. Quelle brique est **confirmée** (document officiel), **déclarée** (entreprise / stores) ou **hypothétique** ?  
+2. Quelle **fonction** cette brique remplit-elle dans le modèle (acquisition, usage, monétisation, conformité) ?  
+3. Dispose-t-on d’un indicateur d’**impact** ? Dans presque tous les cas : non.
 
-| Brique | Statut | Ce que cela **démontre** | Ce que cela **ne démontre pas** | SRC |
-|--------|--------|--------------------------|----------------------------------|-----|
-| App iOS/Android | Confirmé | Canal digital de distribution | Efficacité vs agence (pas de KPI) | SRC-038 |
-| Carte Visa virtuelle + physique | Confirmé (CGU) | Offre carte dans le parcours app | « Innovation » vs standard marché cartes | SRC-002 ; SRC-039 |
-| Self-care (blocage, plafonds, notifs) | Déclaré | Fonctionnalités annoncées | Baisse du coût support | SRC-039 |
-| PCI DSS / 3D Secure | Déclaré | Affirmation conformité réseau | Audit public consulté ici | SRC-038 |
-| API Business (Bearer, HTTPS) | **Confirmé** docs | Capacité d’intégration B2B | Poids revenus / productivité marchands | SRC-041 |
-| Ponts Mobile Money | Confirmé (tarifs) | Interop tarifée (mécanisme) | Volume / marge réelle des ponts | SRC-002 |
-| Stack cloud | **NC** | — | Toute affirmation d’infra | G-T03 |
+L’expression « innovation technologique » désigne ici l’ensemble des dispositifs numériques qui rendent l’offre opérable. Elle n’implique pas, à elle seule, une rupture technique démontrée ni un avantage concurrentiel chiffré.
 
-### Lecture
+## 3.2 Djamo — capacités et rôle dans le modèle
 
-La tech Djamo **ne remplace pas** le Mobile Money : elle s’y **connecte** et y superpose un compte de paiement + interface carte. L’émission de ME reste chez le partenaire bancaire/EME (ch. 6). Les « différenciations » vs pure MM sont d’abord des **choix d’offre** rendus possibles par partenariats et app — pas des innovations techniquement démontrées au-delà du catalogue documenté.
+### Canal et produit
 
----
+L’application iOS/Android est le canal unique de distribution du compte de paiement, de l’interface carte et des transferts (SRC-038). Les cartes Visa virtuelles et physiques sont documentées dans les CGU et l’offre produit (SRC-002 ; SRC-039). Ces éléments constituent le cœur de la différenciation par rapport à une offre Mobile Money pure : non pas parce que la carte serait techniquement inédite, mais parce qu’elle articule **compte + carte + ponts MM** dans un même parcours.
 
-## 3.2 Sumeria — compte, conformité et open banking
+### Contrôle, sécurité, conformité affichée
 
-| Brique | Statut | Ce que cela **démontre** | Ce que cela **ne démontre pas** | SRC |
-|--------|--------|--------------------------|----------------------------------|-----|
-| App Sumeria | Confirmé | Canal compte mobile | Rétention / NPS mesurés | SRC-005 |
-| IBAN (BIC LYDI) | Confirmé | Identifiant de paiement FR | « Innovation » — lié au statut EME | SRC-048 |
-| Google Cloud (Belgique) | Confirmé mentions | Hébergement déclaré UE | Performance / coûts cloud | SRC-011 |
-| TINK — banques externes | Confirmé support | Agrégation / initiation via partenaire | Internalisation complète de l’AIS/PIS | SRC-051 |
-| API DSP2 | Confirmé | Interface publiée pour PSP | Usage effectif / volume | SRC-058 |
-| SCA / appareil de confiance | Cadre DSP2 + déclaré | Conformité attendue + features support | Efficacité anti-fraude chiffrée | SRC-035 |
-| Promon / Intrinsec | Déclaré | Prestataires nommés | Niveau de sécurité mesuré | SRC-035 |
-| Cartes virtuelles / IBAN one-way | Déclaré | Features commerciales / sécurité perçue | Innovation technique propriétaire | SRC-035 |
+Blocage de carte, plafonds, notifications, biométrie et 3D Secure sont **déclarés** (SRC-038 ; SRC-039). La certification PCI DSS est également déclarée. Ces briques soutiennent une **proposition de confiance et de self-care**. Elles ne démontrent pas une baisse du coût de support ni un taux de fraude inférieur à celui des pairs.
 
-### Lecture
+### Interopérabilité Mobile Money
 
-Sur un marché français saturé, les briques documentées soutiennent surtout la **proposition de confiance** et l’**upsell** (Sumeria+, cartes) — **lecture de positionnement**, pas mesure d’impact. L’existence de Tink **contredit** l’affirmation « pas d’agrégation » (reçue puis écartée). IBAN et émission ME relèvent du **statut EME** autant que d’un choix techno isolé.
+Les ponts tarifés vers et depuis le Mobile Money (SRC-002) sont une capacité structurante du modèle. Techniquement, Djamo **s’interface** avec des rails externes ; stratégiquement, le concurrent Wave peut être à la fois canal d’alimentation et rival (SRC-028). La tech ne remplace pas le Mobile Money : elle le monétise et le relie à une interface compte/carte.
 
----
+### API Business
 
-## 3.3 Comparaison : offre numérique ≠ preuve d’innovation
+La documentation publique de l’API (Bearer, HTTPS, en-tête société) **confirme** une capacité d’intégration B2B (SRC-041). Existence ≠ chiffre d’affaires marchand. Le poids de ce canal dans les revenus reste non public.
 
-| Dimension | Djamo | Sumeria |
-|-----------|-------|---------|
+### Ce qui n’est pas documenté
+
+Stack cloud, architecture interne, algorithmes de fraude détaillés : **non communiqués**. Aucune affirmation n’est formulée à ce sujet. L’émission de monnaie électronique n’est pas internalisée : elle reste chez le partenaire bancaire/EME (chapitre 6).
+
+## 3.3 Sumeria / Lydia Solutions — capacités et rôle dans le modèle
+
+### Compte EME et IBAN
+
+L’application Sumeria, l’IBAN français (BIC LYDI) et le rattachement à l’agrément EME (CIB 17598) sont documentés (SRC-005 ; SRC-048 ; SRC-054). L’IBAN propre est autant une conséquence du **statut** qu’un choix produit. Il autorise une proposition de « compte quotidien » que le statut de simple agent de paiement ne permettrait pas de la même façon.
+
+### Open banking
+
+Mentions légales et support documentent le recours à **Tink** (agent PSP) pour l’agrégation et l’initiation, ainsi que la publication d’API DSP2 (SRC-011 ; SRC-051 ; SRC-058). Ces capacités soutiennent une proposition de vue consolidée et d’interopérabilité bancaire française. Elles n’indiquent ni volumes d’usage AIS/PIS, ni contribution au PNB.
+
+### Sécurité et confiance
+
+Cantonnement, SCA, partenaires déclarés (Promon, Intrinsec), cartes virtuelles et IBAN one-way relèvent du support et des mentions (SRC-035). Sur un marché saturé, ces éléments servent surtout la **proposition de confiance** et la rétention potentielle — sans mesure de rétention dans les sources publiques. L’hébergement déclaré chez Google Cloud (Belgique) s’inscrit dans le cadre RGPD (SRC-011).
+
+## 3.4 Comparaison
+
+| Dimension | Djamo | Sumeria / Lydia Solutions |
+|-----------|-------|---------------------------|
 | Priorité observable | Accès + interop MM + carte | Compte EME + conformité + open banking |
 | Dépendance externe | Banques/EME + rails MM | Cloud + Tink (+ Bitpanda) |
-| Capacité B2B documentée | API Business | API DSP2 (PSP) |
+| Capacité B2B documentée | API Business | API DSP2 |
 | Limite | Stack interne NC ; beaucoup de déclaratif | Beaucoup de déclaratif sécurité |
 
-**Lien hypothèse :** des capacités numériques **documentées** existent des deux côtés et **rendent opérables** des modèles différents. Affirmer qu’elles « créent » la valeur d’inclusion ou de monétisation reste une **contribution plausible** (offre → usage possible), pas une démonstration d’efficacité opérationnelle.
+Les deux organisations mobilisent des briques numériques comparables (app, carte, contrôles). Ce qui change, c’est **ce que le marché et le statut permettent de monétiser et d’internaliser**. Chez Djamo, la tech sert surtout l’accès et l’interopérabilité ; chez Sumeria, l’expérience de compte et l’upsell sur base déjà digitalisée.
 
----
+## 3.5 Lien avec l’hypothèse
 
-## 3.4 Transition
+| Niveau | Verdict |
+|--------|---------|
+| Capacité | Documentée, à des degrés variables |
+| Valeur proposée | Différenciée selon l’environnement |
+| Impact mesuré | **Non établi** |
 
-Le chapitre 4 formalise la création de valeur en séparant ce qui est documenté de ce qui est extrapolé.
+La clause « efficacité opérationnelle » de l’hypothèse ne trouve **aucun** indicateur public de coût unitaire, productivité ou CAC/LTV. Elle est donc écartée du verdict positif (chapitres 7 et conclusion).

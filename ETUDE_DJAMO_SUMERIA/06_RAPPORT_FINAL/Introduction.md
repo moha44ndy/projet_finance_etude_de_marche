@@ -1,74 +1,52 @@
 # Introduction
 
-**Lead :** Commun (Mohamed Ndiaye · Samuel Ouattara)  
-**Statut :** Brouillon v1.1 — 2026-12-11 (harmonisé après passe critique)  
-
----
-
 ## Contexte
 
-Les fintechs de compte mobile se multiplient, mais elles n’opèrent pas dans le vide : leurs offres, leurs revenus et leur technologie sont **cadrés** par le **marché**, le **cadre réglementaire** et les **choix** d’entreprise — sans qu’un seul de ces facteurs n’explique tout. Comparer une fintech ivoirienne structurée autour du Mobile Money et une fintech française issue de Lydia permet d’observer cette dépendance sans la postuler a priori.
+Les fintechs de compte mobile ne se laissent pas comparer à partir de leurs seules interfaces. Leurs offres, leurs mécanismes de revenus et leurs briques numériques s’inscrivent dans des marchés et des cadres juridiques distincts. La présente étude confronte **Djamo**, opérateur de services financiers digitaux en Côte d’Ivoire et dans l’espace UMOA, et **Sumeria**, marque de compte de paiement / monnaie électronique portée en France par **Lydia Solutions**.
 
-Cette étude est menée de façon **indépendante** par deux étudiants de Bachelor Informatique à l’ECE Paris — **Mohamed Ndiaye** (finance, business, technologie) et **Samuel Ouattara** (stratégie, réglementation, environnement). Elle n’est ni un projet ECE Finance Club, ni une recherche universitaire officielle.
-
----
+Elle est réalisée de façon indépendante par **Mohamed Ndiaye** (finance, business, stratégie) et **Samuel Ouattara** (technologie, réglementation, environnement), étudiants de Bachelor Informatique à l’ECE Paris. Il ne s’agit ni d’un projet ECE Finance Club, ni d’une recherche universitaire officielle.
 
 ## Problématique
 
-**Comment l’innovation technologique contribue-t-elle à la création de valeur chez Djamo et Sumeria, et dans quelle mesure cet impact dépend-il du modèle économique et de l’environnement réglementaire ?**
+Comment l’innovation technologique **contribue-t-elle** — au niveau des capacités documentées et des propositions de valeur associées — chez Djamo et Sumeria, et dans quelle mesure cette contribution dépend-elle du modèle économique et de l’environnement réglementaire ?
 
 Fil conducteur : **Environnement → Innovation technologique → Modèle économique → Création de valeur**.
 
----
+Trois niveaux d’analyse sont distingués tout au long du rapport :
 
-## Objectifs
+1. **Capacité technologique** — existence documentée d’une app, d’une API, d’une carte, d’un dispositif de sécurité ;  
+2. **Valeur proposée** — ce que cette capacité peut faciliter (accès, contrôle, distribution, expérience) ;  
+3. **Impact mesuré** — effet établi sur rétention, revenus, productivité ou coûts.
 
-1. Cartographier les environnements de marché et les architectures juridiques (entité par entité).  
-2. Décrire les modèles économiques à partir de grilles tarifaires et d’agréments vérifiables.  
-3. Analyser l’innovation technologique en séparant confirmé / déclaré / hypothèse.  
-4. Relier ces éléments à la création de valeur (client, entreprise, marché).  
-5. Confronter la stratégie aux signaux financiers publics et à leurs limites.  
-6. Tester une hypothèse de recherche et répondre à sept questions de démonstration.
-
----
+Le troisième niveau n’est, en l’état des sources publiques, **pas établi**.
 
 ## Hypothèse de départ
 
 > L'innovation technologique contribue à la création de valeur des fintechs en améliorant l'expérience client, l'efficacité opérationnelle et les possibilités de développement commercial, **mais** son impact dépend du modèle économique et de l'environnement réglementaire dans lequel elles évoluent.
 
-Elle est traitée comme une proposition à **vérifier**, non comme une conclusion anticipée.
+Cette hypothèse est testée, non présupposée. Ses clauses sont évaluées séparément en conclusion.
 
----
+## Méthodologie
 
-## Méthodologie (aperçu)
+Étude comparative documentaire sur sources publiques : registres BCEAO et ACPR-REGAFI, CGU et annexes tarifaires, documentation support, presse économique recoupée. Chaque fait important porte un identifiant **SRC-xxx** ; le registre complet figure en **annexe A**.
 
-- Étude comparative **documentaire** sur sources publiques (registres BCEAO / ACPR-REGAFI, CGU, tarifs, presse économique recoupée).  
-- Chaque fait porte un identifiant `SRC-xxx` dans le registre des sources.  
-- Finance : pas d’invention de CA ; distinction audité / presse / déclaratif ; CA ≠ PNB ≠ volumes ≠ levées.  
-- Technologie : confirmé vs déclaré vs hypothèse ; capacité documentée ≠ efficacité mesurée.  
-- Réglementation : textes en vigueur vs propositions ; contrainte ≠ choix stratégique.  
-- Profondeur : approfondie **dans la limite** des données publiques vérifiables — aucune formulation plus certaine que sa source.
+Règles : pas d’invention de chiffre d’affaires ; distinction audité / presse / déclaratif ; CA ≠ PNB ≠ volumes ≠ levées ; capacité documentée ≠ efficacité mesurée ; contrainte réglementaire ≠ choix stratégique ; texte en vigueur ≠ proposition (DSP2 vs DSP3/PSR).
 
-Détail : `00_CADRAGE_PROJET/Methodologie.md`.
+**Absences et asymétries.** Plusieurs informations « attendues » (CA Djamo, fascicule primaire Lydia, partenariat BCEAO Ecobank–Djamo CI, impact techno mesuré, DSP3 applicable) ont été **recherchées** puis **non intégrées comme preuves primaires**. Ce n’est pas un défaut de profondeur : c’est le refus d’inventer ou de forcer une source contradictoire / inaccessible. Le détail « tenté / bloqué / retenu » figure en **annexe B**.
 
----
+## Structure et responsabilités
 
-## Structure du rapport
+| Partie | Contenu | Responsable |
+|--------|---------|-------------|
+| Ch. 1 | Présentation et environnement | Samuel Ouattara |
+| Ch. 2 | Modèles économiques | Mohamed Ndiaye |
+| Ch. 3 | Innovation technologique | Samuel Ouattara |
+| Ch. 4 | Création de valeur | Mohamed Ndiaye |
+| Ch. 5 | Analyse financière | Mohamed Ndiaye |
+| Ch. 6 | Cadres réglementaires | Samuel Ouattara |
+| Ch. 7 | Comparaison stratégique | Commun |
+| Conclusion | Sept questions + statut de l’hypothèse | Commun |
 
-| Ch. | Contenu | Lead |
-|-----|---------|------|
-| 1 | Présentation & environnement | Samuel |
-| 2 | Modèles économiques | Mohamed |
-| 3 | Innovation technologique | Mohamed |
-| 4 | Création de valeur | Mohamed |
-| 5 | Analyse financière | Mohamed |
-| 6 | Cadres réglementaires | Samuel |
-| 7 | Comparaison stratégique | Samuel |
-| — | Conclusion (7 questions + statut hypothèse) | Commun |
+## Périmètre
 
----
-
-## Périmètre et limites annoncées
-
-Périmètre : marques **Djamo** et **Sumeria** (Lydia Solutions), marchés CI/UMOA et France/UE, données publiques au **11/12/2026**.  
-Hors périmètre : due diligence privée, données internes non publiées, jugement de « meilleure » entreprise.
+Marques **Djamo** et **Sumeria** (société **Lydia Solutions**), marchés CI/UMOA et France/UE, données publiques au **11 décembre 2026**. Hors périmètre : due diligence privée, données internes non publiées, classement d’une entreprise comme « meilleure ».

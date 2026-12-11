@@ -1,53 +1,28 @@
 # Synthèse exécutive
 
-**Étude :** Djamo (Côte d’Ivoire / UMOA) × Sumeria (France — Lydia Solutions)  
-**Auteurs :** Mohamed Ndiaye (finance / business / techno) · Samuel Ouattara (stratégie / réglementation / environnement)  
-**Date :** 2026-12-11 · Brouillon **v1.1** (après passe critique)
+**Auteurs :** Mohamed Ndiaye (finance, business, stratégie) · Samuel Ouattara (technologie, réglementation, environnement)  
+**Date de référence des sources :** 11 décembre 2026  
 
----
+## Résultat central
 
-## En une phrase
-
-Des capacités numériques documentées soutiennent des propositions de valeur **différentes** chez Djamo et Sumeria — accès/interop MM sous architecture multi-entités UMOA d’un côté ; compte EME et freemium € sur un marché français saturé de l’autre — sans que l’efficacité opérationnelle soit **mesurable** avec les sources publiques.
-
----
+Des **capacités numériques documentées** soutiennent des **propositions de valeur différentes** chez Djamo et chez Sumeria / Lydia Solutions. Ces propositions s’expliquent par le marché, le modèle économique et le cadre réglementaire. L’étude **n’établit pas** d’impact mesuré sur la rétention, les revenus unitaires, la productivité ou les coûts.
 
 ## Problématique
 
-Comment la tech contribue-t-elle à la création de valeur, et dans quelle mesure cela dépend-il du **modèle** et de la **régulation** (sans oublier marché et choix d’entreprise) ?
+Dans quelle mesure la technologie contribue-t-elle à la création de valeur, et comment cette contribution dépend-elle du modèle et de la régulation ?
 
----
+## Constats principaux
 
-## Résultats clés
+**Architecture juridique.** Djamo opère via plusieurs entités : établissements de paiement (EP.CI.005/2025, EP.SN.010/2025), Djamo Finances (SFD) et Djamo Invest (apporteur d’affaires). Sumeria est une marque de **Lydia Solutions**, établissement de monnaie électronique (CIB 17598, REGAFI 62677). L’article 8 de l’Instruction BCEAO 001-01-2024 interdit à un EP le crédit et la rémunération d’un compte de paiement ; le SFD est la voie retenue pour ces produits, non une conséquence mécanique unique de l’article.
 
-| Thème | Constat |
-|-------|---------|
-| Architecture | Djamo = EP + SFD + AA (art. 8 = contrainte hors EP pour crédit/intérêts ; SFD = choix) ; Sumeria = marque de Lydia Solutions **EME** (CIB 17598) |
-| Modèle | Freemium des deux côtés ; mécanismes MM % vs abo € documentés ; **poids** NC |
-| Tech | Capacités (app, API, open banking) ≠ innovations/impacts démontrés |
-| Finance | Djamo : CA **NC** ; Lydia : PNB 22,6 M€ / perte 19,3 M€ (2024, **presse**) — ≠ CA, ≠ volumes, ≠ levées |
-| Régulation | Cadre structurant **parmi d’autres** facteurs — pas explication unique |
+**Modèles.** Les deux organisations relèvent d’une famille **freemium** au sens large (accès basique puis monétisation). Les mécanismes divergent : abonnement et commissions sur ponts Mobile Money côté Djamo CI ; abonnements cartes et options côté Sumeria, avec une **prime commerciale** sur soldes conditionnée notamment à l’usage carte — à ne pas assimiler à un intérêt bancaire de dépôt. Les poids relatifs des postes de revenus restent non publics.
 
----
+**Technologie.** Applications, cartes, API et dispositifs de sécurité sont documentés à des degrés variables (confirmé / déclaré). Ils ne suffisent pas à démontrer une « innovation » à impact économique mesuré.
+
+**Finance.** Aucun CA public pour Djamo. Lydia Solutions (presse) : PNB **22,6 M€** / perte **19,3 M€** en 2024 (SRC-019) ; PNB **25 M€** / perte **13 M€** en 2025 (SRC-064). Les PDF BALO confirment les publications sans montants (SRC-055 ; SRC-065) ; Infolegale est injoignable malgré re-test — **annexe B**. Une « rentabilité » 2026 (cash depuis juillet — déclaration dirigeant) est distincte du résultat net 2025 encore déficitaire selon la presse.
+
+**Régulation.** Cadre structurant parmi d’autres facteurs (marché, choix d’entreprise). DSP2 demeure le droit applicable aux services de paiement UE ; le paquet DSP3/PSR fait l’objet d’une procédure législative dont un vote plénier est **prévu** le 15 décembre 2026 — distinct de l’adoption, de la publication et de l’entrée en application.
 
 ## Statut de l’hypothèse
 
-**Partiellement confirmée / explicitement nuancée.**  
-Soutenu : expérience (offre), développement commercial (mécanismes), dépendance au modèle et à la régulation.  
-**Non démontré :** efficacité opérationnelle.  
-Rejet du techno-déterminisme.
-
----
-
-## Ce que l’étude ne fait pas
-
-- Désigner un gagnant.  
-- Comparer CA Djamo et PNB Lydia.  
-- Transformer des relations plausibles en causalités établies.  
-- Extrapolater des chiffres non publics.
-
----
-
-## Usage AST
-
-Livrable analytique (rapport + synthèse + registres SRC + contributions P1/P2) — sans posture publicitaire. Détail : `08_DOSSIER_CANDIDATURE/`.
+**Partiellement confirmée, clause par clause.** Soutenues : contribution plausible à l’expérience (offre) et au développement commercial (mécanismes) ; dépendance au modèle et à la régulation. **Non démontrée :** efficacité opérationnelle. Techno-déterminisme rejeté.

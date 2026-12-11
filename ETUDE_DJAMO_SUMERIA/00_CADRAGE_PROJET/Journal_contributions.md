@@ -1,13 +1,11 @@
 # Journal des contributions
 
-**Binôme :** Mohamed Ndiaye (finance / business / techno) · Samuel Ouattara (stratégie / réglementation / environnement)  
-**Répartition officielle :** `Repartition_roles.md` (2026-12-11). Les en-têtes historiques ci-dessous restent chronologiques.
+**Binôme :** Mohamed Ndiaye (finance / business / stratégie) · Samuel Ouattara (technologie / réglementation / environnement)  
+**Répartition officielle :** `Repartition_roles.md` (cadrage rétabli).
 
-À tenir à jour chaque semaine. Utile pour le dossier AST (contribution individuelle + travail à deux).
+À tenir à jour chaque semaine. Utile pour le dossier AST.
 
-## Mohamed Ndiaye — Finance / business / technologie
-
-### Rôle officiel : finance, business, technologie (ch. 2–5)
+## Mohamed Ndiaye — Finance / business / stratégie (ch. 2, 4, 5)
 
 | Date | Travail réalisé | Entreprises | SRC ajoutés / vérifiés | Livrable touché |
 |------|-----------------|-------------|------------------------|-----------------|
@@ -19,9 +17,7 @@
 | 2026-12-11 | **Rédaction** brouillons ch.2, 4, 5 + co-rédaction intro / ch.1 / ch.7 / conclusion / synthèse / slides | Djamo + Sumeria | — | `06_RAPPORT_FINAL/`, `07_PRESENTATION/` |
 | | | | | |
 
-## Samuel Ouattara — Stratégie / réglementation / environnement
-
-### Rôle officiel : stratégie, réglementation, environnement (ch. 1, 6, 7)
+## Samuel Ouattara — Technologie / réglementation / environnement (ch. 1, 3, 6)
 
 | Date | Travail réalisé | Entreprises | SRC ajoutés / vérifiés | Livrable touché |
 |------|-----------------|-------------|------------------------|-----------------|

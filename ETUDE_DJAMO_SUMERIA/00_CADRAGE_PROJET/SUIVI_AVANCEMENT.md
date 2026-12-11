@@ -39,6 +39,6 @@ Relecture binôme + réalignement slides : **non retenus comme restes** (corrig�
 
 ## Prochaine action
 
-→ Export PDF/PPT **seulement si** besoin hors markdown  
-→ Re-check DSP3/PSR après **15/12/2026**  
-→ Infolegale : **toujours KO** (timeout) ; BGFI/Ecobank : **tranché** (coexistence SRC-062)
+→ **Livrable v1.2 :** `Rapport_Djamo_Sumeria_v1.2.pdf` (annexe SRC-001→065)  
+→ Ouverts traités : PNB/perte 2025 presse (SRC-064) ; BALO 2025 archivé (SRC-065) ; BGFI écart **fermé comme limite** ; Infolegale **KO assumé**  
+→ Calendaire : DSP3/PSR après **15/12/2026** ; fascicule primaire Lydia si un jour accessible

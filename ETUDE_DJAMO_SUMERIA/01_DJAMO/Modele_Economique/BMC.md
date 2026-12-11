@@ -11,7 +11,7 @@
 | 3 | **Canaux** | Application mobile ; site web ; évent. réseau partenaires banques/MM | SRC-001 |
 | 4 | **Relation client** | Self-care in-app ; chat ; service prioritaire Premium (marketing) ; note app **4,7/5** (déclaré site) | SRC-008 ; SRC-030 |
 | 5 | **Sources de revenus** | Voir tableau ci-dessous (Djamo CI documenté ; autres entités séparées) | SRC-002 ; SRC-008 ; SRC-031 |
-| 6 | **Ressources clés** | Agréments **EP.CI.005/2025** (+ EP Sénégal) ; SFD Finances ; app ; partenariats **BGFI / Ecobank** ; marque ; capital levé | SRC-018 ; SRC-016 ; SRC-003 |
+| 6 | **Ressources clés** | Agréments **EP.CI.005/2025** (+ EP Sénégal) ; SFD Finances ; app ; partenariat ME **BGFI×Djamo CI** (BCEAO) ; Ecobank SN×Djamo ; marque ; capital | SRC-018 ; SRC-016 ; SRC-003 |
 | 7 | **Activités clés** | KYC / LCB-FT ; paiements & transferts ; distribution cartes (avec banque) ; acquisition ; monétisation freemium ; (SFD) crédit/épargne | SRC-001 ; SRC-012 |
 | 8 | **Partenaires clés** | BGFI Bank CI ; Ecobank (CI/SN) ; Visa ; opérateurs / Wave (interop) ; investisseurs (Janngo, Partech, YC…) | SRC-016 ; SRC-017 ; SRC-010 ; SRC-028 |
 | 9 | **Structure de coûts** | CAC ; share / frais partenaire banque-EME ; processing Visa/MM ; conformité BCEAO ; support ; R&D produit — **montants NC** | Analyse (mécanismes) |

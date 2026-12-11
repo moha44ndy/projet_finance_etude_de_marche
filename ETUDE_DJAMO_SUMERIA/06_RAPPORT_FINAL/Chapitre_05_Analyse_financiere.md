@@ -1,69 +1,47 @@
 # Chapitre 5 — Analyse financière
 
-**Lead :** Mohamed Ndiaye (finance)  
-**Statut :** Brouillon v1.1 — 2026-12-11 (passe critique finance)  
-**Chaîne :** Résultats  
+**Responsable :** Mohamed Ndiaye  
 
-> **Asymétrie d’information :** Djamo ne publie pas de CA ; Lydia Solutions a un PNB/résultat repris de la presse sur comptes publiés. On compare d’abord les **mécanismes** et les **signaux** disponibles.  
->  
-> **Lexique (ne pas mélanger) :** CA ≠ PNB ≠ « revenus » presse ≠ volumes de transactions ≠ levées de fonds.
+## 5.1 Règles de lecture
 
----
+| Terme | Usage |
+|-------|--------|
+| CA | Djamo : **non communiqué** |
+| PNB | Lydia : **presse** (2024 et 2025) |
+| « Revenus » presse | ≠ PNB (SRC-034) |
+| Volumes / users / cartes | Signaux, souvent déclaratifs |
+| Levées | Financement ≠ résultat d’exploitation |
+| « Rentabilité » 2026 | Claim dirigeant — ≠ bénéfice net 2025 |
 
-## 5.1 Djamo — signaux d’activité sans CA
+**Pourquoi pas les comptes « lus » ?** Infolegale (`avisfinanciers.infolegale.fr`) a été **re-testé le 11/12/2026** : serveur injoignable (timeouts). Les PDF BALO (SRC-055 ; SRC-065) confirment la **publication** des comptes 2024 et 2025, mais ne contiennent **aucun montant**. Les agrégats PNB / pertes reposent donc sur la **presse** se fondant sur ces comptes — limite méthodo **explicite**, pas un oubli (détail : annexe B).
 
-| Indicateur | Valeur | Nature | SRC |
-|------------|--------|--------|-----|
-| CA / PNB | **Non communiqué** | NC | G-F01 |
-| Revenus ×5 depuis 2022 | Déclaré fondateurs | Déclaratif (TechCrunch) | SRC-031 |
-| ~25 % users Premium | Déclaré CTO | Déclaratif | SRC-031 |
-| Volume transactions | > 4,5 Md$ cumul | Déclaratif | SRC-030 ; SRC-031 |
-| Utilisateurs | ~1–1,5 M | Déclaratif | SRC-030 |
-| Levées | Série A 14 M$ ; B 17 M$ ; site « +30 M$ » | Presse / CP | SRC-010 |
+## 5.2 Djamo — sans compte de résultat
 
-**Lecture :** la croissance d’activité est **plausible** au vu des levées et du narrative inclusion, mais **non auditée**. L’analyse financière repose sur les grilles Free/Premium / MM (ch. 2) plutôt que sur un compte de résultat.
+Mécanismes (chapitre 2) + signaux déclaratifs : revenus « ×5 » sans base (SRC-031) ; ~25 % Premium (SRC-031) ; users / volumes (SRC-030) ; levées ~30 M$ (SRC-010). GetLatka écarté (SRC-032).  
 
-GetLatka (~30,8 M$) : **écarté** comme fait (SRC-032).
+Lecture possible sous contrainte : la monétisation freemium + ponts MM est **opérable** ; la rentabilité et le mix de revenus sont **inconnus**. Toute conclusion de marge serait abusive.
 
----
+## 5.3 Lydia Solutions — 2024 et 2025
 
-## 5.2 Lydia Solutions / Sumeria — PNB et pertes
+| Indicateur | 2024 | 2025 | Nature |
+|------------|------|------|--------|
+| PNB | 22,6 M€ (+28 %) | **25 M€** (+10 %) | Presse SRC-019 ; SRC-064 |
+| Perte nette | 19,3 M€ | **13 M€** | Presse |
+| Publication | BALO 10/09/2025 | BALO 01/07/2026 | Avis SRC-055 ; SRC-065 |
 
-| Indicateur | 2024 | Nature | SRC |
-|------------|------|--------|-----|
-| PNB | **22,6 M€** (+28 % vs 2023) | Presse (mind / Les Echos sur annonces) | SRC-019 |
-| Perte nette | **19,3 M€** | Presse | SRC-019 |
-| « 20 M€ revenus » | Titre Les Echos | **≠** fusionner avec PNB | SRC-034 |
-| BALO 10/09/2025 | Comptes publiés L’Itinérant 04/09/2025 | Avis officiel (sans montants dans le PDF BALO) | SRC-055 |
-| Cartes activées | **2,1 M** fin 2025 | Enquête mind (déclaratif établissements) | SRC-029 |
-| Levées cumul | ~227–235 M€ | Presse / CP partiels | SRC-022 |
+**Trajectoire.** PNB en hausse, perte en baisse. En septembre 2026, Les Echos rapportent une déclaration du dirigeant : cash « structurel » depuis juillet 2026 ; revenus déclarés 3,5 M€/mois (SRC-064).  
 
-Phrase type (limite méthodo) : les indicateurs 2024 sont repris de la presse se fondant sur les comptes publiés ; le fascicule Infolegale n’a pas pu être archivé (serveur injoignable).
+Formulations autorisées :  
+- 2025 reste **déficitaire** selon la presse ;  
+- la rentabilité annoncée en 2026 est un **claim contemporain**, distinct du résultat net 2025 ;  
+- l’amélioration est **compatible** avec une montée en charge de Sumeria, **sans** ventilation prouvant l’attribution causale (mix marques, CAC, coûts réglementaires).
 
-**Lecture :** croissance du PNB **et** perte nette élevée sont **compatibles** avec une phase d’investissement / scale autour du lancement Sumeria — interprétation, non démonstration causale. La rentabilité P2P Lydia est évoquée en presse sans quote-part chiffrée dans le PNB global (G-F08).
+Cartes activées (2,1 M fin 2025 — SRC-029) et levées (~227–235 M€) : signaux séparés du PNB.
 
----
+## 5.4 Comparaison sous asymétrie
 
-## 5.3 Financement et trajectoire
+Il n’existe pas de duel CA Djamo / PNB Lydia. On compare des **mécanismes** (chapitre 2) et des **ordres de grandeur** disponibles. Djamo : opacité sur marges. Lydia : opacité sur mix Lydia/Sumeria. Aucune conclusion de rentabilité relative n’est fondée.
 
-| | Djamo | Lydia Solutions |
-|-|-------|-----------------|
-| Equity (ordres de grandeur presse) | ~30 M$+ | ~230 M€ |
-| Ce que cela **n’est pas** | Un CA / un PNB | Un CA / un mix marques |
-| Signal possible | Capacité à financer l’expansion | Capacité à absorber des pertes 2024 |
-| Risque info | Opaque sur marges | Opaque sur mix Lydia / Sumeria |
+## 5.5 Lien avec l’hypothèse
 
----
-
-## 5.4 Comparaison financière — enseignements
-
-1. **Pas de duel CA vs PNB** : unités et disponibilités incompatibles.  
-2. Les **mécanismes tarifaires** sont mieux documentés que les agrégats (surtout Djamo).  
-3. Lydia fournit un **ordre de grandeur** de PNB et de pertes via la presse — utile pour discuter trajectoire, pas pour conclure à l’échec du modèle.  
-4. Users, volumes et cartes restent **déclaratifs** — ce ne sont pas des substituts au CA.
-
----
-
-## 5.5 Transition
-
-Les signaux financiers s’inscrivent dans des architectures réglementaires et de marché différentes (ch. 1 et 6) ; le chapitre 7 croise l’ensemble pour le test d’hypothèse, sans réduire la performance à la seule régulation.
+Les données financières publiques ne permettent pas de tester l’efficacité opérationnelle de la technologie. Elles permettent seulement d’observer que des modèles freemium distincts coexistent avec des trajectoires de PNB/pertes documentées côté Lydia, et une absence de CA côté Djamo.

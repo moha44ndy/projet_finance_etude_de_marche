@@ -1,84 +1,72 @@
 # Chapitre 2 — Modèles économiques
 
-**Lead :** Mohamed Ndiaye (finance / business)  
-**Statut :** Brouillon v1.1 — 2026-12-11 (passe critique finance)  
-**Chaîne :** Modèle  
+**Responsable :** Mohamed Ndiaye  
 
----
+## 2.1 Famille freemium, mécanismes distincts
 
-## 2.1 Logique commune : freemium app-first
+Djamo et Sumeria monétisent une base d’utilisateurs via un accès basique peu ou pas tarifé, puis des options payantes et des frais d’usage. Le terme **freemium** est une **catégorie générale**. Il ne signifie pas l’identité des modèles : abonnements, commissions d’usage, services annexes et primes commerciales doivent être distingués.
 
-Djamo et Sumeria monétisent une **base utilisateurs** via un accès gratuit (ou basique) puis des **options payantes** et des **frais d’usage**. La comparaison porte sur les **mécanismes tarifaires documentés**, pas sur un CA Djamo (non communiqué) ni sur un mix de revenus audité.
+La comparaison porte sur les mécanismes documentés, non sur un CA Djamo (non communiqué) ni sur un mix de revenus audité.
 
----
+## 2.2 Djamo — modèles par entité
 
-## 2.2 Djamo — plusieurs modèles selon l’entité
+### Djamo Côte d’Ivoire (EP)
 
-### 2.2.1 Djamo Côte d’Ivoire (EP) — grille SRC-002
+La grille contractuelle (SRC-002) combine :
 
-| Mécanisme | Free / Virtuelle | Premium |
-|-----------|------------------|---------|
-| Abonnement | 0 | **2 000 FCFA / mois** |
-| Recharge Mobile Money | **1 %** | **1 %** |
-| Transfert → MM | 1,5 % ; Wave **2,5 %** (min 150 F) | 0 F puis 1 % après 1 M F ; Wave 1 % puis 2 % |
-| Hors UEMOA | 200 F + change | 200 F + change |
-| Transferts Djamo↔Djamo | 0 | 0 |
+- un abonnement Premium de **2 000 FCFA / mois** ;  
+- des commissions sur recharges Mobile Money (**1 %**) ;  
+- des transferts vers MM (barèmes Free/Premium, majoration Wave) ;  
+- des transferts Djamo–Djamo gratuits.
 
-**Lecture :** acquisition via Free ; monétisation documentée par abonnement + **commissions sur les ponts MM**.  
-**Hypothèse d’analyse :** ces commissions peuvent rémunérer le coût d’interopérabilité — plausible au regard de la grille, **non démontré** comptablement (poids du poste NC).
+Lecture stratégique : Free pour l’acquisition ; Premium et commissions d’interopérabilité pour la monétisation. L’hypothèse selon laquelle les commissions « couvrent » le coût d’accès aux rails MM est plausible, non démontrée comptablement. Environ 25 % d’utilisateurs en Premium sont cités en presse (SRC-031) — déclaratif.
 
-Cashback Premium TPE limité (1 %, max 2 000 F/semaine).
+### Djamo Finances (SFD) et Djamo Invest (AA)
 
-### 2.2.2 Djamo Finances (SFD) — SRC-059 / 060
+Épargne rémunérée (3,5 %–6 %) et crédit (intérêts / commissions) relèvent du SFD (SRC-059 ; SRC-060), hors périmètre EP en vertu de l’article 8 de l’Instruction 001-01-2024. Le SFD est la voie **retenue**, non la seule imaginable. Djamo Invest : intermédiation AA, sans dépôt de fonds/titres (SRC-056) ; poids NC.
 
-| Produit | Mécanisme de revenu |
-|---------|---------------------|
-| Épargne | Taux 3,5 % → 6 % selon durée ; plafond rémunération 10 M FCFA ; FGDR-UMOA |
-| Crédit | Commission + intérêts (TEG) ; support : 0,78 % + dossier 1 % + décaissement optionnel 3 % |
+### BMC synthétique (cœur EP)
 
-Ces produits sont **hors périmètre EP** : l’art. 8 Instruction 001-01-2024 **interdit** à l’EP le crédit et la rémunération d’un compte de paiement (G-R05). Le véhicule **SFD** (Djamo Finances) est la **voie retenue** pour les offrir — contrainte réglementaire + **choix** d’architecture, pas une déduction mécanique unique de l’art. 8.
+| Bloc | Contenu documenté |
+|------|-------------------|
+| Segments | Particuliers Free/Premium ; Business déclaré |
+| Proposition | Compte + carte + ponts MM (+ SFD/AA via autres entités) |
+| Canaux | App mobile |
+| Revenus | Abo + % flux (+ SFD/AA séparés) |
+| Ressources | Agréments EP ; app ; partenariats ME ; capital |
+| Partenaires | BGFI×Djamo CI (BCEAO) ; Ecobank SN×Djamo ; Visa ; MM |
+| Coûts | CAC, partenaires, processing, conformité — montants NC |
 
-### 2.2.3 Djamo Invest (AA)
+## 2.3 Sumeria — abonnements, options, prime commerciale
 
-Pas de dépôt de fonds/titres (SRC-056) : modèle d’**intermédiation** / mise en relation, pas de PNB type banque. Poids dans les revenus **non public**.
+Version tarifaire figée : **24/04/2026** (SRC-014).
 
-### BMC synthétique (Djamo CI — cœur documenté)
-
-Voir `01_DJAMO/Modele_Economique/BMC.md`. Ressources clés : agrément EP, app, partenariats banques/EME pour la ME, rails MM. Partenaires cartes CI : programmes **BGFI** et **ECOBANK** coexistent (SRC-062) ; BCEAO liste BGFI×Djamo CI et Ecobank×Djamo au SN (SRC-016).
-
----
-
-## 2.3 Sumeria — freemium sous EME (SRC-014)
-
-Version tarifaire figée : **24/04/2026**.
-
-| Offre | Prix (ordre de grandeur) | Logique |
-|-------|--------------------------|---------|
+| Offre | Prix documenté | Rôle |
+|-------|----------------|------|
 | Carte Basique | 0 € | Acquisition |
-| Standard / Noire | Abonnements mensuels / annuels | Upsell confort & plafonds |
-| Sumeria+ | Option budget / épargne assistée | Upsell usage |
-| Compte rémunéré | **1 %** brut ; boost **2 %** 3 premiers mois | Attraction dépôts / usage carte (conditions) |
-| Inactivité | Frais possibles (annexe) | Pénaliser les comptes dormants |
+| Carte Standard | **4,99 €**/mois (49,90 €/an) | Upsell plafonds / conseiller |
+| Carte Noire | **10,99 €**/mois (109,90 €/an) | Upsell premium |
+| Sumeria+ | **4,99 €**/mois ; **2 €** si 18–25 ans | Budget / catégorisation |
+| Couplage + Standard | **7,99 €**/mois | Pack |
+| Couplage + Noire | **13,99 €**/mois | Pack |
+| Inactivité | **3 €**/mois sous conditions | Pénaliser les comptes dormants |
 
-**Lecture :** monétisation surtout par **abonnements cartes** et options, dans un marché où le gratuit d’appel est la norme concurrentielle. Quote-part Lydia P2P vs Sumeria dans le PNB : **NC** (G-F08).
+**Prime commerciale** sur soldes : 1 % brut ; boost 2 % trois premiers mois après première utilisation carte, sous conditions d’usage (SRC-046 ; SRC-047). Ce n’est **pas** un intérêt bancaire de dépôt ni un livret réglementé.
 
-Partenaires : TINK (open banking), Bitpanda (RTO), Google Cloud — coûts de conformité et de stack intégrés au modèle (SRC-011).
+La quote-part Lydia P2P / Sumeria dans le PNB de Lydia Solutions n’est pas publique. Partenaires de modèle : Tink, Bitpanda, Google Cloud (SRC-011) — coûts de stack et de conformité intégrés, non chiffrés.
 
----
+## 2.4 Comparaison et concurrence
 
-## 2.4 Comparaison des modèles
+Chez Djamo, une part des revenus dépend de l’écosystème MM : Wave est à la fois rival et canal (SRC-027 ; SRC-028).  
+Chez Sumeria, la monétisation freemium s’exerce face à BoursoBank, Revolut, N26 (SRC-029) : le gratuit d’appel est la norme ; l’upsell et la différenciation EME/IBAN deviennent centraux.
 
-| | Djamo | Sumeria |
-|-|-------|---------|
-| Unité de monétisation visible | FCFA / % flux + abo | € / abo cartes |
-| Dépendance externe | Forte (MM + banques/EME partenaires) | Émission ME propre ; partenaires tech (Tink, etc.) |
-| Diversification documentée | EP + SFD (+ Invest) — poids NC | EME + marque Lydia (même société) — mix NC |
-| Régulation → offre | Art. 8 : hors-EP obligatoire pour crédit/intérêts ; SFD = choix retenu | EME : pas de crédit bilan documenté ; projet EC = presse, non obtenu |
+| | Djamo CI | Sumeria |
+|-|----------|---------|
+| Accès basique | Free 0 FCFA | Basique 0 € |
+| Abonnement cœur | Premium 2 000 FCFA | Cartes 4,99–10,99 € ; Sumeria+ |
+| Usage | Commissions ponts MM | Frais usage / options |
+| Autre | SFD ; AA | Prime commerciale conditionnée |
 
-**Lien hypothèse :** la technologie (app, freemium, cartes) rend la monétisation **opérable**, mais la **forme** des revenus observée combine environnement réglementaire, structure de marché (MM vs digital saturé) et **décisions** commerciales — elle n’est pas « dictée » par un seul facteur.
+## 2.5 Lien hypothèse
 
----
-
-## 2.5 Transition
-
-Le chapitre 3 précise quelles briques technologiques rendent ces modèles opérables (interop MM, sécurité, open banking, API).
+La technologie rend ces mécanismes **opérables**. La forme des revenus combine marché, régulation et décisions commerciales — elle n’est dictée par aucun facteur unique.

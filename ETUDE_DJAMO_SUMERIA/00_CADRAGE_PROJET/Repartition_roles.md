@@ -3,54 +3,32 @@
 **Équipe :** Mohamed Ndiaye · Samuel Ouattara  
 **Établissement :** ECE Paris — Bachelor Informatique  
 **Étude :** Djamo (Côte d'Ivoire) × Sumeria (France)  
-**Mise à jour :** 2026-12-11 — répartition **personnalisée** (pas le split P1 finance / P2 techno classique)
+**Statut :** **Cadrage initial rétabli** (2026-12-11) — toute répartition provisoire contraire est annulée
 
-**Règle critique :** chacun étudie **Djamo et Sumeria** dans son domaine.  
-Sinon → deux dossiers séparés, pas une comparaison.
+**Règle critique :** chacun étudie **Djamo et Sumeria** dans son domaine.
 
 | | **Mohamed Ndiaye** | **Samuel Ouattara** |
 |---|--------------------|---------------------|
-| Focus | **Finance, business, technologie** | **Stratégie, réglementation, environnement** |
-| Chapitres pilotés | **2, 3, 4, 5** | **1 (env.), 6, 7 (stratégie)** |
-| Statut | Validé 2026-12-11 | Validé 2026-12-11 |
+| Focus | **Finance, business, stratégie** | **Technologie, réglementation, environnement** |
+| Chapitres pilotés | **2, 4, 5** (+ contribution ch.7) | **3, 6** (+ lead environnement ch.1) |
+| Commun | Intro, conclusion, synthèse, ch.7, slides AST | Idem |
 
-**Lecture AST :** les deux profils sont **polyvalents** — Mohamed relie finance × business × tech ; Samuel relie stratégie × régulation × environnement de marché. Ce n’est pas un binôme « un financier + un informaticien » juxtaposé.
-
-## Mohamed Ndiaye — Finance, business, technologie
+## Mohamed Ndiaye — Finance, business, stratégie
 
 - Modèles économiques et Business Model Canvas  
-- Sources de revenus, coûts, analyse financière et financements  
-- Création de valeur (client / entreprise / marché) — volet business  
-- Innovation technologique, produits numériques, sécurité **documentée**  
-- UX / briques tech (confirmé / déclaré / hypothèse)
+- Revenus, coûts, analyse financière, financements  
+- Création de valeur (client / entreprise / marché)  
+- Concurrence et stratégie de croissance (volet business)  
+- Chapitres : **2, 4, 5**
 
-Dossiers : `Modele_Economique/`, `Finances/`, `Technologie/`, valeur dans `03_COMPARAISON/`  
-Chapitres : **2** (modèles), **3** (techno), **4** (valeur), **5** (finance)
+## Samuel Ouattara — Technologie, réglementation, environnement
 
-## Samuel Ouattara — Stratégie, réglementation, environnement
+- Environnements de marché  
+- Innovation technologique (confirmé / déclaré / hypothèse)  
+- Réglementation UMOA / France-UE, agréments, partenaires  
+- Contraintes réglementaires → options de modèle  
+- Chapitres : **1 (environnement), 3, 6**
 
-- Environnement de marché et positionnement comparé  
-- Réglementation UMOA / France-UE, agréments, entités vs partenaires  
-- Contraintes réglementaires → options stratégiques  
-- Comparaison stratégique transversale (test d’hypothèse)  
-- Stratégie de croissance / concurrence (lecture stratégique)
+## Travail commun
 
-Dossiers : `Reglementation/`, environnement dans `Presentation/`, `03_COMPARAISON/` (cartographie, stratégie, concurrents)  
-Chapitres : **1** (environnement — lead), **6** (réglementation), **7** (comparaison stratégique — lead)
-
-## Travail commun (obligatoire)
-
-- Validation problématique, orientation et méthodologie  
-- Vérification croisée des sources et des chiffres  
-- Introduction, conclusion, synthèse exécutive  
-- Présentation orale AST  
-- Journal des contributions
-
-## Cohérence générale
-
-- **Pilote de cohérence (proposé) :** Mohamed Ndiaye  
-- Alignement chapitres, registre SRC, absence de contradictions entre entités juridiques
-
-## Suivi
-
-[`Journal_contributions.md`](Journal_contributions.md)
+Orientation, méthodo, comparaison stratégique (ch.7), intro/conclusion/synthèse, relecture croisée, journal des contributions.

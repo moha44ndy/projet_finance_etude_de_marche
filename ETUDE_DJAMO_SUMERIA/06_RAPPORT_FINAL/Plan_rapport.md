@@ -1,29 +1,29 @@
 # Plan du rapport final — RÉFÉRENCE DE RÉDACTION
 
-**Validation binôme :** Mohamed Ndiaye (finance / business / techno) ✅ · Samuel Ouattara (stratégie / réglementation / environnement) ✅  
-**Date :** 2026-12-11  
+**Validation binôme :** Mohamed Ndiaye (finance / business / stratégie) ✅ · Samuel Ouattara (technologie / réglementation / environnement) ✅  
+**Date :** 2026-12-11 · **Livrable :** v1.2 (corrections de fond)
 
 ## Orientation figée
 
 | Élément | Décision |
 |---------|----------|
-| Ambition **B** | Analyser comment l’innovation technologique crée de la valeur |
+| Ambition **B** | Analyser comment l’innovation technologique contribue à la création de valeur |
 | Objet **A** | Comparer Djamo et Sumeria |
 | Méthode **C** | Tester une hypothèse à partir de données vérifiables |
 | Fil conducteur | Environnement → Technologie → Modèle économique → Création de valeur |
 
-**Hypothèse :** voir `00_CADRAGE_PROJET/Orientation_validee.md` (à confirmer / nuancer / infirmer partiellement en conclusion — **sans gagnant artificiel**).
+**Hypothèse :** voir `Orientation_validee.md`. Niveaux : capacité / valeur proposée / impact mesuré.
 
 ---
 
 ## Décisions figées de pilotage
 
-1. **Mohamed** pilote les chapitres **2, 3, 4 et 5** (finance, business, technologie).
-2. **Samuel** pilote les chapitres **1 (environnement), 6 et 7** (réglementation, stratégie).
-3. **Commun :** introduction, conclusion, synthèse, slides AST (relecture croisée obligatoire).
-4. La comparaison porte sur **les deux entreprises dans chaque domaine** — pas deux études juxtaposées.
-5. Cible **25–35 pages** = indicative ; **qualité des preuves > volume**.
-6. Ch. 6 : « CI/UMOA (EP) » et « France/UE (EME) » = **repères de travail**, pas des statuts présumés. Vérifier agréments exacts, activités **directes** vs **partenaires**, textes **en vigueur** vs **propositions**.
+1. **Mohamed** pilote les chapitres **2, 4 et 5**.
+2. **Samuel** pilote les chapitres **1, 3 et 6**.
+3. **Commun :** chapitre **7**, introduction, conclusion, synthèse, slides AST.
+4. Comparaison sur **les deux entreprises dans chaque domaine**.
+5. Qualité des preuves > volume.
+6. Ch. 6 : repères EP/EME ≠ statuts présumés ; activités directes vs partenaires ; textes en vigueur vs propositions.
 
 ---
 

@@ -1,0 +1,1652 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<title>Rapport Djamo × Sumeria — v1.3</title>
+<style>
+@page { size: A4; margin: 16mm 14mm 16mm 14mm; }
+html { font-size: 10pt; }
+body { font-family: "Segoe UI", Calibri, Arial, sans-serif; color: #111; line-height: 1.42; }
+h1 { font-size: 16pt; color: #0b3d5c; border-bottom: 1.5px solid #0b3d5c; padding-bottom: 5px; margin-top: 0; }
+h2 { font-size: 12pt; color: #0b3d5c; margin-top: 1.1em; }
+h3 { font-size: 11pt; color: #245e7a; }
+blockquote { border-left: 3px solid #c5d6e0; margin: 0.7em 0; padding: 0.35em 0.7em; background: #f7fafc; }
+table { border-collapse: collapse; width: 100%; margin: 0.7em 0; font-size: 8pt; }
+th, td { border: 1px solid #bcc8d1; padding: 3px 5px; vertical-align: top; word-break: break-word; }
+th { background: #e8f1f6; color: #0b3d5c; text-align: left; }
+code { font-size: 8pt; }
+pre { font-size: 7.5pt; background: #f4f6f8; padding: 6px; white-space: pre-wrap; }
+.cover { page-break-after: always; text-align: center; padding-top: 40mm; }
+.cover h1 { border: none; font-size: 20pt; }
+.cover .sub { font-size: 11pt; color: #444; margin-top: 10px; }
+.cover .meta { margin-top: 36px; font-size: 10pt; line-height: 1.65; }
+.cover .note { margin-top: 28px; font-size: 8.5pt; color: #555; max-width: 145mm; margin-left: auto; margin-right: auto; text-align: left; }
+section.chapter { page-break-before: always; }
+section.chapter:first-of-type { page-break-before: avoid; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <h1>Étude comparative Djamo × Sumeria</h1>
+  <p class="sub">Contribution de l’innovation technologique à la création de valeur<br>
+  dans deux environnements réglementaires</p>
+  <div class="meta">
+    <p><strong>Mohamed Ndiaye</strong> — Finance, business, stratégie</p>
+    <p><strong>Samuel Ouattara</strong> — Technologie, réglementation, environnement</p>
+    <p>ECE Paris — Bachelor Informatique</p>
+    <p>Étude indépendante collective — Livrable <strong>v1.3</strong></p>
+    <p>11 décembre 2026</p>
+  </div>
+  <p class="note"><strong>Méthode.</strong> Sources publiques (annexe A, SRC-001 à SRC-063).
+  Trois niveaux : capacité technologique · valeur proposée · impact mesuré.
+  L’impact économique mesuré n’est pas établi. Hypothèse : partiellement confirmée, clause par clause.
+  Les comptes Lydia 2025 sont publiés mais non chiffrés ici faute de consultation directe.</p>
+</div>
+
+<section class="chapter"><h1>Synthèse exécutive</h1>
+<p><strong>Auteurs :</strong> Mohamed Ndiaye (finance, business, stratégie) · Samuel Ouattara (technologie, réglementation, environnement)<br />
+<strong>Date de référence des sources :</strong> 11 décembre 2026  </p>
+<h2>Résultat central</h2>
+<p>Des <strong>capacités numériques documentées</strong> soutiennent des <strong>propositions de valeur différentes</strong> chez Djamo et chez Sumeria / Lydia Solutions. Ces propositions s’expliquent par le marché, le modèle économique et le cadre réglementaire. L’étude <strong>n’établit pas</strong> d’impact mesuré sur la rétention, les revenus unitaires, la productivité ou les coûts.</p>
+<h2>Problématique</h2>
+<p>Dans quelle mesure la technologie contribue-t-elle à la création de valeur, et comment cette contribution dépend-elle du modèle et de la régulation ?</p>
+<h2>Constats principaux</h2>
+<p><strong>Architecture juridique.</strong> Djamo opère via plusieurs entités : établissements de paiement (EP.CI.005/2025, EP.SN.010/2025), Djamo Finances (SFD) et Djamo Invest (apporteur d’affaires). Sumeria est une marque de <strong>Lydia Solutions</strong>, établissement de monnaie électronique (CIB 17598, REGAFI 62677). L’article 8 de l’Instruction BCEAO 001-01-2024 interdit à un EP le crédit et la rémunération d’un compte de paiement ; le SFD est la voie retenue pour ces produits, non une conséquence mécanique unique de l’article.</p>
+<p><strong>Modèles.</strong> Les deux organisations relèvent d’une famille <strong>freemium</strong> au sens large (accès basique puis monétisation). Les mécanismes divergent : abonnement et commissions sur ponts Mobile Money côté Djamo CI ; abonnements cartes et options côté Sumeria, avec une <strong>prime commerciale</strong> sur soldes conditionnée notamment à l’usage carte — à ne pas assimiler à un intérêt bancaire de dépôt. Les poids relatifs des postes de revenus restent non publics.</p>
+<p><strong>Technologie.</strong> Applications, cartes, API et dispositifs de sécurité sont documentés à des degrés variables (confirmé / déclaré). Ils ne suffisent pas à démontrer une « innovation » à impact économique mesuré.</p>
+<p><strong>Finance.</strong> Aucun CA public pour Djamo. Lydia Solutions (presse) : PNB <strong>22,6 M€</strong> / perte <strong>19,3 M€</strong> en 2024 (SRC-019) ; PNB <strong>25 M€</strong> / perte <strong>13 M€</strong> en 2025 (SRC-064). Les PDF BALO confirment les publications sans montants (SRC-055 ; SRC-065). Infolegale reste injoignable. Une « rentabilité » évoquée en 2026 (cash depuis juillet — déclaration dirigeant) est distincte du résultat net 2025 encore déficitaire selon la presse.</p>
+<p><strong>Régulation.</strong> Cadre structurant parmi d’autres facteurs (marché, choix d’entreprise). DSP2 demeure le droit applicable aux services de paiement UE ; le paquet DSP3/PSR fait l’objet d’une procédure législative dont un vote plénier est <strong>prévu</strong> le 15 décembre 2026 — distinct de l’adoption, de la publication et de l’entrée en application.</p>
+<h2>Statut de l’hypothèse</h2>
+<p><strong>Partiellement confirmée, clause par clause.</strong> Soutenues : contribution plausible à l’expérience (offre) et au développement commercial (mécanismes) ; dépendance au modèle et à la régulation. <strong>Non démontrée :</strong> efficacité opérationnelle. Techno-déterminisme rejeté.</p></section><section class="chapter"><h1>Introduction</h1>
+<h2>Contexte</h2>
+<p>Les fintechs de compte mobile ne se laissent pas comparer à partir de leurs seules interfaces. Leurs offres, leurs mécanismes de revenus et leurs briques numériques s’inscrivent dans des marchés et des cadres juridiques distincts. La présente étude confronte <strong>Djamo</strong>, opérateur de services financiers digitaux en Côte d’Ivoire et dans l’espace UMOA, et <strong>Sumeria</strong>, marque de compte de paiement / monnaie électronique portée en France par <strong>Lydia Solutions</strong>.</p>
+<p>Elle est réalisée de façon indépendante par <strong>Mohamed Ndiaye</strong> (finance, business, stratégie) et <strong>Samuel Ouattara</strong> (technologie, réglementation, environnement), étudiants de Bachelor Informatique à l’ECE Paris. Il ne s’agit ni d’un projet ECE Finance Club, ni d’une recherche universitaire officielle.</p>
+<h2>Problématique</h2>
+<p>Comment l’innovation technologique <strong>contribue-t-elle</strong> — au niveau des capacités documentées et des propositions de valeur associées — chez Djamo et Sumeria, et dans quelle mesure cette contribution dépend-elle du modèle économique et de l’environnement réglementaire ?</p>
+<p>Fil conducteur : <strong>Environnement → Innovation technologique → Modèle économique → Création de valeur</strong>.</p>
+<p>Trois niveaux d’analyse sont distingués tout au long du rapport :</p>
+<ol>
+<li><strong>Capacité technologique</strong> — existence documentée d’une app, d’une API, d’une carte, d’un dispositif de sécurité ;  </li>
+<li><strong>Valeur proposée</strong> — ce que cette capacité peut faciliter (accès, contrôle, distribution, expérience) ;  </li>
+<li><strong>Impact mesuré</strong> — effet établi sur rétention, revenus, productivité ou coûts.</li>
+</ol>
+<p>Le troisième niveau n’est, en l’état des sources publiques, <strong>pas établi</strong>.</p>
+<h2>Hypothèse de départ</h2>
+<blockquote>
+<p>L'innovation technologique contribue à la création de valeur des fintechs en améliorant l'expérience client, l'efficacité opérationnelle et les possibilités de développement commercial, <strong>mais</strong> son impact dépend du modèle économique et de l'environnement réglementaire dans lequel elles évoluent.</p>
+</blockquote>
+<p>Cette hypothèse est testée, non présupposée. Ses clauses sont évaluées séparément en conclusion.</p>
+<h2>Méthodologie</h2>
+<p>Étude comparative documentaire sur sources publiques : registres BCEAO et ACPR-REGAFI, CGU et annexes tarifaires, documentation support, presse économique recoupée. Chaque fait important porte un identifiant <strong>SRC-xxx</strong> ; le registre complet figure en <strong>annexe A</strong>.</p>
+<p>Règles : pas d’invention de chiffre d’affaires ; distinction audité / presse / déclaratif ; CA ≠ PNB ≠ volumes ≠ levées ; capacité documentée ≠ efficacité mesurée ; contrainte réglementaire ≠ choix stratégique ; texte en vigueur ≠ proposition (DSP2 vs DSP3/PSR).</p>
+<h2>Structure et responsabilités</h2>
+<table>
+<thead>
+<tr>
+<th>Partie</th>
+<th>Contenu</th>
+<th>Responsable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ch. 1</td>
+<td>Présentation et environnement</td>
+<td>Samuel Ouattara</td>
+</tr>
+<tr>
+<td>Ch. 2</td>
+<td>Modèles économiques</td>
+<td>Mohamed Ndiaye</td>
+</tr>
+<tr>
+<td>Ch. 3</td>
+<td>Innovation technologique</td>
+<td>Samuel Ouattara</td>
+</tr>
+<tr>
+<td>Ch. 4</td>
+<td>Création de valeur</td>
+<td>Mohamed Ndiaye</td>
+</tr>
+<tr>
+<td>Ch. 5</td>
+<td>Analyse financière</td>
+<td>Mohamed Ndiaye</td>
+</tr>
+<tr>
+<td>Ch. 6</td>
+<td>Cadres réglementaires</td>
+<td>Samuel Ouattara</td>
+</tr>
+<tr>
+<td>Ch. 7</td>
+<td>Comparaison stratégique</td>
+<td>Commun</td>
+</tr>
+<tr>
+<td>Conclusion</td>
+<td>Sept questions + statut de l’hypothèse</td>
+<td>Commun</td>
+</tr>
+</tbody>
+</table>
+<h2>Périmètre</h2>
+<p>Marques <strong>Djamo</strong> et <strong>Sumeria</strong> (société <strong>Lydia Solutions</strong>), marchés CI/UMOA et France/UE, données publiques au <strong>11 décembre 2026</strong>. Hors périmètre : due diligence privée, données internes non publiées, classement d’une entreprise comme « meilleure ».</p></section><section class="chapter"><h1>Chapitre 1 — Présentation et environnement</h1>
+<p><strong>Responsable :</strong> Samuel Ouattara  </p>
+<h2>1.1 Périmètre</h2>
+<p>L’étude ne compare pas deux banques homogènes. Elle compare deux organisations <strong>app-first</strong> dont les marques — Djamo et Sumeria — ne coïncident ni avec une seule entité juridique, ni avec l’ensemble des activités affichées dans l’application. Toute affirmation précise le niveau concerné : marque, société, établissement agréé, partenaire émetteur ou distributeur.</p>
+<h2>1.2 Djamo — entités, marché, échelle</h2>
+<p>Djamo, fondée en Côte d’Ivoire (Hassan Bourgi, Régis Bamba — SRC-009), propose une application de services financiers digitaux. L’offre visible (compte de paiement, interface carte, transferts, ponts Mobile Money) est principalement portée par des <strong>établissements de paiement</strong> ; l’épargne et le crédit par <strong>Djamo Finances</strong> ; l’investissement par <strong>Djamo Invest</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Entité</th>
+<th>Rôle documenté</th>
+<th>Autorisation</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Djamo Côte d’Ivoire</td>
+<td>Services de paiement / compte de paiement / interface app-carte</td>
+<td>EP <strong>EP.CI.005/2025</strong></td>
+<td>SRC-018</td>
+</tr>
+<tr>
+<td>Djamo Sénégal</td>
+<td>Expansion paiements</td>
+<td>EP <strong>EP.SN.010/2025</strong></td>
+<td>SRC-018</td>
+</tr>
+<tr>
+<td>Djamo Finances SA</td>
+<td>Crédit, épargne (périmètre SFD)</td>
+<td>SFD <strong>A-1-1/25-1</strong></td>
+<td>SRC-059</td>
+</tr>
+<tr>
+<td>Djamo Invest SAS</td>
+<td>Mise en relation MFR</td>
+<td>AA <strong>AA/2023-04</strong></td>
+<td>SRC-056</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cartes et monnaie électronique.</strong> Djamo agit comme <strong>distributeur</strong> sous la responsabilité d’un émetteur banque/EME (SRC-012 ; SRC-017). Registre BCEAO (SRC-016) : <strong>BGFI Bank × Djamo CI</strong> ; <strong>Ecobank Sénégal × Djamo</strong> ; <strong>Ecobank CI × XPRESS</strong> (pas Djamo). La documentation commerciale CI présente des cartes libellées BGFI et ECOBANK (SRC-062). <strong>Limite documentaire assumée</strong> : l’écart offre commerciale / liste BCEAO n’est pas résolu par une source qui articule un second partenariat BCEAO Ecobank–Djamo en Côte d’Ivoire.</p>
+<p><strong>Marché.</strong> Dominance du Mobile Money (Orange, MTN, Moov dans l’ARTCI ; Wave comme acteur fintech majeur). Wave revendique 60 % de parts et 21 millions de comptes (déclaration 2026) : chiffre <strong>concurrent déclaratif</strong>, non statistique ARTCI (SRC-061). Djamo se positionne sur l’accès compte/carte et l’interopérabilité MM plutôt que sur une substitution frontale au rail Wave (lecture stratégique, SRC-028).</p>
+<p><strong>Échelle.</strong> Utilisateurs (~1–1,5 M), volumes (&gt; 4,5 Md$ cumul), levées (~30 M$) : <strong>déclaratifs</strong> (SRC-010 ; SRC-030 ; SRC-031). CA annuel : <strong>non communiqué</strong>.</p>
+<h2>1.3 Sumeria / Lydia Solutions — entités, marché, échelle</h2>
+<p><strong>Sumeria</strong> est une marque lancée en 2024. La société est <strong>Lydia Solutions</strong> SAS (Paris), également éditrice de Lydia (P2P). Statut : <strong>établissement de monnaie électronique</strong> ACPR (CIB 17598, REGAFI 62677, SIREN 534 479 589) — SRC-005 ; SRC-054. Ce n’est pas une banque. Une demande d’agrément d’établissement de crédit est évoquée en presse ; au 11/12/2026, le registre public maintient le statut EME.</p>
+<p><strong>Marché.</strong> Compte digital français mature et concurrentiel (BoursoBank ~8,8 M clients, Revolut ~7 M, etc. — SRC-029). L’enjeu n’est plus l’accès primaire aux paiements, mais la capacité à devenir un compte de référence — contexte de marché, non preuve d’usage effectif.</p>
+<p><strong>Échelle.</strong> 2,1 M de cartes activées fin 2025 (enquête mind, déclaratif — SRC-029). Finance : voir chapitre 5 (PNB/pertes 2024–2025 via presse ; BALO sans montants).</p>
+<h2>1.4 Positionnement comparé</h2>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Djamo</th>
+<th>Sumeria / Lydia Solutions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Problème de marché</td>
+<td>Inclusion / cash–MM</td>
+<td>UX et compte digital de référence</td>
+</tr>
+<tr>
+<td>Entités</td>
+<td>EP + SFD + AA</td>
+<td>Une EME, deux marques</td>
+</tr>
+<tr>
+<td>Partenaires structurants</td>
+<td>ME (BGFI CI listé) ; MM</td>
+<td>Tink, Bitpanda, cloud</td>
+</tr>
+<tr>
+<td>Information financière</td>
+<td>CA NC</td>
+<td>PNB/perte presse 2024–2025</td>
+</tr>
+</tbody>
+</table>
+<p>Le même type d’offre (compte mobile, carte, app) s’insère dans deux environnements distincts. Ces environnements <strong>cadrent</strong> les options de modèle ; ils ne les déterminent pas seuls.</p></section><section class="chapter"><h1>Chapitre 2 — Modèles économiques</h1>
+<p><strong>Responsable :</strong> Mohamed Ndiaye  </p>
+<h2>2.1 Famille freemium, mécanismes distincts</h2>
+<p>Djamo et Sumeria monétisent une base d’utilisateurs via un accès basique peu ou pas tarifé, puis des options payantes et des frais d’usage. Le terme <strong>freemium</strong> est une <strong>catégorie générale</strong>. Il ne signifie pas l’identité des modèles : abonnements, commissions d’usage, services annexes et primes commerciales doivent être distingués.</p>
+<p>La comparaison porte sur les mécanismes documentés, non sur un CA Djamo (non communiqué) ni sur un mix de revenus audité.</p>
+<h2>2.2 Djamo — modèles par entité</h2>
+<h3>Djamo Côte d’Ivoire (EP)</h3>
+<p>La grille contractuelle (SRC-002) combine :</p>
+<ul>
+<li>un abonnement Premium de <strong>2 000 FCFA / mois</strong> ;  </li>
+<li>des commissions sur recharges Mobile Money (<strong>1 %</strong>) ;  </li>
+<li>des transferts vers MM (barèmes Free/Premium, majoration Wave) ;  </li>
+<li>des transferts Djamo–Djamo gratuits.</li>
+</ul>
+<p>Lecture stratégique : Free pour l’acquisition ; Premium et commissions d’interopérabilité pour la monétisation. L’hypothèse selon laquelle les commissions « couvrent » le coût d’accès aux rails MM est plausible, non démontrée comptablement. Environ 25 % d’utilisateurs en Premium sont cités en presse (SRC-031) — déclaratif.</p>
+<h3>Djamo Finances (SFD) et Djamo Invest (AA)</h3>
+<p>Épargne rémunérée (3,5 %–6 %) et crédit (intérêts / commissions) relèvent du SFD (SRC-059 ; SRC-060), hors périmètre EP en vertu de l’article 8 de l’Instruction 001-01-2024. Le SFD est la voie <strong>retenue</strong>, non la seule imaginable. Djamo Invest : intermédiation AA, sans dépôt de fonds/titres (SRC-056) ; poids NC.</p>
+<h3>BMC synthétique (cœur EP)</h3>
+<table>
+<thead>
+<tr>
+<th>Bloc</th>
+<th>Contenu documenté</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Segments</td>
+<td>Particuliers Free/Premium ; Business déclaré</td>
+</tr>
+<tr>
+<td>Proposition</td>
+<td>Compte + carte + ponts MM (+ SFD/AA via autres entités)</td>
+</tr>
+<tr>
+<td>Canaux</td>
+<td>App mobile</td>
+</tr>
+<tr>
+<td>Revenus</td>
+<td>Abo + % flux (+ SFD/AA séparés)</td>
+</tr>
+<tr>
+<td>Ressources</td>
+<td>Agréments EP ; app ; partenariats ME ; capital</td>
+</tr>
+<tr>
+<td>Partenaires</td>
+<td>BGFI×Djamo CI (BCEAO) ; Ecobank SN×Djamo ; Visa ; MM</td>
+</tr>
+<tr>
+<td>Coûts</td>
+<td>CAC, partenaires, processing, conformité — montants NC</td>
+</tr>
+</tbody>
+</table>
+<h2>2.3 Sumeria — abonnements, options, prime commerciale</h2>
+<p>Version tarifaire figée : <strong>24/04/2026</strong> (SRC-014).</p>
+<table>
+<thead>
+<tr>
+<th>Offre</th>
+<th>Prix documenté</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Carte Basique</td>
+<td>0 €</td>
+<td>Acquisition</td>
+</tr>
+<tr>
+<td>Carte Standard</td>
+<td><strong>4,99 €</strong>/mois (49,90 €/an)</td>
+<td>Upsell plafonds / conseiller</td>
+</tr>
+<tr>
+<td>Carte Noire</td>
+<td><strong>10,99 €</strong>/mois (109,90 €/an)</td>
+<td>Upsell premium</td>
+</tr>
+<tr>
+<td>Sumeria+</td>
+<td><strong>4,99 €</strong>/mois ; <strong>2 €</strong> si 18–25 ans</td>
+<td>Budget / catégorisation</td>
+</tr>
+<tr>
+<td>Couplage + Standard</td>
+<td><strong>7,99 €</strong>/mois</td>
+<td>Pack</td>
+</tr>
+<tr>
+<td>Couplage + Noire</td>
+<td><strong>13,99 €</strong>/mois</td>
+<td>Pack</td>
+</tr>
+<tr>
+<td>Inactivité</td>
+<td><strong>3 €</strong>/mois sous conditions</td>
+<td>Pénaliser les comptes dormants</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Prime commerciale</strong> sur soldes : 1 % brut ; boost 2 % trois premiers mois après première utilisation carte, sous conditions d’usage (SRC-046 ; SRC-047). Ce n’est <strong>pas</strong> un intérêt bancaire de dépôt ni un livret réglementé.</p>
+<p>La quote-part Lydia P2P / Sumeria dans le PNB de Lydia Solutions n’est pas publique. Partenaires de modèle : Tink, Bitpanda, Google Cloud (SRC-011) — coûts de stack et de conformité intégrés, non chiffrés.</p>
+<h2>2.4 Comparaison et concurrence</h2>
+<p>Chez Djamo, une part des revenus dépend de l’écosystème MM : Wave est à la fois rival et canal (SRC-027 ; SRC-028).<br />
+Chez Sumeria, la monétisation freemium s’exerce face à BoursoBank, Revolut, N26 (SRC-029) : le gratuit d’appel est la norme ; l’upsell et la différenciation EME/IBAN deviennent centraux.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Djamo CI</th>
+<th>Sumeria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Accès basique</td>
+<td>Free 0 FCFA</td>
+<td>Basique 0 €</td>
+</tr>
+<tr>
+<td>Abonnement cœur</td>
+<td>Premium 2 000 FCFA</td>
+<td>Cartes 4,99–10,99 € ; Sumeria+</td>
+</tr>
+<tr>
+<td>Usage</td>
+<td>Commissions ponts MM</td>
+<td>Frais usage / options</td>
+</tr>
+<tr>
+<td>Autre</td>
+<td>SFD ; AA</td>
+<td>Prime commerciale conditionnée</td>
+</tr>
+</tbody>
+</table>
+<h2>2.5 Lien hypothèse</h2>
+<p>La technologie rend ces mécanismes <strong>opérables</strong>. La forme des revenus combine marché, régulation et décisions commerciales — elle n’est dictée par aucun facteur unique.</p></section><section class="chapter"><h1>Chapitre 3 — Innovation technologique</h1>
+<p><strong>Responsable :</strong> Samuel Ouattara  </p>
+<p>Ce chapitre décrit des <strong>capacités</strong> documentées et la <strong>valeur qu’elles proposent</strong>. Il ne conclut pas à des gains mesurés de productivité, de revenus ou de rétention.</p>
+<h2>3.1 Cadre d’analyse</h2>
+<p>Trois questions guident la lecture :</p>
+<ol>
+<li>Quelle brique est <strong>confirmée</strong> (document officiel), <strong>déclarée</strong> (entreprise / stores) ou <strong>hypothétique</strong> ?  </li>
+<li>Quelle <strong>fonction</strong> cette brique remplit-elle dans le modèle (acquisition, usage, monétisation, conformité) ?  </li>
+<li>Dispose-t-on d’un indicateur d’<strong>impact</strong> ? Dans presque tous les cas : non.</li>
+</ol>
+<p>L’expression « innovation technologique » désigne ici l’ensemble des dispositifs numériques qui rendent l’offre opérable. Elle n’implique pas, à elle seule, une rupture technique démontrée ni un avantage concurrentiel chiffré.</p>
+<h2>3.2 Djamo — capacités et rôle dans le modèle</h2>
+<h3>Canal et produit</h3>
+<p>L’application iOS/Android est le canal unique de distribution du compte de paiement, de l’interface carte et des transferts (SRC-038). Les cartes Visa virtuelles et physiques sont documentées dans les CGU et l’offre produit (SRC-002 ; SRC-039). Ces éléments constituent le cœur de la différenciation par rapport à une offre Mobile Money pure : non pas parce que la carte serait techniquement inédite, mais parce qu’elle articule <strong>compte + carte + ponts MM</strong> dans un même parcours.</p>
+<h3>Contrôle, sécurité, conformité affichée</h3>
+<p>Blocage de carte, plafonds, notifications, biométrie et 3D Secure sont <strong>déclarés</strong> (SRC-038 ; SRC-039). La certification PCI DSS est également déclarée. Ces briques soutiennent une <strong>proposition de confiance et de self-care</strong>. Elles ne démontrent pas une baisse du coût de support ni un taux de fraude inférieur à celui des pairs.</p>
+<h3>Interopérabilité Mobile Money</h3>
+<p>Les ponts tarifés vers et depuis le Mobile Money (SRC-002) sont une capacité structurante du modèle. Techniquement, Djamo <strong>s’interface</strong> avec des rails externes ; stratégiquement, le concurrent Wave peut être à la fois canal d’alimentation et rival (SRC-028). La tech ne remplace pas le Mobile Money : elle le monétise et le relie à une interface compte/carte.</p>
+<h3>API Business</h3>
+<p>La documentation publique de l’API (Bearer, HTTPS, en-tête société) <strong>confirme</strong> une capacité d’intégration B2B (SRC-041). Existence ≠ chiffre d’affaires marchand. Le poids de ce canal dans les revenus reste non public.</p>
+<h3>Ce qui n’est pas documenté</h3>
+<p>Stack cloud, architecture interne, algorithmes de fraude détaillés : <strong>non communiqués</strong>. Aucune affirmation n’est formulée à ce sujet. L’émission de monnaie électronique n’est pas internalisée : elle reste chez le partenaire bancaire/EME (chapitre 6).</p>
+<h2>3.3 Sumeria / Lydia Solutions — capacités et rôle dans le modèle</h2>
+<h3>Compte EME et IBAN</h3>
+<p>L’application Sumeria, l’IBAN français (BIC LYDI) et le rattachement à l’agrément EME (CIB 17598) sont documentés (SRC-005 ; SRC-048 ; SRC-054). L’IBAN propre est autant une conséquence du <strong>statut</strong> qu’un choix produit. Il autorise une proposition de « compte quotidien » que le statut de simple agent de paiement ne permettrait pas de la même façon.</p>
+<h3>Open banking</h3>
+<p>Mentions légales et support documentent le recours à <strong>Tink</strong> (agent PSP) pour l’agrégation et l’initiation, ainsi que la publication d’API DSP2 (SRC-011 ; SRC-051 ; SRC-058). Ces capacités soutiennent une proposition de vue consolidée et d’interopérabilité bancaire française. Elles n’indiquent ni volumes d’usage AIS/PIS, ni contribution au PNB.</p>
+<h3>Sécurité et confiance</h3>
+<p>Cantonnement, SCA, partenaires déclarés (Promon, Intrinsec), cartes virtuelles et IBAN one-way relèvent du support et des mentions (SRC-035). Sur un marché saturé, ces éléments servent surtout la <strong>proposition de confiance</strong> et la rétention potentielle — sans mesure de rétention dans les sources publiques. L’hébergement déclaré chez Google Cloud (Belgique) s’inscrit dans le cadre RGPD (SRC-011).</p>
+<h2>3.4 Comparaison</h2>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Djamo</th>
+<th>Sumeria / Lydia Solutions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Priorité observable</td>
+<td>Accès + interop MM + carte</td>
+<td>Compte EME + conformité + open banking</td>
+</tr>
+<tr>
+<td>Dépendance externe</td>
+<td>Banques/EME + rails MM</td>
+<td>Cloud + Tink (+ Bitpanda)</td>
+</tr>
+<tr>
+<td>Capacité B2B documentée</td>
+<td>API Business</td>
+<td>API DSP2</td>
+</tr>
+<tr>
+<td>Limite</td>
+<td>Stack interne NC ; beaucoup de déclaratif</td>
+<td>Beaucoup de déclaratif sécurité</td>
+</tr>
+</tbody>
+</table>
+<p>Les deux organisations mobilisent des briques numériques comparables (app, carte, contrôles). Ce qui change, c’est <strong>ce que le marché et le statut permettent de monétiser et d’internaliser</strong>. Chez Djamo, la tech sert surtout l’accès et l’interopérabilité ; chez Sumeria, l’expérience de compte et l’upsell sur base déjà digitalisée.</p>
+<h2>3.5 Lien avec l’hypothèse</h2>
+<table>
+<thead>
+<tr>
+<th>Niveau</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Capacité</td>
+<td>Documentée, à des degrés variables</td>
+</tr>
+<tr>
+<td>Valeur proposée</td>
+<td>Différenciée selon l’environnement</td>
+</tr>
+<tr>
+<td>Impact mesuré</td>
+<td><strong>Non établi</strong></td>
+</tr>
+</tbody>
+</table>
+<p>La clause « efficacité opérationnelle » de l’hypothèse ne trouve <strong>aucun</strong> indicateur public de coût unitaire, productivité ou CAC/LTV. Elle est donc écartée du verdict positif (chapitres 7 et conclusion).</p></section><section class="chapter"><h1>Chapitre 4 — Création de valeur</h1>
+<p><strong>Responsable :</strong> Mohamed Ndiaye  </p>
+<h2>4.1 Cadre</h2>
+<p>La création de valeur est analysée pour le client, l’entreprise et le marché. Faute d’enquêtes utilisateurs, de séries de rétention ou de comptes analytiques publics, l’analyse porte sur les <strong>propositions documentées</strong> et les <strong>mécanismes</strong> — non sur un impact économique mesuré.</p>
+<h2>4.2 Valeur pour le client</h2>
+<h3>Djamo — proposition d’accès</h3>
+<p>L’offre Free, l’interface carte Visa et les ponts Mobile Money documentent une proposition d’<strong>accès</strong> à des services de type compte/carte dans un environnement où le cash et le Mobile Money dominent (SRC-008 ; SRC-002). La transparence tarifaire repose sur des grilles CGU datées. La confiance est renvoyée aux banques partenaires et au KYC (cadre / déclaratif).</p>
+<p>Cette proposition est cohérente avec la narrative d’inclusion (presse / investisseurs, SRC-010). Elle ne mesure pas la part réelle de clients précédemment non bancarisés au-delà des déclarations, ni la durée d’usage.</p>
+<h3>Sumeria — proposition d’expérience de compte</h3>
+<p>IBAN français, cartes Basique / Standard / Noire, contrôles in-app, connexion de banques externes et prime commerciale conditionnée documentent une proposition d’<strong>expérience de compte quotidien</strong> (SRC-014 ; SRC-048 ; SRC-051 ; SRC-047). L’agrément EME et le cantonnement structurent la confiance réglementaire (SRC-005 ; SRC-035).</p>
+<p>Sur un marché déjà bancarisé, la valeur client n’est plus l’accès primaire : c’est la praticité, le contrôle et, éventuellement, la monétisation du solde via une prime commerciale — à ne pas confondre avec un livret réglementé.</p>
+<h2>4.3 Valeur pour l’entreprise</h2>
+<h3>Mécanismes (documentés)</h3>
+<p>Chez Djamo CI : abonnement Premium (2 000 FCFA) et commissions sur flux MM ; diversification via SFD et AA, poids non publics (chapitre 2 ; SRC-031).<br />
+Chez Sumeria : abonnements cartes (Standard 4,99 € ; Noire 10,99 €) et Sumeria+ (4,99 € ; 2 € pour 18–25 ans), couplages jusqu’à 7,99 € / 13,99 €, frais d’inactivité possibles (SRC-014).</p>
+<p>Ces mécanismes montrent <strong>comment</strong> l’entreprise peut capturer de la valeur. Ils ne montrent pas <strong>combien</strong>.</p>
+<h3>Coûts et signaux</h3>
+<p>Partenariats ME, processing, conformité et acquisition constituent des postes de coûts logiques ; leurs montants sont non communiqués. Les pertes Lydia 2024–2025 (presse) ne sont pas ventilées par marque : on ne peut pas en déduire le « coût » de la création de valeur Sumeria.</p>
+<h2>4.4 Valeur pour le marché</h2>
+<p><strong>Djamo.</strong> Contribution potentielle à la digitalisation des paiements et à l’accès carte dans l’écosystème MM. Relation Wave : complémentarité (ponts monétisés) et concurrence (carte Visa Wave) — SRC-028.<br />
+<strong>Sumeria.</strong> Pression concurrentielle sur le segment compte digital face à BoursoBank, Revolut, N26 (ordres de grandeur clients : SRC-029). Pas de preuve de déplacement durable des banques traditionnelles.</p>
+<h2>4.5 Synthèse pour l’hypothèse</h2>
+<p>La technologie <strong>soutient</strong> des propositions de valeur distinctes. Elle n’est pas démontrée comme cause d’une création de valeur économique mesurée. Cette contribution dépend du modèle, du marché et du cadre réglementaire — ce que le chapitre 7 formalise.</p></section><section class="chapter"><h1>Chapitre 5 — Analyse financière</h1>
+<p><strong>Responsable :</strong> Mohamed Ndiaye  </p>
+<h2>5.1 Règles de lecture</h2>
+<table>
+<thead>
+<tr>
+<th>Terme</th>
+<th>Usage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CA</td>
+<td>Djamo : <strong>non communiqué</strong></td>
+</tr>
+<tr>
+<td>PNB</td>
+<td>Lydia : <strong>presse</strong> (2024 et 2025)</td>
+</tr>
+<tr>
+<td>« Revenus » presse</td>
+<td>≠ PNB (SRC-034)</td>
+</tr>
+<tr>
+<td>Volumes / users / cartes</td>
+<td>Signaux, souvent déclaratifs</td>
+</tr>
+<tr>
+<td>Levées</td>
+<td>Financement ≠ résultat d’exploitation</td>
+</tr>
+<tr>
+<td>« Rentabilité » 2026</td>
+<td>Claim dirigeant — ≠ bénéfice net 2025</td>
+</tr>
+</tbody>
+</table>
+<p>Infolegale : <strong>inaccessible</strong> (timeouts répétés). BALO : avis de publication sans montants (SRC-055 ; SRC-065). Les chiffres d’agrégats reposent donc sur la presse se fondant sur des comptes publiés — limite méthodo <strong>explicite</strong>, pas un oubli.</p>
+<h2>5.2 Djamo — sans compte de résultat</h2>
+<p>Mécanismes (chapitre 2) + signaux déclaratifs : revenus « ×5 » sans base (SRC-031) ; ~25 % Premium (SRC-031) ; users / volumes (SRC-030) ; levées ~30 M$ (SRC-010). GetLatka écarté (SRC-032).  </p>
+<p>Lecture possible sous contrainte : la monétisation freemium + ponts MM est <strong>opérable</strong> ; la rentabilité et le mix de revenus sont <strong>inconnus</strong>. Toute conclusion de marge serait abusive.</p>
+<h2>5.3 Lydia Solutions — 2024 et 2025</h2>
+<table>
+<thead>
+<tr>
+<th>Indicateur</th>
+<th>2024</th>
+<th>2025</th>
+<th>Nature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PNB</td>
+<td>22,6 M€ (+28 %)</td>
+<td><strong>25 M€</strong> (+10 %)</td>
+<td>Presse SRC-019 ; SRC-064</td>
+</tr>
+<tr>
+<td>Perte nette</td>
+<td>19,3 M€</td>
+<td><strong>13 M€</strong></td>
+<td>Presse</td>
+</tr>
+<tr>
+<td>Publication</td>
+<td>BALO 10/09/2025</td>
+<td>BALO 01/07/2026</td>
+<td>Avis SRC-055 ; SRC-065</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Trajectoire.</strong> PNB en hausse, perte en baisse. En septembre 2026, Les Echos rapportent une déclaration du dirigeant : cash « structurel » depuis juillet 2026 ; revenus déclarés 3,5 M€/mois (SRC-064).  </p>
+<p>Formulations autorisées :<br />
+- 2025 reste <strong>déficitaire</strong> selon la presse ;<br />
+- la rentabilité annoncée en 2026 est un <strong>claim contemporain</strong>, distinct du résultat net 2025 ;<br />
+- l’amélioration est <strong>compatible</strong> avec une montée en charge de Sumeria, <strong>sans</strong> ventilation prouvant l’attribution causale (mix marques, CAC, coûts réglementaires).</p>
+<p>Cartes activées (2,1 M fin 2025 — SRC-029) et levées (~227–235 M€) : signaux séparés du PNB.</p>
+<h2>5.4 Comparaison sous asymétrie</h2>
+<p>Il n’existe pas de duel CA Djamo / PNB Lydia. On compare des <strong>mécanismes</strong> (chapitre 2) et des <strong>ordres de grandeur</strong> disponibles. Djamo : opacité sur marges. Lydia : opacité sur mix Lydia/Sumeria. Aucune conclusion de rentabilité relative n’est fondée.</p>
+<h2>5.5 Lien avec l’hypothèse</h2>
+<p>Les données financières publiques ne permettent pas de tester l’efficacité opérationnelle de la technologie. Elles permettent seulement d’observer que des modèles freemium distincts coexistent avec des trajectoires de PNB/pertes documentées côté Lydia, et une absence de CA côté Djamo.</p></section><section class="chapter"><h1>Chapitre 6 — Cadres réglementaires</h1>
+<p><strong>Responsable :</strong> Samuel Ouattara  </p>
+<p>Les libellés « CI/UMOA (EP) » et « France/UE (EME) » sont des <strong>repères</strong>, non des statuts présumés pour tout le catalogue. Chaque activité est rattachée à une entité, à un partenaire éventuel, et à un texte <strong>en vigueur</strong>.</p>
+<h2>6.1 UMOA / Côte d’Ivoire — Djamo</h2>
+<h3>Établissements de paiement</h3>
+<p>Djamo Côte d’Ivoire SA : <strong>EP.CI.005/2025</strong>. Djamo Sénégal SARL : <strong>EP.SN.010/2025</strong> (SRC-018). L’Instruction <strong>n°001-01-2024</strong> encadre les services de paiement (SRC-007).</p>
+<p>L’<strong>article 8</strong> interdit notamment aux EP : d’accorder du crédit ; de verser des intérêts ou avantages sur un compte de paiement ; certaines opérations cambiaires ; le recours à des distributeurs pour fournir des <strong>services de paiement</strong> ; et des placements hors liste autorisée (G-R05). L’art. 8-4 ne doit pas être confondu avec le statut de <strong>distributeur de monnaie électronique</strong> sous l’Instruction <strong>008-05-2015</strong> (SRC-042).</p>
+<p><strong>Conséquence :</strong> crédit et épargne rémunérée ne peuvent pas être portés par l’EP. Djamo Finances (SFD <strong>A-1-1/25-1</strong>, SRC-059) est la voie retenue — contrainte + choix. Djamo Invest (AA/2023-04, SRC-056) est un choix distinct, hors article 8.</p>
+<h3>Monnaie électronique et cartes</h3>
+<p>Djamo = <strong>distributeur</strong> ; émetteur = banque/EME partenaire (SRC-012 ; SRC-017). BCEAO (SRC-016) : BGFI×Djamo CI ; Ecobank SN×Djamo ; Ecobank CI×XPRESS. Documentation commerciale CI (SRC-062) : écart signalé, non résolu (chapitre 1).</p>
+<h3>Matrice contrainte → offre</h3>
+<table>
+<thead>
+<tr>
+<th>Contrainte</th>
+<th>Effet sur le modèle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Art. 8-1/2</td>
+<td>Crédit / intérêts hors EP</td>
+</tr>
+<tr>
+<td>008-05-2015</td>
+<td>Émission ME externalisable ; Djamo distributeur</td>
+</tr>
+<tr>
+<td>Multi-agréments</td>
+<td>Fragmentation juridique ; coûts de conformité multiples</td>
+</tr>
+<tr>
+<td>LCB-FT / KYC</td>
+<td>Friction onboarding ; coût de conformité (non chiffré)</td>
+</tr>
+</tbody>
+</table>
+<h2>6.2 France / UE — Lydia Solutions</h2>
+<h3>Statut EME</h3>
+<p>Lydia Solutions : EME ACPR, CIB <strong>17598</strong>, REGAFI <strong>62677</strong> (SRC-005 ; SRC-054). Capacité d’émission de ME et de services de paiement, y compris AIS/PIS listés. Mandat d’<strong>agent PSP</strong> de TINK AB pour certaines fonctions (SRC-011) : ne pas écrire que tout l’open banking est internalisé, ni qu’aucun droit AIS/PIS n’existe.</p>
+<h3>DSP2 et DSP3/PSR</h3>
+<p><strong>DSP2</strong> (2015/2366) : cadre applicable (SRC-036).<br />
+<strong>DSP3/PSR</strong> (2023/0210(COD)) : au 11/12/2026, deuxième lecture EP en attente ; vote plénier <strong>prévu</strong> le 15/12/2026 (SRC-043). Vote prévu ≠ adoption ≠ publication ≠ entrée en application. Aucune norme DSP3/PSR n’est traitée comme droit applicable.</p>
+<h3>Protection des fonds et autres cadres</h3>
+<p>Cantonnement L.526-32 (SRC-035) ; LCB-FT (SRC-037) ; RGPD / Google Cloud BE (SRC-011) ; ORIAS / Bitpanda (SRC-011). Les communications FGDR marketing ne sont pas assimilées au régime bancaire sans source primaire articulée. Projet établissement de crédit : presse ; non obtenu au 11/12/2026.</p>
+<h2>6.3 Comparaison réglementaire → modèle</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Djamo (UMOA)</th>
+<th>Lydia Solutions (France/UE)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Statut cœur</td>
+<td>EP</td>
+<td>EME</td>
+</tr>
+<tr>
+<td>Émission ME</td>
+<td>Partenaire</td>
+<td>Internalisée (EME)</td>
+</tr>
+<tr>
+<td>Crédit / épargne rémunérée</td>
+<td>SFD hors EP</td>
+<td>Hors cœur EME documenté</td>
+</tr>
+<tr>
+<td>Open banking</td>
+<td>Peu central documenté</td>
+<td>Tink + API DSP2</td>
+</tr>
+<tr>
+<td>Architecture</td>
+<td>Fragmentée (EP/SFD/AA)</td>
+<td>Une EME + partenaires tech</td>
+</tr>
+</tbody>
+</table>
+<p>La régulation <strong>contraint</strong> ou <strong>autorise</strong>. Elle n’explique pas seule les différences de modèles : marché et choix d’entreprise complètent le cadre. La technologie opère dans ce périmètre de monétisation légale — sans déterminisme.</p></section><section class="chapter"><h1>Chapitre 7 — Comparaison stratégique</h1>
+<p><strong>Responsables :</strong> Mohamed Ndiaye · Samuel Ouattara  </p>
+<h2>7.1 Objet</h2>
+<p>Expliquer pourquoi les trajectoires diffèrent en séparant : environnement de marché ; contraintes et possibilités réglementaires ; choix d’entreprise ; capacités technologiques. Sans gagnant artificiel. Sans transformer le plausible en causal.</p>
+<h2>7.2 Similitudes</h2>
+<p>Les deux organisations distribuent des services financiers via une application, monétisent une base via un accès basique puis des options, et s’appuient sur des cartes. Elles confrontent une asymétrie d’information financière (Djamo sans CA ; Lydia avec PNB presse) et des KPIs d’usage souvent déclaratifs.</p>
+<h2>7.3 Différences — grille d’interprétation</h2>
+<table>
+<thead>
+<tr>
+<th>Facteur</th>
+<th>Djamo</th>
+<th>Sumeria / Lydia Solutions</th>
+<th>Lecture</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Marché</td>
+<td>Inclusion + MM dominant</td>
+<td>Digital saturé</td>
+<td>Environnement</td>
+</tr>
+<tr>
+<td>Statut cœur</td>
+<td>EP (+ SFD + AA)</td>
+<td>EME</td>
+<td>Réglementation</td>
+</tr>
+<tr>
+<td>Émission ME</td>
+<td>Partenaire</td>
+<td>Directe</td>
+<td>Réglementation</td>
+</tr>
+<tr>
+<td>Crédit / épargne rémunérée</td>
+<td>Hors EP → SFD</td>
+<td>Hors cœur EME</td>
+<td>Contrainte + choix</td>
+</tr>
+<tr>
+<td>Interop</td>
+<td>Ponts MM tarifés</td>
+<td>Tink + IBAN</td>
+<td>Environnement + choix</td>
+</tr>
+<tr>
+<td>Monétisation</td>
+<td>Abo FCFA + % MM</td>
+<td>Abo € + packs + prime commerciale</td>
+<td>Choix / marché</td>
+</tr>
+<tr>
+<td>Finance publique</td>
+<td>Signaux déclaratifs</td>
+<td>PNB/perte 2024–2025 presse</td>
+<td>Disponibilité data</td>
+</tr>
+</tbody>
+</table>
+<p>L’article 8 <strong>interdit</strong> crédit/intérêts à l’EP ; il n’impose pas à lui seul toute l’architecture (SFD + AA + partenariats). Le statut EME <strong>autorise</strong> l’émission ME et un IBAN propre ; Sumeria+, Bitpanda ou Tink restent des <strong>décisions</strong>.</p>
+<h2>7.4 Chaîne analytique (non déterministe)</h2>
+<pre><code>Marché + régulation  →  bornes
+        ↓
+Choix stratégiques + capacités techno
+        ↓
+Mécanismes de revenus &amp; partenaires
+        ↓
+Proposition de valeur (documentée)  ≠  impact mesuré
+</code></pre>
+<p>Chez Djamo, la chaîne aboutit surtout à une proposition d’<strong>accès et d’interopérabilité</strong>. Chez Sumeria, à une proposition d’<strong>expérience de compte et d’upsell</strong> sur marché saturé. La technologie est nécessaire des deux côtés ; elle n’est pas suffisante ; son efficacité opérationnelle n’est pas mesurée.</p>
+<h2>7.5 Concurrence — implication stratégique</h2>
+<p>Djamo dépend partiellement de l’écosystème qu’il monétise (ponts MM) : le rival Wave alimente aussi ses flux (SRC-028).<br />
+Sumeria concurrence des acteurs à licence bancaire ou à masse (BoursoBank, Revolut — SRC-029) avec un statut EME : la différenciation porte sur l’UX, le freemium et l’héritage Lydia, non sur une garantie FGDR bancaire démontrée ici.</p>
+<h2>7.6 Test de l’hypothèse</h2>
+<table>
+<thead>
+<tr>
+<th>Clause</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tech → expérience client</td>
+<td>Soutenue au niveau de l’<strong>offre</strong> (pas d’enquête usagers)</td>
+</tr>
+<tr>
+<td>Tech → efficacité opérationnelle</td>
+<td><strong>Non démontrée</strong></td>
+</tr>
+<tr>
+<td>Tech → développement commercial</td>
+<td>Partiellement soutenue (mécanismes ; poids NC)</td>
+</tr>
+<tr>
+<td>Impact dépend du modèle</td>
+<td>Soutenue</td>
+</tr>
+<tr>
+<td>Impact dépend de la régulation</td>
+<td>Soutenue, <strong>non exclusive</strong></td>
+</tr>
+<tr>
+<td>Tech seule = valeur</td>
+<td>Non soutenue</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Statut :</strong> hypothèse <strong>partiellement confirmée</strong>, clause par clause. La clause « mais modèle × régulation » est la plus robuste.</p>
+<h2>7.7 Ce que la comparaison interdit</h2>
+<p>Classer un gagnant ; dueller CA Djamo et PNB Lydia ; inférer échec ou succès du modèle depuis les seules pertes ; présenter des features comme innovations à effet économique démontré ; faire de la régulation l’explication unique.</p></section><section class="chapter"><h1>Conclusion</h1>
+<h2>Réponses aux sept questions</h2>
+<p><strong>1. Besoins clients.</strong> Djamo adresse surtout l’accès (compte de paiement, interface carte, ponts Mobile Money) ; épargne/crédit via Djamo Finances ; investissement via Djamo Invest. Sumeria (marque de Lydia Solutions, EME) adresse un compte quotidien mobile (IBAN, cartes, P2P Lydia), avec upsell et options. Les besoins de marché diffèrent ; l’usage effectif « compte principal » n’est pas mesuré.</p>
+<p><strong>2. Revenus.</strong> Freemium au sens large, mécanismes distincts : abonnement et commissions MM (Djamo CI) ; abonnements et options, plus prime commerciale conditionnée (Sumeria). Poids relatifs non publics. CA Djamo non communiqué.</p>
+<p><strong>3. Technologie, développement et efficacité.</strong> Capacités documentées rendent opérables distribution et contrôles. Développement commercial : contribution <strong>plausible</strong> via mécanismes, sans quote-part. Efficacité opérationnelle : <strong>non démontrée</strong>.</p>
+<p><strong>4. Expérience utilisateur.</strong> Proposition de contrôle in-app, bornée par le statut (distributeur ME vs émetteur EME) et par le marché. Pas de mesure d’adoption au-delà de KPIs déclaratifs.</p>
+<p><strong>5. Réglementation.</strong> Structurante mais non exclusive. Art. 8 → nécessité d’une offre hors EP pour crédit/intérêts ; SFD = choix. Djamo distributeur ME. EME + DSP2 structurent Sumeria. Marché et décisions complètent le cadre.</p>
+<p><strong>6. Similitudes / différences.</strong> Forme voisine (app, freemium, cartes) ; fond divergent (marchés, architectures, mécanismes).</p>
+<p><strong>7. Limites et perspectives.</strong> Limites : asymétrie CA Djamo ; PNB/pertes Lydia 2024–2025 via <strong>presse</strong> (Infolegale KO) ; écart BCEAO / doc commerciale cartes CI <strong>documenté comme limite</strong> ; DSP3/PSR non applicable au 11/12/2026. Perspectives non prévisionnelles : consolidation Djamo ; poursuite de monétisation Sumeria ; claim de cash-flow 2026 à recouper ; éventuel EC non obtenu.</p>
+<h2>Statut de l’hypothèse</h2>
+<table>
+<thead>
+<tr>
+<th>Clause</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expérience client</td>
+<td>Soutenue au niveau offre</td>
+</tr>
+<tr>
+<td>Efficacité opérationnelle</td>
+<td>Non démontrée</td>
+</tr>
+<tr>
+<td>Développement commercial</td>
+<td>Partiellement soutenue</td>
+</tr>
+<tr>
+<td>Dépendance au modèle</td>
+<td>Soutenue</td>
+</tr>
+<tr>
+<td>Dépendance à la régulation</td>
+<td>Soutenue, non exclusive</td>
+</tr>
+<tr>
+<td>Techno-déterminisme</td>
+<td>Rejeté</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verdict :</strong> hypothèse <strong>partiellement confirmée</strong>. Le rapport parle de <strong>contributions plausibles ou documentées au niveau de l’offre</strong>, non d’effets économiques démontrés.</p>
+<h2>Ouverture</h2>
+<p>Recouper les montants 2025 sur fascicule primaire dès qu’Infolegale / greffe / Itinérant seront accessibles ; re-vérifier DSP3/PSR après le vote prévu du 15 décembre 2026 (vote ≠ adoption ≠ application).</p></section><section class="chapter"><h1>Annexe A — Registre des sources</h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Entreprise</th>
+<th>Theme</th>
+<th>Information extraite</th>
+<th>Source</th>
+<th>URL</th>
+<th>Date doc.</th>
+<th>Consultation</th>
+<th>Fiabilite</th>
+<th>Statut</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRC-001</td>
+<td>Djamo</td>
+<td>Structure juridique</td>
+<td>En CI : Djamo Côte d'Ivoire (app, compte, carte, transferts, paiements) ; Djamo Finances (SFD : crédit, épargne, compte courant) ; Djamo Invest mentionné histor</td>
+<td>Page hub conditions générales Djamo CI</td>
+<td>https://www.djamo.com/fr-ci/conditions-generales-et-tarifair</td>
+<td>Août 2025 / Avril 20</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>Vérifié</td>
+<td>Ne pas fusionner les activités entre entités</td>
+</tr>
+<tr>
+<td>SRC-002</td>
+<td>Djamo</td>
+<td>Tarification</td>
+<td>Grille Free/Premium : abonnement Premium 2000 FCFA/mois ; rechargement Mobile Money 1% ; transfert vers MM 1,5% (Wave 2,5% min 150F) ; hors UEMOA 200 FCFA + fra</td>
+<td>Conditions générales et tarifaires Djamo Côte d'Ivoire</td>
+<td>https://www.djamo.com/fr-ci/conditions-generales-et-tarifair</td>
+<td>CGU applicables au 1</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>Vérifié</td>
+<td>Archiver PDF/capture ; croiser avec page tarifs marketing SRC-008</td>
+</tr>
+<tr>
+<td>SRC-003</td>
+<td>Djamo</td>
+<td>Financement / utilisateurs</td>
+<td>Série B 17 M$ (2025) ; plus d'un million d'utilisateurs ; 250+ collaborateurs — déclarations page À propos</td>
+<td>Page À propos Djamo</td>
+<td>https://www.djamo.com/fr-ci/a-propos</td>
+<td>2025 (timeline site)</td>
+<td>2026-12-11</td>
+<td>Déclaration entreprise</td>
+<td>Vérifié (déclaratif)</td>
+<td>Présenter comme déclaratif ; recouper presse investisseurs</td>
+</tr>
+<tr>
+<td>SRC-004</td>
+<td>Djamo</td>
+<td>Autorisation</td>
+<td>Djamo Côte d'Ivoire : agrément établissement de paiement N°EP.CI.005/2025 ; Djamo Finances SA : agrément SFD N°A-1-1/25-1 (crédit/épargne)</td>
+<td>CGU Djamo Finances (renvoi EP) + hub CGU</td>
+<td>https://www.djamo.com/fr-ci/conditions-generales-et-tarifair</td>
+<td>Mention dans CGU</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>À recouper</td>
+<td>Recouper avec liste officielle BCEAO des EP</td>
+</tr>
+<tr>
+<td>SRC-005</td>
+<td>Sumeria</td>
+<td>Structure juridique / autorisati</td>
+<td>Sumeria publiée par Lydia Solutions SAS (capital 1 794 792 € ; RCS Paris 534 479 589) ; EME agréé ACPR habilité services de paiement ; CIB 17598 ; REGAFI 62677</td>
+<td>Mentions légales Sumeria</td>
+<td>https://sumeria.eu/fondamentaux/mentions-legales/</td>
+<td>Consulté 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>Vérifié</td>
+<td>Distinguer marque Sumeria / société Lydia Solutions</td>
+</tr>
+<tr>
+<td>SRC-006</td>
+<td>Sumeria</td>
+<td>Services / responsabilités</td>
+<td>Convention de compte de paiement particuliers (entrée en vigueur 12/03/2026) ; Lydia Solutions = EME autorisé à fournir services de paiement sous ACPR</td>
+<td>Convention de compte de paiement particuliers</td>
+<td>https://sumeria.eu/fondamentaux/conditions-generales/convent</td>
+<td>En vigueur 12/03/202</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>Vérifié</td>
+<td>Lire aussi conventions monnaie électronique / entrée en relations</td>
+</tr>
+<tr>
+<td>SRC-007</td>
+<td>Réglementation</td>
+<td>UMOA / BCEAO</td>
+<td>Instruction n°001-01-2024 relative aux services de paiement dans l'UMOA (23/01/2024) : conditions de fourniture des services de paiement ; champ EP, EME, banque</td>
+<td>BCEAO — Instruction 001-01-2024 (PDF)</td>
+<td>https://www.bceao.int/sites/default/files/2024-02/Instructio</td>
+<td>2024-01-23</td>
+<td>2026-12-11</td>
+<td>Réglementaire</td>
+<td>Vérifié</td>
+<td>PDF archivé localement dans 01_DJAMO/Reglementation/</td>
+</tr>
+<tr>
+<td>SRC-008</td>
+<td>Djamo</td>
+<td>Tarification</td>
+<td>Page marketing tarifs : Free 0 F/mois ; Premium 2000 F/mois ; positionnement transparence tarifaire</td>
+<td>Page Tarifs Djamo CI</td>
+<td>https://www.djamo.com/fr-ci/tarifs</td>
+<td>Consulté 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Déclaration entreprise</td>
+<td>À recouper</td>
+<td>Croiser avec grille juridique SRC-002 (priorité au document contractuel)</td>
+</tr>
+<tr>
+<td>SRC-009</td>
+<td>Djamo</td>
+<td>Présentation / historique</td>
+<td>Fondée à Abidjan par Hassan Bourgi et Régis Bamba (2020) ; lancement 2021-2022 ; Série A 14 M$ (2023) ; Sénégal + Business (2024) ; Série B 17 M$ (2025)</td>
+<td>Page À propos Djamo (FR/EN)</td>
+<td>https://www.djamo.com/fr-ci/a-propos</td>
+<td>Timeline site</td>
+<td>2026-12-11</td>
+<td>Déclaration entreprise</td>
+<td>Vérifié (déclaratif)</td>
+<td>EN : https://www.djamo.com/en-ci/about</td>
+</tr>
+<tr>
+<td>SRC-010</td>
+<td>Djamo</td>
+<td>Financement (presse investisseur</td>
+<td>Round equity 17 M$ mené par Janngo Capital ; participants SANAD/Finance in Motion, Partech, Oikocredit, Enza, YC ; 1M+ clients CI+SN ; 10k SMEs ; ~60% précédemm</td>
+<td>Communiqué Partech Partners</td>
+<td>https://partechpartners.com/news/djamo-hits-1m-active-custom</td>
+<td>2025-04-02/03</td>
+<td>2026-12-11</td>
+<td>Presse / investisseur</td>
+<td>À recouper</td>
+<td>Non audité ; utile pour investisseurs et narrative</td>
+</tr>
+<tr>
+<td>SRC-011</td>
+<td>Sumeria</td>
+<td>Partenaires / technos</td>
+<td>Hébergement Google Cloud France / datacenters Belgique ; agent PSP de TINK AB (initiation paiement / info comptes) ; ORIAS 18 007 465 ; ALPSI Bitpanda Financial</td>
+<td>Mentions légales Sumeria</td>
+<td>https://sumeria.eu/fondamentaux/mentions-legales/</td>
+<td>Consulté 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>Vérifié</td>
+<td>Utile axes techno + modèle (partenariats)</td>
+</tr>
+<tr>
+<td>SRC-012</td>
+<td>Djamo</td>
+<td>Autorisation / modèle carte</td>
+<td>Cartes prépayées co-brandées : émission via partenariat avec une Banque/EME agréée UMOA ; Djamo CI distributeur/partenaire technique — distinguer EP Djamo et EM</td>
+<td>Contrat porteur / CGU Djamo CI</td>
+<td>https://www.djamo.com/fr-ci/conditions-generales-et-tarifair</td>
+<td>CGU 14/02/2025</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>Vérifié</td>
+<td>Point critique pour le jury : qui émet réellement la monnaie électronique / la c</td>
+</tr>
+<tr>
+<td>SRC-013</td>
+<td>Réglementation</td>
+<td>Liste EP UMOA</td>
+<td>Djamo Côte d’Ivoire listé EP.CI.005/2025 (date registre indiquée 4 sept. 2025) — via agrégateur ; vérifier PDF liste BCEAO officielle</td>
+<td>tech.africa (registre secondaire) + lien BCEAO cité</td>
+<td>https://tech.africa/fintech/payments/</td>
+<td>Registre au 31/08/20</td>
+<td>2026-12-11</td>
+<td>Secondaire</td>
+<td>À recouper</td>
+<td>Télécharger la liste officielle BCEAO pour passer en Vérifié</td>
+</tr>
+<tr>
+<td>SRC-014</td>
+<td>Sumeria</td>
+<td>Tarification</td>
+<td>Offres abonnement : Sumeria gratuit (&gt;25 ans) / Sumeria+ 4,99 €/mois (2 €/mois 18-25) ; couplages Carte Standard 7,99 €/mois ; Carte Noire 13,99 €/mois ; annuel</td>
+<td>Annexe Tarifs et Limites Sumeria (PDF 24/04/2026)</td>
+<td>https://sumeria.eu/documents/tcs/fr/12032026/2-sumeria/2-3-s</td>
+<td>2026-04-24</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>Vérifié</td>
+<td>PDF archivé localement ; une version ultérieure (entrée en vigueur 01/02/2027) e</td>
+</tr>
+<tr>
+<td>SRC-015</td>
+<td>Sumeria</td>
+<td>Tarification</td>
+<td>Version page web (entrée en vigueur 01/02/2027) : grilles Basique / Basique+ / Standard / Standard+ / Noire+ (4,99 à 12,99 €/mois selon offre)</td>
+<td>Page Tarifs &amp; Limites Sumeria</td>
+<td>https://sumeria.eu/fondamentaux/tarifs-limites/</td>
+<td>Entrée en vigueur 01</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>À recouper</td>
+<td>Comparer avec SRC-014 ; ne pas mélanger les versions dans un même tableau sans l</td>
+</tr>
+<tr>
+<td>SRC-016</td>
+<td>Djamo</td>
+<td>Partenaires bancaires</td>
+<td>Partenariat BCEAO listé : BGFI Bank et DJAMO CI — cartes prépayées BGFI CI-DJAMO ; Sénégal : Ecobank Sénégal et DJAMO — cartes co-brandées</td>
+<td>Page BCEAO Établissements de Monnaie Électronique (partenari</td>
+<td>https://www.bceao.int/fr/content/etablissements-de-monnaie-e</td>
+<td>Au 28/02/2026</td>
+<td>2026-12-11</td>
+<td>Réglementaire</td>
+<td>Vérifié</td>
+<td>Point clé modèle partenarial</td>
+</tr>
+<tr>
+<td>SRC-017</td>
+<td>Djamo</td>
+<td>Partenaires bancaires</td>
+<td>CGU CI : distribution de monnaie électronique sous responsabilité de l'émetteur ; mention explicite « sous la responsabilité de l'émetteur ou ECOBANK »</td>
+<td>CGU Djamo Côte d'Ivoire</td>
+<td>https://www.djamo.com/fr-ci/conditions-generales-et-tarifair</td>
+<td>CGU 14/02/2025</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>Vérifié</td>
+<td>Complète SRC-012/016 ; Play Store cite aussi Ecobank et BGFIBank</td>
+</tr>
+<tr>
+<td>SRC-018</td>
+<td>Djamo</td>
+<td>Autorisation</td>
+<td>Liste officielle BCEAO : DJAMO Côte d'Ivoire SA = EP.CI.005/2025 ; DJAMO Sénégal SARL = EP.SN.010/2025 (liste 15/09/2025) ; date agrément CI 04/09/2025 (liste 3</td>
+<td>Listes BCEAO des EP agréés UMOA (PDF)</td>
+<td>https://www.bceao.int/sites/default/files/2025-09/LISTE_DES_</td>
+<td>2025-09-15 / 2026-08</td>
+<td>2026-12-11</td>
+<td>Réglementaire</td>
+<td>Vérifié</td>
+<td>PDF locaux archivés ; SRC-004 et SRC-013 peuvent passer Vérifié</td>
+</tr>
+<tr>
+<td>SRC-019</td>
+<td>Sumeria</td>
+<td>Finance</td>
+<td>PNB 22,6 M€ en 2024 (+28% vs 2023) ; perte nette 19,3 M€ en 2024 (stable) — chiffres repris de comptes publiés / annonces légales via presse</td>
+<td>mind Fintech (reprenant Les Echos / annonces légales)</td>
+<td>https://www.mind.eu.com/fintech/article/lydia-a-enregistre-u</td>
+<td>2025-09-22 (maj 2026</td>
+<td>2026-12-11</td>
+<td>Presse</td>
+<td>À recouper</td>
+<td>Indicateur = PNB pas forcément CA comptable ; récupérer comptes BALO/Pappers si</td>
+</tr>
+<tr>
+<td>SRC-020</td>
+<td>Sumeria</td>
+<td>Présentation / utilisateurs</td>
+<td>Mai 2024 : Lydia Comptes devient Sumeria ; ~2 M utilisateurs Lydia Comptes au rebranding (presse) ; ambition 5 M clients d'ici 2027 (déclaré)</td>
+<td>Journal du Net</td>
+<td>https://www.journaldunet.com/fintech/1530369-lydia-comptes-d</td>
+<td>2024-05-15</td>
+<td>2026-12-11</td>
+<td>Presse</td>
+<td>À recouper</td>
+<td>Distinguer utilisateurs Lydia P2P vs Sumeria bancaire</td>
+</tr>
+<tr>
+<td>SRC-021</td>
+<td>Sumeria</td>
+<td>Utilisateurs</td>
+<td>Interview CEO début 2025 : ~1,9 M utilisent les services bancaires Sumeria ; Lydia P2P ~1,5 M utilisateurs réguliers ; 8 M ont fait un Lydia en 2023</td>
+<td>Finyear — entretien Cyril Chiche</td>
+<td>https://finyear.com/entretien-cyril-chiche-lydia-solutions-n</td>
+<td>2025-01-08</td>
+<td>2026-12-11</td>
+<td>Presse / interview</td>
+<td>À recouper</td>
+<td>Déclaratif dirigeant</td>
+</tr>
+<tr>
+<td>SRC-022</td>
+<td>Sumeria</td>
+<td>Financement</td>
+<td>Cumul levé ~235 M€ ; licorne (~1 Md€ valo) ; dirigeant 2025 : pas de besoin immédiat de re-lever, trajectoire rentabilité</td>
+<td>Maddyness — interview Cyril Chiche</td>
+<td>https://www.maddyness.com/2025/04/02/cyril-chiche-lydia-on-e</td>
+<td>2025-04-02</td>
+<td>2026-12-11</td>
+<td>Presse / interview</td>
+<td>À recouper</td>
+<td>Total déclaré — croiser avec tours individuels</td>
+</tr>
+<tr>
+<td>SRC-023</td>
+<td>Sumeria</td>
+<td>Financement</td>
+<td>7 tours listés (2013-2021) total &gt;227 M€ : 0,6 ; 3,6 ; 7 ; 13 ; 40 ; 72 ; 91 M€</td>
+<td>Annuaire-startups.pro Lydia</td>
+<td>https://www.annuaire-startups.pro/lydia/</td>
+<td>Consulté 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Secondaire</td>
+<td>À recouper</td>
+<td>Base agrégative — vérifier tours majeurs via CP</td>
+</tr>
+<tr>
+<td>SRC-024</td>
+<td>Sumeria</td>
+<td>Financement</td>
+<td>Levée 13 M€ (2018) avec entrée CNP Assurances / Open CNP</td>
+<td>Communiqué CNP Assurances</td>
+<td>https://www.cnp.fr/le-groupe-cnp-assurances/newsroom/communi</td>
+<td>2018-02-15</td>
+<td>2026-12-11</td>
+<td>Officielle (CP)</td>
+<td>Vérifié</td>
+<td>Tour confirmé par investisseur</td>
+</tr>
+<tr>
+<td>SRC-025</td>
+<td>Sumeria</td>
+<td>Financement</td>
+<td>Levée 40 M€ menée par Tencent (15/01/2020)</td>
+<td>Communiqué Lydia / CNP (PDF)</td>
+<td>https://www.cnp.fr/cnp/content/download/8477/file/Lydia%20CP</td>
+<td>2020-01-15</td>
+<td>2026-12-11</td>
+<td>Officielle (CP)</td>
+<td>Vérifié</td>
+<td></td>
+</tr>
+<tr>
+<td>SRC-026</td>
+<td>Sumeria</td>
+<td>Financement</td>
+<td>Levée 72 M€ menée par Accel (déc. 2020)</td>
+<td>Journal du Net</td>
+<td>https://www.journaldunet.com/fintech/1496403-lydia-leve-72-m</td>
+<td>2020-12-17</td>
+<td>2026-12-11</td>
+<td>Presse</td>
+<td>À recouper</td>
+<td></td>
+</tr>
+<tr>
+<td>SRC-027</td>
+<td>Djamo</td>
+<td>Concurrence / marché</td>
+<td>Wave CI : ~60% parts de marché MM revendiquées ; 21 M comptes (déclaration dirigeant / presse 2026)</td>
+<td>Presse économique CI (Abidjan Economie / Akèda)</td>
+<td>https://www.abidjaneconomie.net/2026/05/01/mobile-money-wave</td>
+<td>2026-05-01</td>
+<td>2026-12-11</td>
+<td>Presse / déclaration</td>
+<td>À recouper</td>
+<td>Chiffres concurrent — pas Djamo</td>
+</tr>
+<tr>
+<td>SRC-028</td>
+<td>Djamo</td>
+<td>Concurrence</td>
+<td>Wave lance/étend carte Visa : concurrence avec Djamo ; interopérabilité maintenue ; citation Djamo sur complémentarité Wave</td>
+<td>Digital Mag CI</td>
+<td>https://digitalmag.ci/fintech-en-cote-divoire-wave-et-djamo-</td>
+<td>2025-03-26</td>
+<td>2026-12-11</td>
+<td>Presse</td>
+<td>À recouper</td>
+<td>Point stratégique partenaire-concurrent</td>
+</tr>
+<tr>
+<td>SRC-029</td>
+<td>Sumeria</td>
+<td>Clients / concurrence</td>
+<td>Sumeria : 2,1 M cartes activées fin 2025 (vs 1,7 M N-1) ; PNB 22,6 M€ / perte 19,3 M€ 2024 rappelés ; BoursoBank 8,8 M / Revolut 7 M clients FR</td>
+<td>mind Fintech n°397 PDF</td>
+<td>https://www.mind.eu.com/wp-content/uploads/sites/2/2026/03/m</td>
+<td>fin 2025 / pub. 2026</td>
+<td>2026-12-11</td>
+<td>Presse spécialisée</td>
+<td>À recouper</td>
+<td>Utile Tableau B clients + concurrence FR</td>
+</tr>
+<tr>
+<td>SRC-030</td>
+<td>Djamo</td>
+<td>Présentation / KPIs</td>
+<td>Site À propos : +1,5 M utilisateurs ; +30 M$ levés ; +250 salariés ; +4,5 Md$ transactions ; note app 4,7/5 ; +10 000 entreprises</td>
+<td>Page À propos Djamo</td>
+<td>https://www.djamo.com/fr-ci/a-propos</td>
+<td>Consulté 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Déclaration entreprise</td>
+<td>Vérifié (déclaratif)</td>
+<td>Met à jour / complète SRC-003</td>
+</tr>
+<tr>
+<td>SRC-031</td>
+<td>Djamo</td>
+<td>Revenus / activité</td>
+<td>TechCrunch : revenus ×5 depuis 2022 (sans montant) ; &gt;4,5 Md$ transactions depuis lancement ; ~25% users en premium ; revenus merchant fees + premium ; explorat</td>
+<td>TechCrunch — levée 17 M$</td>
+<td>https://techcrunch.com/2025/04/03/djamo-raises-17m-and-has-1</td>
+<td>2025-04-03</td>
+<td>2026-12-11</td>
+<td>Presse</td>
+<td>À recouper</td>
+<td>Pas de CA absolu — utile mécanismes</td>
+</tr>
+<tr>
+<td>SRC-032</td>
+<td>Djamo</td>
+<td>Finance (non retenue)</td>
+<td>Estimation GetLatka ~30,8 M$ revenus 2024 — non officielle</td>
+<td>GetLatka</td>
+<td>https://getlatka.com/companies/djamo.com</td>
+<td>Est. déc. 2024</td>
+<td>2026-12-11</td>
+<td>Secondaire / estimation</td>
+<td>Incertain — non retenue</td>
+<td>Conserver uniquement pour montrer ce qu'on écarte</td>
+</tr>
+<tr>
+<td>SRC-033</td>
+<td>Sumeria</td>
+<td>Finance (piste primaire)</td>
+<td>Comptes 31/12/2024 approuvés 28/04/2025 ; publiés L'Itinérant 04/09/2025 ; BALO 10/09/2025 affaire 2504250</td>
+<td>Pappers / BALO (annonce)</td>
+<td>https://www.pappers.fr/entreprise/lydia-solutions-534479589</td>
+<td>2025-09-10</td>
+<td>2026-12-11</td>
+<td>Officielle (annonce)</td>
+<td>Vérifié (existence) — ch</td>
+<td>PDF comptes non encore archivé</td>
+</tr>
+<tr>
+<td>SRC-034</td>
+<td>Sumeria</td>
+<td>Finance</td>
+<td>Les Echos : « 20 millions de revenus » 2024 ; activité Lydia P2P devenue rentable ; Sumeria encore en investissements lourds</td>
+<td>Les Echos</td>
+<td>https://www.lesechos.fr/start-up/ecosysteme/french-tech-lydi</td>
+<td>2025-09-22</td>
+<td>2026-12-11</td>
+<td>Presse</td>
+<td>À recouper</td>
+<td>Ne pas assimiler automatiquement à PNB 22</td>
+</tr>
+<tr>
+<td>SRC-035</td>
+<td>Sumeria</td>
+<td>Sécurité / réglementation</td>
+<td>Support sécurité : EME ACPR ; cantonnement L.526-32 ; CNIL ; PCI DSS ; DORA ; Promon (RASP) ; Intrinsec ; appareil de confiance ; cartes virtuelles ; IBAN one-w</td>
+<td>Manuel support Sumeria — sécurité</td>
+<td>https://support.sumeria.eu/l/fr/article/05to5ecdew-cest-du-s</td>
+<td>Consulté 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Déclaration entreprise</td>
+<td>Vérifié (déclaratif)</td>
+<td>Distinguer déclarations vs preuves techniques indépendantes</td>
+</tr>
+<tr>
+<td>SRC-036</td>
+<td>Réglementation</td>
+<td>UE DSP2</td>
+<td>Directive (UE) 2015/2366 — JO L 337 23/12/2015 p.35-127 ; ELI FR</td>
+<td>EUR-Lex / JOUE</td>
+<td>https://eur-lex.europa.eu/eli/dir/2015/2366/oj?locale=fr</td>
+<td>2015-12-23</td>
+<td>2026-12-11</td>
+<td>Réglementaire</td>
+<td>Vérifié</td>
+<td>Cadre en vigueur ; DSP3/PSR = SRC-043</td>
+</tr>
+<tr>
+<td>SRC-037</td>
+<td>Réglementation</td>
+<td>LCB-FT France</td>
+<td>EME et EP assujettis LCB-FT (art. L.561-2 CMF) ; pages pédagogiques ACPR</td>
+<td>ACPR + Légifrance L.561-2</td>
+<td>https://acpr.banque-france.fr/fr/professionnels/lacpr-vous-a</td>
+<td>Consulté 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Réglementaire</td>
+<td>Vérifié</td>
+<td></td>
+</tr>
+<tr>
+<td>SRC-038</td>
+<td>Djamo</td>
+<td>Technologie / sécurité</td>
+<td>App Store : PCI DSS ; 3D Secure Visa ; multi-niveaux sécurité ; fonds chez banques partenaires BCEAO ; fonctionnalités recharge/paye/transfert</td>
+<td>Fiche App Store Djamo</td>
+<td>https://apps.apple.com/fr/app/djamo/id1504072402</td>
+<td>Consulté 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Déclaration entreprise</td>
+<td>Vérifié (déclaratif)</td>
+<td></td>
+</tr>
+<tr>
+<td>SRC-039</td>
+<td>Djamo</td>
+<td>Technologie produit</td>
+<td>Carte Visa : notifs temps réel ; blocage/plafonds in-app ; biométrie ; 3D Secure ; virtuelle + physique</td>
+<td>Page Carte Visa Djamo</td>
+<td>https://www.djamo.com/fr-ci/carte-visa</td>
+<td>Consulté 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Déclaration entreprise</td>
+<td>Vérifié (déclaratif)</td>
+<td></td>
+</tr>
+<tr>
+<td>SRC-040</td>
+<td>Djamo</td>
+<td>KYC / onboarding</td>
+<td>Parcours ouverture compte et docs d'identité (CNI, passeport, etc.)</td>
+<td>Article blog Djamo carte Visa</td>
+<td>https://www.djamo.com/fr-ci/apprendre/pourquoi-commander-une</td>
+<td>2021-01-19</td>
+<td>2026-12-11</td>
+<td>Déclaration entreprise</td>
+<td>À recouper</td>
+<td>Peut être partiellement obsolète — croiser app actuelle</td>
+</tr>
+<tr>
+<td>SRC-041</td>
+<td>Djamo</td>
+<td>Technologie API</td>
+<td>API Business : Bearer token (préfixe at_) ; HTTPS obligatoire ; header X-company-Id</td>
+<td>Documentation Djamo Business API</td>
+<td>https://docs.djamo.com/fr/authentication</td>
+<td>Consulté 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>Vérifié</td>
+<td>Preuve d'offre tech B2B documentée</td>
+</tr>
+<tr>
+<td>SRC-042</td>
+<td>Réglementation</td>
+<td>UMOA monnaie électronique</td>
+<td>Instruction BCEAO n°008-05-2015 : émission/gestion ME ; partenariats techniques ; distributeurs sous responsabilité de l'émetteur</td>
+<td>BCEAO PDF</td>
+<td>https://www.bceao.int/sites/default/files/2017-11/instructio</td>
+<td>2015-05-21</td>
+<td>2026-12-11</td>
+<td>Réglementaire</td>
+<td>Vérifié</td>
+<td>PDF archivé localement ; clé pour schéma cartes Djamo</td>
+</tr>
+<tr>
+<td>SRC-043</td>
+<td>Réglementation</td>
+<td>UE DSP3/PSR</td>
+<td>PSR 2023/0210(COD) : position Conseil 29/10/2026 ; awaiting EP 2nd reading ; vote plénier prévu 15/12/2026 — pas encore formellement adopté/applicable au 11/12/</td>
+<td>Observatoire EP + Legislative Train</td>
+<td>https://oeil.europarl.europa.eu/oeil/en/procedure-file?refer</td>
+<td>Consulté 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Réglementaire / institut</td>
+<td>Vérifié (statut procédur</td>
+<td>Re-vérifier après vote 15/12/2026</td>
+</tr>
+<tr>
+<td>SRC-044</td>
+<td>Sumeria</td>
+<td>Utilisateurs (historique)</td>
+<td>Bpifrance (04/02/2022) : Lydia � counting 5.87 million users � ; 99% apps used in France � chiffre USERS 2022, pas � actifs France 2026 �</td>
+<td>Bpifrance.com</td>
+<td>https://www.bpifrance.com/2022/02/04/lydia-the-fast-growing-</td>
+<td>2022-02-04</td>
+<td>2026-12-11</td>
+<td>Presse / investisseur pu</td>
+<td>V�rifi� (historique)</td>
+<td>Ne pas recycler comme KPI actuel ; explique l'origine du 5</td>
+</tr>
+<tr>
+<td>SRC-045</td>
+<td>Sumeria</td>
+<td>Utilisateurs (d�claratif site)</td>
+<td>Page � propos : � 5 millions d'utilisateurs � ; 250 collaborateurs ; 4 sites FR ; scission Lydia/Sumeria 2024 ; partenaire Tink pour agr�gation</td>
+<td>Page � propos Sumeria</td>
+<td>https://sumeria.eu/a-propos/</td>
+<td>Consult� 2026-12-11</td>
+<td>2026-12-11</td>
+<td>D�claration entreprise</td>
+<td>V�rifi� (d�claratif)</td>
+<td>Sans d�finition � utilisateurs � ni date de mesure</td>
+</tr>
+<tr>
+<td>SRC-046</td>
+<td>Sumeria</td>
+<td>R�mun�ration compte</td>
+<td>Offre page Offres (tarifs depuis 24/04/2026) : compte r�mun�r� 1% ; 2% les 3 premiers mois � pas 3%/4%</td>
+<td>Page Offres Sumeria</td>
+<td>https://sumeria.eu/offres/</td>
+<td>Tarifs depuis 24/04/</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>V�rifi�</td>
+<td>Corrige Meridien � livret 3%/boost 4% �</td>
+</tr>
+<tr>
+<td>SRC-047</td>
+<td>Sumeria</td>
+<td>R�mun�ration compte</td>
+<td>Support : taux annuel brut 1% ; boost 2% 3 premiers mois calendaires apr�s 1�re utilisation carte ; conditions =10 paiements carte/mois ; plafonds solde</td>
+<td>Manuel support � compte courant r�mun�r�</td>
+<td>https://support.sumeria.eu/l/fr/article/ugsnsmepto-le-compte</td>
+<td>Consult� 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>V�rifi�</td>
+<td>Produit = r�mun�ration compte courant (pas livret A)</td>
+</tr>
+<tr>
+<td>SRC-048</td>
+<td>Sumeria</td>
+<td>IBAN</td>
+<td>Compte courant Sumeria : IBAN fran�ais ; support : IBAN propres depuis agr�ment EME / CIB 17598 ; BIC LYDI</td>
+<td>Lexique IBAN + support nouvel IBAN</td>
+<td>https://sumeria.eu/lexique/code-iban/</td>
+<td>Consult� 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>V�rifi�</td>
+<td>Support: https://support.sumeria.eu/l/fr/article/4m65bmdrq7-a-propos-du-nouvel-i</td>
+</tr>
+<tr>
+<td>SRC-049</td>
+<td>Sumeria</td>
+<td>App stores</td>
+<td>App Store FR Sumeria : ~4,6/5 (~98 k notes) au relev� outils 2026-12-11 � pas 4,8 ; Play variable selon locale</td>
+<td>App Store Apple FR</td>
+<td>https://apps.apple.com/fr/app/sumeria-compte-bancaire/id5759</td>
+<td>Consult� 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Store public</td>
+<td>V�rifi� (releve date)</td>
+<td>Toujours dater le relev� dans le rapport</td>
+</tr>
+<tr>
+<td>SRC-050</td>
+<td>Sumeria</td>
+<td>Onboarding</td>
+<td>Maddyness 15/05/2024 (cite A. Porte) : ouverture ~10 min KYC compris ; support KYC : ~3 min + analyse 5-10 min (max 24h) ; site : � ouvert en 5 minutes �</td>
+<td>Maddyness + support KYC + home Sumeria</td>
+<td>https://www.maddyness.com/2024/05/15/comment-lydia-veut-deve</td>
+<td>2024-05-15 / support</td>
+<td>2026-12-11</td>
+<td>Presse + officielle</td>
+<td>V�rifi� (d�claratif d�la</td>
+<td>Formuler comme d�lai d�clar� / typique</td>
+</tr>
+<tr>
+<td>SRC-051</td>
+<td>Sumeria</td>
+<td>Open banking / agr�gation</td>
+<td>Support officiel : connexion banques externes via Tink (vue 360�, soldes, historique, alertes) ; renouvellement 90 j. ; � propos : Tink = agr�gation + initiatio</td>
+<td>Support � Connecter un compte bancaire externe �</td>
+<td>https://support.sumeria.eu/l/fr/article/oarcspwh0s-connecter</td>
+<td>Consult� 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>V�rifi�</td>
+<td>Infirme � pas d'agr�gation � Meridien</td>
+</tr>
+<tr>
+<td>SRC-052</td>
+<td>Sumeria</td>
+<td>Autorisation (registre UE)</td>
+<td>Miroir registre paiement : LYDIA SOLUTIONS FR_ACPR!62677 ; SIREN 534479589 ; first authorised 02/03/2023 ; services incl. e-money + AIS ; passporting EEE</td>
+<td>Citium / EBA PSD2 register mirror</td>
+<td>https://www.citiumtech.com/resources/psd2-register/instituti</td>
+<td>Consult� 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Secondaire (registre UE)</td>
+<td>� recouper Regafi UI</td>
+<td>Compl�te SRC-005 ; capture Regafi.fr reste id�ale</td>
+</tr>
+<tr>
+<td>SRC-053</td>
+<td>Sumeria</td>
+<td>SWOT secondaire</td>
+<td>Comparatif Meridien Finance : points forts/faibles Lydia-Sumeria (dont 5,87 M et livret 3%/4% erron�s) � origine brouillon SWOT �quipe</td>
+<td>Meridien Finance � avis Lydia</td>
+<td>https://meridien-finance.com/avis/lydia</td>
+<td>Mis � jour ~15/05/20</td>
+<td>2026-12-11</td>
+<td>Secondaire / comparateur</td>
+<td>Non retenu pour chiffres</td>
+<td>Utilisable uniquement comme point de d�part critique</td>
+</tr>
+<tr>
+<td>SRC-054</td>
+<td>Sumeria</td>
+<td>Autorisation REGAFI</td>
+<td>Fiche Regafi LYDIA SOLUTIONS : ID 62677 ; SIREN 534479589 ; LEI 969500QSNRGXSLE3GM34 ; EME ; CIB 17598 depuis 02/03/2023 ; AIS/PIS et �mission ME list�s (dates</td>
+<td>ACPR REGAFI fiche banque PDF</td>
+<td>https://regafi.fr/pages/fiche-banque/?refine.id_referentiel=</td>
+<td>Capture 2026-12-11</td>
+<td>2026-12-11</td>
+<td>R�glementaire / registre</td>
+<td>V�rifi�</td>
+<td>PDF archiv� 02_SUMERIA/Reglementation/REGAFI_Lydia_Solutions_fiche.pdf</td>
+</tr>
+<tr>
+<td>SRC-055</td>
+<td>Sumeria</td>
+<td>Finance (BALO)</td>
+<td>BALO n�109 du 10/09/2025 affaire 2504250 : comptes 31/12/2024 approuv�s 28/04/2025 publi�s L'Itin�rant 04/09/2025 � avis de publication uniquement (pas de PNB d</td>
+<td>Journal officiel BALO PDF</td>
+<td>https://www.journal-officiel.gouv.fr/telechargements/BALO/pd</td>
+<td>2025-09-10</td>
+<td>2026-12-11</td>
+<td>Officielle / registre</td>
+<td>V�rifi�</td>
+<td>PDF archiv� localement ; chiffres PNB restent SRC-019</td>
+</tr>
+<tr>
+<td>SRC-056</td>
+<td>Djamo</td>
+<td>Autorisation Invest</td>
+<td>D�cision AMF-UMOA/2023/400 (02/11/2023) : DJAMO INVEST SAS agr��e apporteur d'affaires AA/2023-04 ; RCCM CI-ABJ-03-2023-B17-00057 ; interdit r�ception d�p�ts fo</td>
+<td>AMF-UMOA d�cision PDF (scan)</td>
+<td>D�cision N�AMF-UMOA/2023/400</td>
+<td>2023-11-02</td>
+<td>2026-12-11</td>
+<td>R�glementaire / registre</td>
+<td>V�rifi�</td>
+<td>PDF archiv� 01_DJAMO/Reglementation/ ; croiser registre acteurs AA</td>
+</tr>
+<tr>
+<td>SRC-057</td>
+<td>Djamo / R�glementation</td>
+<td>Cadre MFR UMOA</td>
+<td>Pr�sentation intervenants agr��s AMF-UMOA : cat�gories (BRVM, DC/BR, SGI, AA/d�marcheurs, etc.) ; interdiction d�nomination trompeuse et confusion de cat�gorie</td>
+<td>Capture page AMF-UMOA (image)</td>
+<td>AMF-UMOA pr�sentation intervenants agr��s</td>
+<td>Consult�/captur� 202</td>
+<td>2026-12-11</td>
+<td>R�glementaire / p�dagogi</td>
+<td>V�rifi�</td>
+<td>Image archiv�e 01_DJAMO/Reglementation/</td>
+</tr>
+<tr>
+<td>SRC-058</td>
+<td>Sumeria</td>
+<td>API DSP2 / mentions</td>
+<td>Mentions l�gales : API DSP2 (AIS, PIS, �metteur instrument carte) ; doc GitHub LydiaSolutions/psd2-partner-documentation � confirme posture open banking c�t� of</td>
+<td>Mentions l�gales Sumeria (reconsult�es)</td>
+<td>https://sumeria.eu/fondamentaux/mentions-legales/</td>
+<td>Consult� 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>V�rifi�</td>
+<td>Archive 02_SUMERIA/Reglementation/Mentions_legales_Sumeria_archive_2026-12-11.md</td>
+</tr>
+<tr>
+<td>SRC-059</td>
+<td>Djamo</td>
+<td>Tarification / SFD</td>
+<td>CGU Djamo Finances : SFD A-1-1/25-1 ; EP.CI.005/2025 cit� s�par�ment ; �pargne 3,5% � 6% ; plafond r�mun�ration 10 M FCFA ; FGDR-UMOA ; p�nalit� retrait anticip</td>
+<td>CGU Djamo Finances</td>
+<td>https://www.djamo.com/fr-ci/conditions-generales-et-tarifair</td>
+<td>Consult� 2026-12-11</td>
+<td>2026-12-11</td>
+<td>Officielle</td>
+<td>V�rifi�</td>
+<td>Archive locale ; extrait Extrait_CGU_Djamo_Finances.md</td>
+</tr>
+<tr>
+<td>SRC-060</td>
+<td>Djamo</td>
+<td>Tarification cr�dit (support)</td>
+<td>Support Djamo : int�r�ts 0,78% ; dossier 1% ; d�caissement instantan� 3% optionnel ; retard 0,3%/j plafonn� 9% apr�s 30j ; max souvent 1 M F</td>
+<td>Centre d'aide Djamo cr�dit</td>
+<td>https://support.djamo.ci/fr/articles/13175479-tout-savoir-su</td>
+<td>2026-09-04</td>
+<td>2026-12-11</td>
+<td>D�claration entreprise</td>
+<td>V�rifi� (d�claratif prod</td>
+<td>Croiser CGU SRC-059 et simulateur app</td>
+</tr>
+<tr>
+<td>SRC-061</td>
+<td>Concurrence Djamo</td>
+<td>March� MM CI</td>
+<td>Wave CI : DG revendique 60% parts / 21 M comptes (conf. 29/04/2026) � d�claratif ; ARTCI rapport 2025 MM : Orange 58,1% MTN 27,5% Moov 14,4% (Wave hors p�rim�tr</td>
+<td>Presse + ARTCI PDF 2025</td>
+<td>https://artci.ci/wp-content/uploads/2026/06/RAPPORT_ARTCI_An</td>
+<td>2025 / presse 2026-0</td>
+<td>2026-12-11</td>
+<td>Mixte</td>
+<td>V�rifi� (distinction sou</td>
+<td>Ne pas �crire 60% comme statistique ARTCI</td>
+</tr>
+<tr>
+<td>SRC-062</td>
+<td>Djamo</td>
+<td>Partenaires cartes CI</td>
+<td>Support Djamo CI (02/11/2026) : colonnes distinctes Carte physique BGFI et Carte physique ECOBANK (plafonds differents) — coexistence des deux programmes cartes</td>
+<td>Centre d'aide Djamo — plafonds carte CI</td>
+<td>https://support.djamo.ci/fr/articles/12381959-plafond-de-la-</td>
+<td>2026-11-02</td>
+<td>2026-12-11</td>
+<td>Officielle / support</td>
+<td>Verifie</td>
+<td>Tranche G-R04 : pas BGFI OU Ecobank mais BGFI ET Ecobank en CI ; BCEAO liste sur</td>
+</tr>
+<tr>
+<td>SRC-063</td>
+<td>Sumeria</td>
+<td>Finance (BALO 2025)</td>
+<td>Comptes annuels au 31/12/2025 approuves 29/04/2026 publies L Itinerant 25/06/2026 — BALO 01/07/2026 affaire 2602941 ; avis de publication uniquement — aucun mon</td>
+<td>Pappers / BALO</td>
+<td>https://www.pappers.fr/entreprise/lydia-solutions-534479589</td>
+<td>2026-07-01</td>
+<td>2026-12-11</td>
+<td>Officielle / annonce</td>
+<td>Verifie (existence)</td>
+<td>Ne pas inventer PNB/perte 2025</td>
+</tr>
+<tr>
+<td>SRC-064</td>
+<td>Sumeria</td>
+<td>Finance 2025 (presse)</td>
+<td>PNB 2025 : 25 M€ (+10% vs 2024) ; perte 13 M€ ; dirigeant : cash structurel depuis juillet 2026 ; revenus declares 3,5 M€/mois — chiffres presse, pas comptes pr</td>
+<td>Les Echos — Lydia Solutions rentabilite / Sumeria</td>
+<td>https://www.lesechos.fr/finance-marches/banque-assurances/ly</td>
+<td>2026-09-07</td>
+<td>2026-12-11</td>
+<td>Presse</td>
+<td>A recouper</td>
+<td>Exercice 2025 encore en perte nette selon l article ; rentabilite = claim actuel</td>
+</tr>
+<tr>
+<td>SRC-065</td>
+<td>Sumeria</td>
+<td>Finance (BALO 2025 PDF)</td>
+<td>BALO 01/07/2026 affaire 2602941 : comptes 31/12/2025 approuves 29/04/2026 publies L Itinerant 25/06/2026 — avis uniquement, PDF archive localement, sans montant</td>
+<td>Journal officiel BALO PDF</td>
+<td>https://www.journal-officiel.gouv.fr/telechargements/BALO/pd</td>
+<td>2026-07-01</td>
+<td>2026-12-11</td>
+<td>Officielle / registre</td>
+<td>Verifie</td>
+<td>Fichier local BALO_20260701_Lydia_Solutions_comptes_2025.pdf</td>
+</tr>
+</tbody>
+</table></section>
+</body>
+</html>

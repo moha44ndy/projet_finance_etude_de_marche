@@ -2,8 +2,8 @@
 
 Cette étude indépendante collective est réalisée par deux étudiants de Bachelor Informatique à l'**ECE Paris** :
 
-- **Mohamed Ndiaye** — Finance, business, technologie
-- **Samuel Ouattara** — Stratégie, réglementation, environnement
+- **Mohamed Ndiaye** — Finance, business, stratégie
+- **Samuel Ouattara** — Technologie, réglementation, environnement
 
 Elle poursuit une **double finalité**.
 
