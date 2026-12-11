@@ -1,13 +1,68 @@
 # -*- coding: utf-8 -*-
-"""Build clean PDF livrable v1.2 (rapport + annexe SRC)."""
+"""Build clean PDF livrable v1.5 (rapport + annexes B + A)."""
+import csv
 import markdown
 import pathlib
+import shutil
 import subprocess
 import sys
 
 base = pathlib.Path(__file__).resolve().parent
-out_html = base / "Rapport_Djamo_Sumeria_v1.4.html"
-out_pdf = base / "Rapport_Djamo_Sumeria_v1.4.pdf"
+reg = base.parent / "04_REGISTRE_DES_SOURCES" / "registre_sources.csv"
+out_html = base / "Rapport_Djamo_Sumeria_v1.5.html"
+out_pdf = base / "Rapport_Djamo_Sumeria_v1.5.pdf"
+
+
+def clean(text, limit=None):
+    s = (text or "").replace("|", "/").replace("\n", " ").replace("\r", " ").strip()
+    # drop replacement chars from bad encodings
+    s = s.replace("\ufffd", "'")
+    if limit and len(s) > limit:
+        return s[: limit - 1].rstrip() + "…"
+    return s
+
+
+def rebuild_annexe_a():
+    shutil.copy2(reg, base / "registre_sources.csv")
+    with reg.open(encoding="utf-8-sig", newline="") as f:
+        rows = list(csv.DictReader(f))
+
+    lines = [
+        "# Annexe A — Registre des sources",
+        "",
+        "Sources publiques utilisées dans le rapport (SRC-001 → SRC-%03d). "
+        "Les URL sont données en clair ; les champs longs sont tronqués pour la lisibilité PDF, "
+        "sans altérer l’identifiant ni le statut." % len(rows),
+        "",
+        "| ID | Entreprise | Thème | Information extraite | Source | URL | Date doc. | Consultation | Fiabilité | Statut | Notes |",
+        "|----|------------|-------|----------------------|--------|-----|-----------|--------------|-----------|--------|-------|",
+    ]
+    for r in rows:
+        lines.append(
+            "| "
+            + " | ".join(
+                [
+                    clean(r.get("ID"), 12),
+                    clean(r.get("Entreprise"), 28),
+                    clean(r.get("Theme"), 28),
+                    clean(r.get("Information_extraite"), 220),
+                    clean(r.get("Source"), 70),
+                    clean(r.get("URL"), 90),
+                    clean(r.get("Date_document"), 28),
+                    clean(r.get("Consultation"), 14),
+                    clean(r.get("Fiabilite"), 28),
+                    clean(r.get("Statut"), 36),
+                    clean(r.get("Notes"), 100),
+                ]
+            )
+            + " |"
+        )
+    out = base / "Annexe_A_Registre_des_sources.md"
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return len(rows)
+
+
+n_src = rebuild_annexe_a()
 
 files = [
     "Synthese_executive.md",
@@ -27,7 +82,6 @@ files = [
 parts = []
 for f in files:
     text = (base / f).read_text(encoding="utf-8")
-    # Strip internal workspace paths from deliverable prose if any remain
     body = markdown.markdown(
         text, extensions=["tables", "fenced_code", "nl2br", "sane_lists"]
     )
@@ -41,7 +95,7 @@ h1 { font-size: 16pt; color: #0b3d5c; border-bottom: 1.5px solid #0b3d5c; paddin
 h2 { font-size: 12pt; color: #0b3d5c; margin-top: 1.1em; }
 h3 { font-size: 11pt; color: #245e7a; }
 blockquote { border-left: 3px solid #c5d6e0; margin: 0.7em 0; padding: 0.35em 0.7em; background: #f7fafc; }
-table { border-collapse: collapse; width: 100%; margin: 0.7em 0; font-size: 8pt; }
+table { border-collapse: collapse; width: 100%; margin: 0.7em 0; font-size: 7.5pt; }
 th, td { border: 1px solid #bcc8d1; padding: 3px 5px; vertical-align: top; word-break: break-word; }
 th { background: #e8f1f6; color: #0b3d5c; text-align: left; }
 code { font-size: 8pt; }
@@ -64,21 +118,21 @@ cover = """
     <p><strong>Mohamed Ndiaye</strong> — Finance, business, stratégie</p>
     <p><strong>Samuel Ouattara</strong> — Technologie, réglementation, environnement</p>
     <p>ECE Paris — Bachelor Informatique</p>
-    <p>Étude indépendante collective — Livrable <strong>v1.4</strong></p>
+    <p>Étude indépendante collective — Livrable <strong>v1.5</strong></p>
     <p>11 décembre 2026</p>
   </div>
-  <p class="note"><strong>Méthode.</strong> Sources publiques (annexe A, SRC-001 à SRC-065).
+  <p class="note"><strong>Méthode.</strong> Sources publiques (annexe A, SRC-001 à SRC-%03d).
   Trois niveaux : capacité · valeur proposée · impact mesuré (ce dernier non établi).
-  Absences documentées — pas inventées — en <strong>annexe B</strong> (Infolegale KO, asymétrie CA, écart BGFI/Ecobank, DSP3 non applicable).
+  Absences documentées en <strong>annexe B</strong>.
   Hypothèse : partiellement confirmée, clause par clause.</p>
 </div>
-"""
+""" % n_src
 
 doc = f"""<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8"/>
-<title>Rapport Djamo × Sumeria — v1.4</title>
+<title>Rapport Djamo × Sumeria — v1.5</title>
 <style>{css}</style>
 </head>
 <body>
@@ -90,13 +144,7 @@ doc = f"""<!DOCTYPE html>
 
 out_html.write_text(doc, encoding="utf-8")
 print("HTML:", out_html)
-
-# regenerate annex with SRC-063
-import csv
-reg = base.parent / "04_REGISTRE_DES_SOURCES" / "registre_sources.csv"
-# already written earlier; rebuild quickly
-rows = list(csv.DictReader(reg.open(encoding="utf-8")))
-print("SRC rows:", len(rows))
+print("SRC rows:", n_src)
 
 chrome = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 cmd = [

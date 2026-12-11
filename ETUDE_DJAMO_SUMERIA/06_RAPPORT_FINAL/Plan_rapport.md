@@ -1,7 +1,7 @@
 # Plan du rapport final — RÉFÉRENCE DE RÉDACTION
 
 **Validation binôme :** Mohamed Ndiaye (finance / business / stratégie) ✅ · Samuel Ouattara (technologie / réglementation / environnement) ✅  
-**Date :** 2026-12-11 · **Livrable :** v1.2 (corrections de fond)
+**Date :** 2026-12-11 · **Livrable de référence :** **v1.5**
 
 ## Orientation figée
 
@@ -24,6 +24,7 @@
 4. Comparaison sur **les deux entreprises dans chaque domaine**.
 5. Qualité des preuves > volume.
 6. Ch. 6 : repères EP/EME ≠ statuts présumés ; activités directes vs partenaires ; textes en vigueur vs propositions.
+7. Absences documentées en **annexe B** (tenté / bloqué / retenu).
 
 ---
 
@@ -31,36 +32,32 @@
 
 | Partie | Contenu | Lead | Chaîne | Statut |
 |--------|---------|------|--------|--------|
-| Synthèse exécutive | Résultats + problématique + statut hypothèse | Commun | Synthèse | Brouillon v1.1 |
-| Introduction | Contexte, problématique, objectifs, méthodo | Commun | Cadrage | Brouillon v1.1 |
-| 1. Présentation & environnement | Historique, positionnement, marchés | **Samuel** | Environnement | Brouillon v1.1 |
-| 2. Modèles économiques | BMC, revenus, coûts, partenaires | **Mohamed** | Modèle | Brouillon v1.1 |
-| 3. Innovation technologique | Services numériques, sécurité, infra doc., UX | **Mohamed** | Technologie | Brouillon v1.1 |
-| 4. Création de valeur | Client / entreprise / marché | **Mohamed** | Valeur | Brouillon v1.1 |
-| 5. Analyse financière | Revenus, croissance, financement, limites | **Mohamed** | Résultats | Brouillon v1.1 |
-| 6. Cadres réglementaires | Repères EP/EME + vérifs entité par entité | **Samuel** | Régulation → modèle | Brouillon v1.1 |
-| 7. Comparaison stratégique | Transversal, environnement vs choix | **Samuel** (+ relecture Mohamed) | Test hypothèse | Brouillon v1.1 |
-| Conclusion | 7 questions + statut hypothèse | Commun | Réponse | Brouillon v1.1 |
-| Annexes | SRC, tableaux, méthodo, contributions | Commun | Preuves AST | Amorcé |
+| Synthèse exécutive | Résultats + problématique + statut hypothèse | Commun | Synthèse | **v1.5** |
+| Introduction | Contexte, problématique, méthodo, annexe B | Commun | Cadrage | **v1.5** |
+| 1. Présentation & environnement | Historique, positionnement, marchés | **Samuel** | Environnement | **v1.5** |
+| 2. Modèles économiques | BMC, revenus, coûts, partenaires | **Mohamed** | Modèle | **v1.5** |
+| 3. Innovation technologique | Capacités, rôle dans le modèle, limites | **Samuel** | Technologie | **v1.5** |
+| 4. Création de valeur | Client / entreprise / marché | **Mohamed** | Valeur | **v1.5** |
+| 5. Analyse financière | Asymétrie data, trajectoires, limites | **Mohamed** | Résultats | **v1.5** |
+| 6. Cadres réglementaires | Repères EP/EME + textes en vigueur | **Samuel** | Régulation → modèle | **v1.5** |
+| 7. Comparaison stratégique | Transversal, test hypothèse | **Commun** | Test hypothèse | **v1.5** |
+| Conclusion | 7 questions + statut hypothèse | Commun | Réponse | **v1.5** |
+| Annexe B | Limites méthodo (tenté / bloqué / retenu) | Commun | Preuves jury | **v1.5** |
+| Annexe A | Registre SRC-001 → SRC-065 | Commun | Preuves | **v1.5** |
 
 ---
 
-## Séquençage recommandé
+## Séquençage (historique de production)
 
-| Étape | Résultat concret attendu | Fichier / outil |
-|------:|--------------------------|-----------------|
-| **1. Gaps documentaires** | Registre des points à vérifier, sources officielles, statut des textes | [`04_REGISTRE_DES_SOURCES/Matrice_gaps_documentaires.md`](../04_REGISTRE_DES_SOURCES/Matrice_gaps_documentaires.md) |
-| **2. Revue croisée P1 × P2** | Contrôle chiffres, entités, périmètres, interprétations | Checklist dans la matrice + journal |
-| **3. Rédaction chapitres 1–6** | Six chapitres documentés et relus | `06_RAPPORT_FINAL/` |
-| **4. Comparaison et conclusion** | Analyse transversale, 7 questions, statut hypothèse | Ch. 7 + conclusion |
-| **5. Slides et dossier AST** | Présentation, synthèse, biblio, preuves contributions | `07_PRESENTATION/` + `08_DOSSIER_CANDIDATURE/` |
-
-**Règle :** traiter les lacunes **P0** de la matrice avant de rédiger les paragraphes concernés.
+| Étape | Résultat | Statut |
+|------:|----------|--------|
+| Gaps documentaires | Matrice gaps | Fait |
+| Revue croisée P1 × P2 | Checklist | Fait |
+| Rédaction 1–7 + annexes | `06_RAPPORT_FINAL/` | Fait (v1.5) |
+| PDF livrable | `Rapport_Djamo_Sumeria_v1.5.pdf` | À générer / généré |
 
 ---
 
-## Prochaine action immédiate
+## Point d’attention calendaire
 
-→ **Référence :** brouillon **v1.1** (11/12/2026).  
-→ Relecture binôme + réalignement slides : **pas des restes** (corrigé).  
-→ **Reste éventuel :** export PDF/PPT si besoin ; DSP3/PSR après le **15/12/2026**.
+**DSP3/PSR :** règle durable dans le rapport — DSP2 applicable tant que DSP3/PSR n’est pas adopté, publié et en vigueur. L’instantané procédural du 11/12/2026 (vote alors prévu le 15/12) est daté ; re-vérifier le statut EP/JOUE si soutenance postérieure, sans changer la règle.

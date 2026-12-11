@@ -33,12 +33,11 @@ Finalité AST : HEC · ESSEC · ESCP · EDHEC · emlyon
 
 ## Référence figée (conversation)
 
-**Rapport brouillon v1.1** (11/12/2026) = base de travail.  
-Cadrage B+A+C · hypothèse *partiellement confirmée / nuancée* · efficacité opérationnelle non démontrée.  
-Relecture binôme + réalignement slides : **non retenus comme restes** (corrigé 2026-12-11).
+**Livrable de référence :** `Rapport_Djamo_Sumeria_v1.5.pdf` (11/12/2026).  
+Cadrage B+A+C · hypothèse *partiellement confirmée* · annexe B (limites méthodo) · rôles Mohamed 2/4/5 · Samuel 1/3/6.
 
 ## Prochaine action
 
-→ **Livrable v1.2 :** `Rapport_Djamo_Sumeria_v1.2.pdf` (annexe SRC-001→065)  
-→ Ouverts traités : PNB/perte 2025 presse (SRC-064) ; BALO 2025 archivé (SRC-065) ; BGFI écart **fermé comme limite** ; Infolegale **KO assumé**  
-→ Calendaire : DSP3/PSR après **15/12/2026** ; fascicule primaire Lydia si un jour accessible
+→ Soutenance / slides AST si besoin  
+→ Actualiser statut procédural DSP3/PSR (règle durable déjà dans le rapport : DSP2 tant que non adopté/publié/en vigueur)  
+→ Fascicule primaire Lydia si Infolegale / greffe redevient accessible

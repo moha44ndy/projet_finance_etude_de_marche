@@ -35,8 +35,9 @@ Lydia Solutions : EME ACPR, CIB **17598**, REGAFI **62677** (SRC-005 ; SRC-054).
 
 ### DSP2 et DSP3/PSR
 
-**DSP2** (2015/2366) : cadre applicable (SRC-036).  
-**DSP3/PSR** (2023/0210(COD)) : au 11/12/2026, deuxième lecture EP en attente ; vote plénier **prévu** le 15/12/2026 (SRC-043). Vote prévu ≠ adoption ≠ publication ≠ entrée en application. Aucune norme DSP3/PSR n’est traitée comme droit applicable.
+**Règle durable :** DSP2 (2015/2366) demeure le cadre applicable aux services de paiement UE **tant que** le paquet DSP3/PSR n’est pas adopté, publié au JOUE et entré en application (SRC-036). Un vote parlementaire, même intervenu, ne suffit pas à lui seul.
+
+**Instantané au 11/12/2026 (SRC-043) :** procédure 2023/0210(COD) en deuxième lecture ; vote plénier alors prévu le 15/12/2026. Ce calendrier est un **fait de procédure à la date du rapport**, pas une clause d’applicabilité. Si la soutenance est postérieure, il suffit de re-vérifier le statut sur l’Observatoire EP / JOUE en conservant la même règle.
 
 ### Protection des fonds et autres cadres
 

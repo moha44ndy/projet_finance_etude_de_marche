@@ -16,7 +16,7 @@ L’étude repose uniquement sur des **sources publiques**. Lorsqu’une source 
 | **Ventilation PNB Lydia vs marque Sumeria** | Lecture presse + doc produit | Non publiée | Trajectoire groupe Lydia ; **pas** d’attribution causale à Sumeria seule |
 | **Partenariat cartes Djamo CI (BGFI / Ecobank)** | BCEAO (SRC-016), CGU (SRC-017), support plafonds (SRC-062), Play Store | **Contradiction documentaire** : BCEAO liste **BGFI×Djamo CI** et **Ecobank CI×XPRESS** (pas Djamo) ; le support commercial CI affiche pourtant des cartes BGFI **et** ECOBANK | Écart **explicitement maintenu** comme limite (ch. 1 et 6) ; pas d’invention d’un second partenariat BCEAO |
 | **Impact techno mesuré** (rétention, coûts, CAC/LTV) | Inventaire capacités app / API / sécurité (ch. 3) | Aucun indicateur public d’impact économique | Trois niveaux : capacité / valeur proposée / **impact non établi** |
-| **DSP3 / PSR comme cadre applicable** | Suivi procédure EP (SRC-043) au 11/12/2026 | Vote plénier **prévu** le 15/12/2026 ≠ adoption ≠ publication ≠ application | **DSP2** = droit en vigueur ; DSP3/PSR = statut procédural à re-vérifier après le vote |
+| **DSP3 / PSR comme cadre applicable** | Suivi procédure EP (SRC-043) au 11/12/2026 | Un calendrier de vote ≠ adoption ≠ publication ≠ application | **Règle durable :** DSP2 applicable tant que DSP3/PSR non adopté/publié/en vigueur ; instantané 11/12/2026 = 2e lecture (vote alors prévu 15/12) |
 | **Efficacité opérationnelle de la tech** | Croisement modèle × techno × finance | Aucune série de coûts unitaires / productivité | Clause de l’hypothèse **écartée** du verdict positif |
 
 ## Lecture pour le jury
@@ -24,10 +24,10 @@ L’étude repose uniquement sur des **sources publiques**. Lorsqu’une source 
 1. **Chercher ≠ inventer.** Une donnée manquante documentée vaut mieux qu’un chiffre non sourcé.  
 2. **Presse ≠ comptes.** Les montants Lydia 2024–2025 sont repris parce que la presse les attribue à des comptes publiés ; ils ne remplacent pas la lecture du fascicule.  
 3. **Contradiction ≠ silence.** L’écart BGFI / Ecobank CI a été **poussé** (BCEAO + CGU + support) puis **laissé ouvert** faute de source qui articule les deux.  
-4. **Calendrier réglementaire.** Ne pas anticiper l’applicabilité de DSP3/PSR avant adoption et entrée en vigueur.
+4. **Calendrier réglementaire.** La règle (DSP2 tant que DSP3/PSR non en vigueur) reste valable après un éventuel vote : seul le statut procédural doit être actualisé.
 
 ## Pistes de consolidation (hors livrable actuel)
 
 - Fascicule Infolegale / greffe / journal Itinérant dès accessibilité.  
-- Re-vérification DSP3/PSR après le **15 décembre 2026**.  
+- Actualiser le **statut procédural** DSP3/PSR (Observatoire EP / JOUE) si la soutenance est postérieure au 11/12/2026 — sans changer la règle d’applicabilité.  
 - Éventuelle clarification BCEAO ou Djamo sur le libellé ECOBANK des cartes CI (non obtenue à la date du rapport).

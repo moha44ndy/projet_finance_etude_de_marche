@@ -4,9 +4,9 @@
 
 ## 2.1 Famille freemium, mécanismes distincts
 
-Djamo et Sumeria monétisent une base d’utilisateurs via un accès basique peu ou pas tarifé, puis des options payantes et des frais d’usage. Le terme **freemium** est une **catégorie générale**. Il ne signifie pas l’identité des modèles : abonnements, commissions d’usage, services annexes et primes commerciales doivent être distingués.
+Djamo et Sumeria monétisent une base via un accès basique peu ou pas tarifé, puis des options payantes et des frais d’usage. On peut les ranger dans une même famille freemium — à condition de ne pas confondre la famille et les mécanismes. Abonnements, commissions d’usage, services annexes et primes commerciales ne jouent pas le même rôle d’un côté et de l’autre.
 
-La comparaison porte sur les mécanismes documentés, non sur un CA Djamo (non communiqué) ni sur un mix de revenus audité.
+La comparaison porte donc sur ce qui est documenté dans les grilles et CGU, non sur un CA Djamo (absent) ni sur un mix de revenus audité.
 
 ## 2.2 Djamo — modèles par entité
 

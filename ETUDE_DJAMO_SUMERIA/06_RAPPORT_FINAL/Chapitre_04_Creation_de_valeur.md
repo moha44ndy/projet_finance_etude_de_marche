@@ -2,42 +2,44 @@
 
 **Responsable :** Mohamed Ndiaye  
 
-## 4.1 Cadre
+La création de valeur se lit ici à trois niveaux — client, entreprise, marché — à partir des propositions et des mécanismes documentés. Sans enquêtes utilisateurs ni comptes analytiques publics, on ne mesure pas un impact économique : on reconstruit **comment** chaque organisation prétend créer de la valeur, et **ce que les sources permettent d’en retenir**.
 
-La création de valeur est analysée pour le client, l’entreprise et le marché. Faute d’enquêtes utilisateurs, de séries de rétention ou de comptes analytiques publics, l’analyse porte sur les **propositions documentées** et les **mécanismes** — non sur un impact économique mesuré.
+## 4.1 Client — deux propositions pour deux marchés
 
-## 4.2 Valeur pour le client
+**Djamo** documente surtout une proposition d’**accès**. Offre Free, interface carte Visa et ponts Mobile Money (SRC-008 ; SRC-002) s’adressent à un environnement où cash et MM dominent. La grille CGU donne une transparence tarifaire datée ; la confiance est renvoyée aux banques partenaires et au KYC. Cette lecture colle à la narrative d’inclusion (presse / investisseurs, SRC-010). Elle ne dit pas quelle part des clients était réellement hors banque, ni combien de temps ils restent actifs.
 
-### Djamo — proposition d’accès
+**Sumeria** documente une proposition d’**expérience de compte quotidien**. IBAN français, cartes Basique / Standard / Noire, contrôles in-app, connexion de banques externes et prime commerciale conditionnée (SRC-014 ; SRC-048 ; SRC-051 ; SRC-047) s’adressent à une base déjà bancarisée. L’agrément EME et le cantonnement structurent la confiance réglementaire (SRC-005 ; SRC-035). Sur ce marché, la valeur client n’est plus l’accès primaire : c’est la praticité, le contrôle et, éventuellement, la monétisation du solde via une prime commerciale — distincte d’un livret réglementé.
 
-L’offre Free, l’interface carte Visa et les ponts Mobile Money documentent une proposition d’**accès** à des services de type compte/carte dans un environnement où le cash et le Mobile Money dominent (SRC-008 ; SRC-002). La transparence tarifaire repose sur des grilles CGU datées. La confiance est renvoyée aux banques partenaires et au KYC (cadre / déclaratif).
+Le contraste est donc empirique au niveau de l’**offre** : même famille d’outils (app, carte), deux jobs-to-be-done. Ce n’est pas encore une preuve d’adoption « compte principal ».
 
-Cette proposition est cohérente avec la narrative d’inclusion (presse / investisseurs, SRC-010). Elle ne mesure pas la part réelle de clients précédemment non bancarisés au-delà des déclarations, ni la durée d’usage.
+## 4.2 Entreprise — capturer de la valeur sans connaître les montants
 
-### Sumeria — proposition d’expérience de compte
+Les mécanismes montrent le **chemin** de capture, pas le **montant**.
 
-IBAN français, cartes Basique / Standard / Noire, contrôles in-app, connexion de banques externes et prime commerciale conditionnée documentent une proposition d’**expérience de compte quotidien** (SRC-014 ; SRC-048 ; SRC-051 ; SRC-047). L’agrément EME et le cantonnement structurent la confiance réglementaire (SRC-005 ; SRC-035).
+Chez Djamo CI, l’abonnement Premium (2 000 FCFA) et les commissions sur flux MM constituent le cœur documenté ; SFD et AA ouvrent d’autres postes, dont le poids reste non public (chapitre 2 ; SRC-031). Chez Sumeria, la capture passe par les abonnements cartes (Standard 4,99 € ; Noire 10,99 €), Sumeria+ (4,99 € ; 2 € pour 18–25 ans), les couplages (7,99 € / 13,99 €) et d’éventuels frais d’inactivité (SRC-014).
 
-Sur un marché déjà bancarisé, la valeur client n’est plus l’accès primaire : c’est la praticité, le contrôle et, éventuellement, la monétisation du solde via une prime commerciale — à ne pas confondre avec un livret réglementé.
+On peut donc tracer une chaîne simple :
 
-## 4.3 Valeur pour l’entreprise
+```
+Capacité techno → usage possible → mécanisme tarifaire → capture potentielle
+```
 
-### Mécanismes (documentés)
+Ce que la chaîne n’établit pas : le taux de conversion Free → payant au-delà des déclaratifs, la contribution unitaire, ni le coût d’acquisition. Partenariats ME, processing, conformité et acquisition sont des postes de coûts logiques ; leurs montants manquent. Les pertes Lydia 2024–2025 (presse) ne sont pas ventilées par marque : on ne peut pas en déduire le « coût » de la création de valeur Sumeria.
 
-Chez Djamo CI : abonnement Premium (2 000 FCFA) et commissions sur flux MM ; diversification via SFD et AA, poids non publics (chapitre 2 ; SRC-031).  
-Chez Sumeria : abonnements cartes (Standard 4,99 € ; Noire 10,99 €) et Sumeria+ (4,99 € ; 2 € pour 18–25 ans), couplages jusqu’à 7,99 € / 13,99 €, frais d’inactivité possibles (SRC-014).
+## 4.3 Marché — effets plausibles, effets non démontrés
 
-Ces mécanismes montrent **comment** l’entreprise peut capturer de la valeur. Ils ne montrent pas **combien**.
+**Djamo** peut contribuer à la digitalisation des paiements et à l’accès carte dans l’écosystème MM. Sa relation à Wave est double : complémentarité (ponts monétisés) et concurrence (carte Visa Wave) — SRC-028. C’est une lecture stratégique cohérente avec les grilles et le positionnement ; ce n’est pas une mesure de part de marché gagnée.
 
-### Coûts et signaux
+**Sumeria** exerce une pression concurrentielle sur le segment compte digital face à BoursoBank, Revolut ou N26 (ordres de grandeur clients : SRC-029). Aucune source publique ne démontre un déplacement durable des banques traditionnelles.
 
-Partenariats ME, processing, conformité et acquisition constituent des postes de coûts logiques ; leurs montants sont non communiqués. Les pertes Lydia 2024–2025 (presse) ne sont pas ventilées par marque : on ne peut pas en déduire le « coût » de la création de valeur Sumeria.
+Autrement dit : la valeur de marché reste au stade du **positionnement documenté**, pas de l’impact sectoriel chiffré.
 
-## 4.4 Valeur pour le marché
+## 4.4 Ce que cela change pour l’hypothèse
 
-**Djamo.** Contribution potentielle à la digitalisation des paiements et à l’accès carte dans l’écosystème MM. Relation Wave : complémentarité (ponts monétisés) et concurrence (carte Visa Wave) — SRC-028.  
-**Sumeria.** Pression concurrentielle sur le segment compte digital face à BoursoBank, Revolut, N26 (ordres de grandeur clients : SRC-029). Pas de preuve de déplacement durable des banques traditionnelles.
+Si l’on demandait « la tech crée-t-elle de la valeur ? », la réponse courte serait trompeuse. Plus précisément :
 
-## 4.5 Synthèse pour l’hypothèse
+- elle **soutient** des propositions de valeur distinctes, adaptées à chaque environnement ;  
+- elle **rend opérables** des mécanismes de capture (abonnement, commissions, packs, prime) ;  
+- elle **n’est pas démontrée** comme cause d’une création de valeur économique mesurée.
 
-La technologie **soutient** des propositions de valeur distinctes. Elle n’est pas démontrée comme cause d’une création de valeur économique mesurée. Cette contribution dépend du modèle, du marché et du cadre réglementaire — ce que le chapitre 7 formalise.
+La contribution dépend donc du modèle, du marché et du cadre réglementaire. Le chapitre 5 montre que les données financières ne comblent pas ce trou d’impact ; le chapitre 7 formalise le test clause par clause.
