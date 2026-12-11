@@ -17,7 +17,7 @@
 | G-R01 | Djamo CI = EP **EP.CI.005/2025** (agrément 04/09/2025) | Djamo | P2 | Liste BCEAO EP (PDF déjà local SRC-018) | **Fermé** | Ch. 6 / 1 : statut confirmé — formuler comme **fait registre**, pas présomption |
 | G-R02 | Djamo Sénégal = **EP.SN.010/2025** | Djamo | P2 | Même liste BCEAO | **Fermé** | Ch. 1 : expansion géographique documentée |
 | G-R03 | Djamo Finances = SFD **A-1-1/25-1** (crédit/épargne) | Djamo | P2 | CGU + tableau services | **Fermé** (CGU + art. 8) ; registre SFD public optionnel | Ch. 2/6 : crédit ≠ EP — voir `Services_entite_partenaire.md` |
-| G-R04 | Cartes / ME : qui émet réellement ? BGFI vs Ecobank vs les deux | Djamo | P2 | BCEAO + CGU + tableau | **Fermé** (schéma documenté) | BGFI listé BCEAO CI ; Ecobank CGU/SN — émetteur = banque, Djamo distributeur |
+| G-R04 | Cartes / ME : BGFI vs Ecobank | Djamo | Samuel | BCEAO + CGU + support | **Fermé — coexistence** | SRC-062 : cartes physiques BGFI **et** ECOBANK en CI ; BCEAO CI = BGFI×Djamo ; SN = Ecobank×Djamo ; voir `Note_BGFI_vs_Ecobank.md` |
 | G-R05 | Citation verbatim **art. 8** Instruction 001-01-2024 (interdits EP) | Réglementation | P2 | PDF SRC-007 | **Fermé** | `Extrait_Article_8_Instruction_001-01-2024.md` |
 | G-R06 | Instruction UMOA **008-05-2015** (EME) — rôle du contrat porteur | Djamo / Réglem. | P2 | PDF BCEAO SRC-042 | **Fermé** | `Note_Instruction_008-05-2015.md` + PDF local |
 | G-R07 | Lydia Solutions = EME ACPR (CIB 17598, REGAFI 62677) | Sumeria | P2 | Fiche Regafi PDF archivée | **Fermé** | SRC-054 + extrait ; confirme SRC-005 |

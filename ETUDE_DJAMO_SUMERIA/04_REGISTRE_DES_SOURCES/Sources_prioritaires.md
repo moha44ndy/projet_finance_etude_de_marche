@@ -18,7 +18,7 @@
 3. [x] Grille tarifaire / annexe — SRC-014 (+ PDF local)
 4. [x] Capture fiche REGAFI / ACPR — SRC-054
 5. [x] Chronologie Lydia → Sumeria (presse) — SRC-020
-6. [ ] Comptes annuels Lydia 2024 chiffrés (Infolegale) — BALO avis seul SRC-055 ; PNB via presse SRC-019
+6. [ ] Comptes annuels Lydia 2024 chiffrés (Infolegale) — **re-test 11/12 soir : timeout** ; BALO avis SRC-055 ; PNB presse SRC-019
 7. [ ] Autres conventions (ME, entrée en relations)
 8. [x] Détail frais Sumeria — SRC-014 (annexe 24/04/2026)
 

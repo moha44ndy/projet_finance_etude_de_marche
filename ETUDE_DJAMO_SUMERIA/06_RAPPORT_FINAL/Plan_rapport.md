@@ -61,6 +61,6 @@
 
 ## Prochaine action immédiate
 
-→ **Référence de travail figée pour la suite :** brouillon **v1.1** (11/12/2026) — intro → ch.7 + conclusion + synthèse.  
-→ **Pas encore** un rapport final validé : vérifications sources primaires avant publication / oral.  
-→ **Reste :** réaligner slides sur verdict v1.1 ; export PDF/PPT ; DSP3/PSR après le **15/12/2026**.
+→ **Référence :** brouillon **v1.1** (11/12/2026).  
+→ Relecture binôme + réalignement slides : **pas des restes** (corrigé).  
+→ **Reste éventuel :** export PDF/PPT si besoin ; DSP3/PSR après le **15/12/2026**.

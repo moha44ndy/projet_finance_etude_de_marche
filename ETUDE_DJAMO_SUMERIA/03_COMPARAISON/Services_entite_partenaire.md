@@ -10,7 +10,7 @@
 | Service / offre | Entité responsable (repère) | Autorisation / cadre | Partenaire éventuel | Qui fait quoi | Sources |
 |-----------------|----------------------------|----------------------|---------------------|---------------|---------|
 | App, compte, transferts, paiements | **Djamo Côte d'Ivoire** | EP **EP.CI.005/2025** | — | Prestataire services de paiement | SRC-001 ; SRC-018 |
-| Carte Visa prépayée (émission ME) | Émetteur = **Banque / EME** | Instruction **008-05-2015** | **BGFI Bank** (liste BCEAO CI) ; **Ecobank** (CGU / stores ; Ecobank SN pour SN) | Banque émet ; Djamo distribue / interface | SRC-016 ; SRC-017 ; SRC-012 ; SRC-042 |
+| Carte Visa prépayée (émission ME) | Émetteur = **Banque / EME** | Instruction **008-05-2015** | CI : programmes **BGFI** + **ECOBANK** (SRC-062) ; BCEAO CI = BGFI×Djamo ; SN = Ecobank×Djamo | Banque émet ; Djamo distribue / interface | SRC-016 ; SRC-017 ; SRC-062 |
 | Abonnement Free / Premium, frais MM | Djamo CI (facturation grilles) | EP + conditions tarifaires | Opérateurs MM (Wave, etc.) | Monétisation côté app/EP | SRC-002 |
 | Crédit, épargne, compte courant SFD | **Djamo Finances SA** | SFD **A-1-1/25-1** (CGU) | — | **Pas** l’EP (interdit crédit/intérêts art. 8 Instr. 001-01-2024) | SRC-004 ; G-R05 |
 | Investissement / mise en relation MFR | **Djamo Invest SAS** | AMF-UMOA **AA/2023-04** (décision **2023/400**, 02/11/2023) — apporteur d’affaires ; **interdit** réception dépôts fonds/titres | — | ≠ EP / ≠ SFD | SRC-056 |

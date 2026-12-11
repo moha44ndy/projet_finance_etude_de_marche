@@ -30,8 +30,8 @@ Fintech / « mobile bank » visant l'accès aux services financiers numériques 
 
 | Type | Partenaire | Rôle | Source | Statut |
 |------|------------|------|--------|--------|
-| Bancaire CI | **BGFI Bank × Djamo CI** | Cartes prépayées BGFI CI-DJAMO (liste partenariats BCEAO) | SRC-016 | Vérifié |
-| Bancaire CI | **Ecobank** | Mentionnée comme EME/émetteur dans CGU CI ; citée Play Store | SRC-017 | Vérifié (CGU) |
+| Bancaire CI | **BGFI** (cartes physiques) | Offre duale + liste BCEAO BGFI×Djamo CI | SRC-016 ; SRC-062 | Vérifié |
+| Bancaire CI | **Ecobank** (cartes physiques) | Offre duale support Djamo ; CGU | SRC-017 ; SRC-062 | Vérifié (coexistence) |
 | Bancaire SN | **Ecobank Sénégal × Djamo** | Cartes co-brandées (liste BCEAO) | SRC-016 | Vérifié |
 | Investisseurs (2025) | Janngo (lead), SANAD/FiM, Partech, Oikocredit, Enza, YC | Equity série B | SRC-010 | Presse |
 

@@ -44,7 +44,7 @@ Pas de dépôt de fonds/titres (SRC-056) : modèle d’**intermédiation** / mis
 
 ### BMC synthétique (Djamo CI — cœur documenté)
 
-Voir `01_DJAMO/Modele_Economique/BMC.md`. Ressources clés : agrément EP, app, partenariats banques/EME pour la ME, rails MM. Partenaires cartes : sources **non unifiées** (BGFI liste BCEAO ; Ecobank CGU) — SRC-016/017/042.
+Voir `01_DJAMO/Modele_Economique/BMC.md`. Ressources clés : agrément EP, app, partenariats banques/EME pour la ME, rails MM. Partenaires cartes CI : programmes **BGFI** et **ECOBANK** coexistent (SRC-062) ; BCEAO liste BGFI×Djamo CI et Ecobank×Djamo au SN (SRC-016).
 
 ---
 

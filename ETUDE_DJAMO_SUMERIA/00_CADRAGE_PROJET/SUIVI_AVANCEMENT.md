@@ -29,16 +29,16 @@ Finalité AST : HEC · ESSEC · ESCP · EDHEC · emlyon
 | 2. Revue croisée P1×P2 | **Fait** — `06_RAPPORT_FINAL/Revue_croisee_P1_P2.md` |
 | 3. Rédaction ch. 1–6 | **v1.1** après passe critique |
 | 4. Comparaison & conclusion | **v1.1** — hypothèse *partiellement confirmée / nuancée* |
-| 5. Slides & dossier AST | Scripts à **réaligner** sur verdict v1.1 ; export PDF/PPT restant |
+| 5. Slides & dossier AST | Script slides + annexes **faits** ; export PDF/PPT si besoin |
 
 ## Référence figée (conversation)
 
-**Rapport brouillon v1.1** (11/12/2026) = base de travail pour la suite.  
-Cadrage B+A+C inchangé · hypothèse *partiellement confirmée / nuancée* · efficacité opérationnelle non démontrée.  
-≠ rapport final validé (vérifs sources primaires encore requises).
+**Rapport brouillon v1.1** (11/12/2026) = base de travail.  
+Cadrage B+A+C · hypothèse *partiellement confirmée / nuancée* · efficacité opérationnelle non démontrée.  
+Relecture binôme + réalignement slides : **non retenus comme restes** (corrigé 2026-12-11).
 
 ## Prochaine action
 
-→ Aligner `07_PRESENTATION/Slides_contenu.md` sur le verdict v1.1  
-→ Export PDF/PPT  
-→ Re-check DSP3/PSR après **15/12/2026**
+→ Export PDF/PPT **seulement si** besoin hors markdown  
+→ Re-check DSP3/PSR après **15/12/2026**  
+→ Infolegale : **toujours KO** (timeout) ; BGFI/Ecobank : **tranché** (coexistence SRC-062)

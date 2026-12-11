@@ -31,7 +31,7 @@ Djamo, fondée en Côte d’Ivoire (Hassan Bourgi, Régis Bamba), est une **marq
 | Djamo Finances SA | Crédit, épargne, compte courant (périmètre SFD) | SFD **A-1-1/25-1** | SRC-059 |
 | Djamo Invest SAS | Mise en relation MFR | AA **AA/2023-04** (AMF-UMOA/2023/400) | SRC-056 |
 
-**Partenaires (hors groupe Djamo) :** émission de monnaie électronique / cartes — banques ou EME partenaires (sources non unifiées : liste BCEAO **BGFI Bank × Djamo CI** ; CGU / stores mentionnent **Ecobank**) — SRC-016 ; SRC-017 ; SRC-042. Ne pas fusionner les deux partenaires sans preuve supplémentaire.
+**Partenaires cartes / ME (hors groupe Djamo) :** en CI, programmes **BGFI** et **ECOBANK** **coexistent** (cartes physiques distinctes — support Djamo, SRC-062). Liste BCEAO des partenariats ME : **BGFI Bank × Djamo CI** ; **Ecobank Sénégal × Djamo** pour le SN (SRC-016). CGU : Djamo = **distributeur**, émission chez la banque/EME (SRC-017). Voir `Note_BGFI_vs_Ecobank.md`.
 
 ### Environnement de marché
 

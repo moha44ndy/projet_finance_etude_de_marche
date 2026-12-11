@@ -37,15 +37,18 @@ L’Instruction **n°001-01-2024** encadre les services de paiement dans l’UMO
 
 ### 6.1.2 Monnaie électronique et cartes
 
-Les cartes prépayées co-brandées s’inscrivent dans l’Instruction **n°008-05-2015** (émission / distribution de ME). Les CGU Djamo CI précisent que Djamo agit comme **distributeur** sous la responsabilité de l’**émetteur** (banque/EME), avec mention **ECOBANK** ; la liste BCEAO des partenariats cite **BGFI Bank × Djamo CI** (SRC-016 ; SRC-017 ; SRC-042).
+Les cartes prépayées co-brandées s’inscrivent dans l’Instruction **n°008-05-2015** (émission / distribution de ME). Les CGU Djamo CI précisent que Djamo agit comme **distributeur** sous la responsabilité de l’**émetteur** (banque/EME) (SRC-017).
 
 | Rôle | Qui | Source |
 |------|-----|--------|
 | Établissement de paiement (app, paiements) | Djamo CI / SN | SRC-018 |
-| Émetteur de ME (cadre carte) | Banque / EME partenaire | SRC-016 ; SRC-042 |
-| Distributeur / interface | Djamo (CGU) | SRC-017 ; SRC-042 |
+| Programmes cartes CI | **BGFI** et **ECOBANK** (deux colonnes d’offre / plafonds) | SRC-062 |
+| Partenariat ME listé BCEAO (CI) | **BGFI Bank × Djamo CI** | SRC-016 |
+| Partenariat ME listé BCEAO (SN) | **Ecobank Sénégal × Djamo** | SRC-016 |
+| Distributeur / interface | Djamo | SRC-017 |
 
-→ Ne pas écrire « Djamo émet la monnaie électronique ». Ne pas fusionner BGFI et Ecobank en un seul partenaire unique sans source qui les articule.
+→ Ne pas écrire « Djamo émet la monnaie électronique ».  
+→ Ne pas écrire « BGFI **ou** Ecobank » comme alternative exclusive en CI : l’offre documentée est **dual** (SRC-062) ; la liste BCEAO CI ne cite explicitement que BGFI×Djamo (`Note_BGFI_vs_Ecobank.md`).
 
 ### 6.1.3 SFD et AMF-UMOA
 

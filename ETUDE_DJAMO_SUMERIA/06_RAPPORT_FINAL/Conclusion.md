@@ -35,7 +35,7 @@ De façon **structurante mais non exclusive**. L’art. 8 Instruction 001-01-202
 
 ### 7. Quelles limites et perspectives de développement ?
 
-**Limites :** pas de CA Djamo ; PNB/pertes Lydia via presse ; KPIs d’usage déclaratifs ; efficacité opérationnelle non mesurée ; DSP3/PSR non applicable au 11/12/2026 ; Infolegale non archivé ; dualité BGFI/Ecobank non tranchée.  
+**Limites :** pas de CA Djamo ; PNB/pertes Lydia via presse (Infolegale toujours injoignable au 11/12/2026) ; KPIs d’usage déclaratifs ; efficacité opérationnelle non mesurée ; DSP3/PSR non applicable au 11/12/2026. Partenaires cartes CI : **BGFI et Ecobank** coexistent (SRC-062) — écart possible avec la seule mention BCEAO CI (BGFI×Djamo).  
 **Perspectives (non prévisionnelles) :** consolidation multi-entités Djamo ; monétisation Sumeria ; éventuel EC Lydia (non obtenu à date).
 
 ---
@@ -63,4 +63,4 @@ Ce que les différences révèlent : l’innovation technologique est un **levie
 
 ## Ouverture
 
-Re-vérifier **DSP3/PSR** après le 15/12/2026 ; consolider les comptes Lydia si une source primaire devient accessible ; trancher si possible le couple BGFI/Ecobank. Ces mises à jour affineront les faits, pas le cadrage B+A+C.
+Re-vérifier **DSP3/PSR** après le 15/12/2026 ; retenter Infolegale / L’Itinérant si le serveur revient. BGFI/Ecobank : coexistence documentée (SRC-062).
